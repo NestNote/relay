@@ -89,7 +89,7 @@ function publicPerson(db, u, disc) {
   const title = p.title || (roles.includes('founder') && p.biz ? `Founder, ${p.biz}` : roles.map(r => ROLES[r].name).join(', '));
   return {
     id: u.id, name: p.name || 'RELAY member', role: roles[0], roles, title, loc: p.loc || 'Online', mode: p.mode || 'both',
-    ind: p.ind || [], offers: p.offers || [], needs: p.needs || [], bio: p.intro || '', headline: p.headline || '', biz: p.biz || '',
+    ind: p.ind || [], offers: p.offers || [], needs: p.needs || [], bio: p.intro || '', headline: p.headline || '', photo: photoUrl(u.id, p), biz: p.biz || '',
     collabs: u.base_collabs + proof.verified, rating, ratingCount, proof, sample: u.kind === 'seed', d: disc ? 1 : 0
   };
 }
@@ -174,7 +174,7 @@ function stateFor(db, u) {
       team: membersOf(db, s.collab_id).filter(m => m.state === 'joined').map(m => m.user_id) }));
   return {
     account: { email: u.email || 'demo', demo: u.kind === 'demo' },
-    me: { id: me, lang: 'en', name: '', roles: ['founder'], intro: '', loc: '', mode: 'online', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '', ...p },
+    me: { id: me, lang: 'en', name: '', roles: ['founder'], intro: '', loc: '', mode: 'online', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '', ...p, photo: photoUrl(me, p) },
     onboarded: !!u.onboarded, beginner: !!u.beginner, pledge: !!u.pledge, locked: isLocked(db, u),
     publicPage: u.kind === 'demo' ? null : `/u/${me}`,
     languages: langsFor(db), translation: !!db.features?.translation,
@@ -220,6 +220,16 @@ function createHub() {
 /* ---------------- routes ---------------- */
 const RE = ['Sounds good, thanks!', 'Got it. I will update you soon.', 'Perfect, let’s keep the deadline.', 'Good question. I will check and reply today.'];
 const MAX_FILE = 5 * 1024 * 1024;
+const MAX_PHOTO = 2 * 1024 * 1024;
+/** The image type, judged from the file's first bytes (never from what the client claims), or null. */
+function imageType(b) {
+  if (!b || b.length < 12) return null;
+  if (b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return 'image/jpeg';
+  if (b.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'image/png';
+  if (b.toString('latin1', 0, 4) === 'RIFF' && b.toString('latin1', 8, 12) === 'WEBP') return 'image/webp';
+  return null;
+}
+const photoUrl = (id, p) => p.photo ? `/api/photos/${id}?v=${p.photo}` : '';
 
 function buildRoutes(app) {
   const { db, hub, uploadDir, botDelay, translator } = app;
@@ -974,6 +984,33 @@ function buildRoutes(app) {
     if (!uiCache.has(lang)) uiCache.set(lang, uiDict(lang).finally(() => setTimeout(() => uiCache.delete(lang), 1000)));
     return { lang, dict: await uiCache.get(lang) };
   }, { public: true });
+
+  const partnersOf = id => db.q(`SELECT DISTINCT o.user_id x FROM collab_members m JOIN collab_members o ON o.collab_id=m.collab_id WHERE m.user_id=? AND o.user_id<>?`).all(id, id).map(r => r.x);
+  /* --- profile photo --- */
+  route('POST', '/me/photo', ({ user, raw }) => {
+    const mime = imageType(raw);
+    if (!mime) throw bad('Choose a JPEG, PNG or WebP photo.', 'photo');
+    const t = now();
+    db.tx(() => {
+      db.q('INSERT OR REPLACE INTO photos(user_id,mime,data,updated_at) VALUES(?,?,?,?)').run(user.id, mime, raw, t);
+      const p = prof(user); p.photo = t; db.q('UPDATE users SET profile=? WHERE id=?').run(JSON.stringify(p), user.id);
+    });
+    return reply(user, ...partnersOf(user.id));
+  }, { raw: MAX_PHOTO });
+  route('DELETE', '/me/photo', ({ user }) => {
+    db.tx(() => {
+      db.q('DELETE FROM photos WHERE user_id=?').run(user.id);
+      const p = prof(user); delete p.photo; db.q('UPDATE users SET profile=? WHERE id=?').run(JSON.stringify(p), user.id);
+    });
+    return reply(user, ...partnersOf(user.id));
+  });
+  // Public like a profile picture: anyone with the address can load it.
+  route('GET', '/photos/:id', ({ params, res }) => {
+    const ph = db.q('SELECT mime, data FROM photos WHERE user_id=?').get(params.id);
+    if (!ph) throw notFound('No photo');
+    res.writeHead(200, { 'content-type': ph.mime, 'content-length': ph.data.length, 'cache-control': 'public, max-age=31536000, immutable', 'content-disposition': 'inline; filename="photo"' });
+    res.end(Buffer.from(ph.data));
+  }, { public: true, stream: true });
 
   /* --- portfolio --- */
   function itemFiles(cid, files) {

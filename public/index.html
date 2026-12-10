@@ -257,7 +257,10 @@ fieldset.mrow{border:1px solid var(--line);border-radius:14px;padding:10px 12px;
 .bdg{flex:1;min-height:0;background:#fff;border-radius:8px;padding:14px 14px 10px;display:flex;flex-direction:column;color:#14161a}
 .bh{font:800 27px/.92 Archivo,sans-serif;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 10px;color:#14161a}
 .bph{flex:1;min-height:60px;align-self:center;aspect-ratio:1;max-width:100%;position:relative;overflow:hidden;margin-bottom:8px}
-.bph svg.art{position:absolute;inset:0;width:100%;height:100%}
+.bph svg.art,.bph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.av{overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;display:block}
+.photobar{display:flex;justify-content:center;gap:8px;margin:-4px 0 16px}
+.photobar label{cursor:pointer}.photobar input{position:absolute;width:1px;height:1px;opacity:0}
 .bf{display:flex;align-items:baseline;gap:10px;border-bottom:1.5px dashed #b9b3aa;padding:3px 0 1px}
 .bf span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#6b6f76;flex:none}
 .bf b{font:700 23px/1.15 Caveat,cursive;flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -301,7 +304,7 @@ const nice=s=>{if(!s)return'';const[y,m,d]=s.split('-').map(Number);return new D
 const now=()=>new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
 const uid=()=>Math.random().toString(36).slice(2,9);
 
-const I={
+const I={camera:'<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
  cards:'<rect x="6" y="3" width="13" height="17" rx="3"/><path d="M4 7v11a3 3 0 0 0 3 3h9"/>',
  chat:'<path d="M4 5h16v11H9l-5 4z"/>',
@@ -377,8 +380,8 @@ const ago=ts=>{if(typeof ts!=='number')return ts||'';const s=(Date.now()-ts)/1e3
 const kb=n=>n<1024?n+' B':n<1048576?Math.round(n/1024)+' KB':(n/1048576).toFixed(1)+' MB';
 const P=id=>PEOPLE.find(p=>p.id===id);
 const ini=n=>String(n||'You').split(' ').map(w=>w[0]).slice(0,2).join('').toUpperCase();
-const av=(p,cls='')=>`<span class="av ${cls}" style="background:${ROLES[p.role]?.color||'#ff8a6b'}" aria-hidden="true">${esc(ini(p.name))}</span>`;
-const meAv=(cls='')=>av({name:S.me.name,role:S.me.roles[0]||'founder'},cls);
+const av=(p,cls='')=>`<span class="av ${cls}" style="background:${ROLES[p.role]?.color||'#ff8a6b'}" aria-hidden="true">${p.photo?`<img src="${esc(p.photo)}" alt="" loading="lazy">`:esc(ini(p.name))}</span>`;
+const meAv=(cls='')=>av({name:S.me.name,role:S.me.roles[0]||'founder',photo:S.me.photo},cls);
 const count=()=>Number(S.me.base||0)+S.customers.length;
 const fn=p=>p.role==='community'?p.name:String(p.name).split(' ')[0];
 const isF=()=>S.me.roles.includes('founder');
@@ -497,7 +500,7 @@ function art(p){
  const blobs=Array.from({length:5},()=>`<circle cx="${(rnd()*300).toFixed(0)}" cy="${(rnd()*300).toFixed(0)}" r="${(40+rnd()*110).toFixed(0)}" fill="#fff" opacity="${(.08+rnd()*.14).toFixed(2)}"/>`).join('');
  return `<svg class="art" viewBox="0 0 300 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${p.id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${r.color}"/><stop offset="1" stop-color="${r.deep}"/></linearGradient></defs><rect width="300" height="420" fill="url(#g${p.id})"/>${blobs}<circle cx="150" cy="150" r="92" fill="#fff" opacity=".92"/><circle cx="150" cy="150" r="92" fill="none" stroke="#14161a" stroke-width="5"/><text x="150" y="174" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="72" fill="#14161a">${esc(ini(p.name))}</text></svg>`;
 }
-function badgeFace(p){return `<div class="sleeve"><div class="bdg"><p class="bh">${esc(badgeLine(p))}</p><div class="bph">${art(p)}</div><div class="bf"><span>Name</span><b translate="no">${esc(p.name)}</b></div><div class="bf"><span>Occupation</span><b translate="no">${esc(p.title||ROLES[p.role]?.name||'')}</b></div></div></div>`}
+function badgeFace(p){return `<div class="sleeve"><div class="bdg"><p class="bh">${esc(badgeLine(p))}</p><div class="bph">${p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">`:art(p)}</div><div class="bf"><span>Name</span><b translate="no">${esc(p.name)}</b></div><div class="bf"><span>Occupation</span><b translate="no">${esc(p.title||ROLES[p.role]?.name||'')}</b></div></div></div>`}
 const badgeOf=p=>`<div class="pbadge">${badgeClip()}${badgeFace(p)}</div>`;
 function cardHTML(x,cls){const {p,m}=x;return `<article class="card bcard ${cls}" data-id="${p.id}" aria-label="${esc(p.name)}, ${m.sc}% match">${badgeClip()}${badgeFace(p)}<span class="pct">${m.sc}% match</span>
  <span class="stamp yes">CONNECT</span><span class="stamp no">PASS</span><span class="stamp sup">OFFER</span>
@@ -751,7 +754,8 @@ function profileHTML(){
  const m=S.me,tp=k=>`<div class="chips" style="padding:12px 14px">${TAGS.map(t=>`<button type="button" class="chip ${m[k].includes(t)?'on':''}" data-act="ptag" data-k="${k}" data-v="${esc(t)}" aria-pressed="${m[k].includes(t)}">${esc(t)}</button>`).join('')}</div>`;
  const inp=(k,l,t='text',x='')=>`<div class="rowi" style="flex-direction:column;align-items:stretch;gap:4px"><label class="s" for="pp-${k}">${l}</label><input id="pp-${k}" name="${k}" type="${t}" value="${esc(m[k])}" ${x} style="border:0;padding:0;min-height:30px;background:transparent"></div>`;
  return `<div class="nb"><button class="back" data-act="cpush">${ic('chevL')}Back</button><div class="ttl"><span>Profile</span></div><button class="right" type="submit" form="pform">Save</button></div>
- <div class="pbody">${badgeOf({id:'me',name:m.name||'You',role:m.roles[0]||'founder',headline:m.headline,title:isF()&&m.biz?'Founder, '+m.biz:m.roles.map(r=>ROLES[r].name).join(', ')})}
+ <div class="pbody">${badgeOf({id:'me',name:m.name||'You',role:m.roles[0]||'founder',headline:m.headline,photo:m.photo,title:isF()&&m.biz?'Founder, '+m.biz:m.roles.map(r=>ROLES[r].name).join(', ')})}
+ <div class="photobar"><label class="btn sm">${ic('camera')}<span>${m.photo?'Change photo':'Add photo'}</span><input type="file" id="photoin" accept="image/jpeg,image/png,image/webp,image/*"></label>${m.photo?'<button class="btn sm ghost" data-act="delphoto">Remove photo</button>':''}</div>
  ${proofSectionHTML()}
  <form id="pform"><p class="gh">About you</p><div class="group">${inp('name','Name','text','required autocomplete="name"')}${inp('loc','City or time zone','text','autocomplete="address-level2"')}${inp('headline','Badge line','text','maxlength="60" placeholder="'+esc(BADGE[m.roles[0]]||BADGE.founder)+'"')}${inp('skills','Skills and experience')}<div class="rowi" style="flex-direction:column;align-items:stretch;gap:4px"><label class="s" for="pp-intro">Short introduction</label><textarea id="pp-intro" name="intro" style="border:0;padding:0;background:transparent;min-height:60px">${esc(m.intro)}</textarea></div></div>
  <p class="gh">Roles</p><div class="group"><div class="chips" style="padding:12px 14px">${Object.entries(ROLES).map(([k,r])=>`<button type="button" class="chip ${m.roles.includes(k)?'on':''}" data-act="prole" data-v="${k}" aria-pressed="${m.roles.includes(k)}">${r.name}</button>`).join('')}</div></div>
@@ -829,6 +833,7 @@ document.addEventListener('click',e=>{
   case 'deloffer':mut('DELETE','/offers/'+encodeURIComponent(id)).then(j=>j&&toast('Offer closed'));break;
   case 'ws':{ws=id;wsTab='';openL('push',wsHTML());const cw=S.collabs.find(x=>x.id===id);if(S.translation&&cw&&!trAsked.has(id)&&cw.msgs.some(m=>!m.m&&!m.tr)){trAsked.add(id);api('POST',`/collabs/${encodeURIComponent(id)}/translate`).then(j=>{if(j.translated&&j.state){apply(j.state);refresh()}}).catch(()=>{})}}{const bd=$('#pbody');if(bd&&wsTab==='chat')bd.scrollTop=bd.scrollHeight}break;
   case 'langs':langSheet();break;
+  case 'delphoto':mut('DELETE','/me/photo').then(j=>{if(j){reProfile();toast('Photo removed')}});break;
   case 'setlang':setLang(v,b.getAttribute('aria-disabled')!=='true');break;
   case 'orig':{const n=Number(id);origMsg.has(n)?origMsg.delete(n):origMsg.add(n);rerenderWs();break}
   case 'wstab':wsTab=v;rerenderWs();break;
@@ -992,6 +997,18 @@ async function setLang(code,ready){if(!ready){toast(T('This language needs trans
  localStorage.setItem('relay_lang',code);location.reload()}
 document.addEventListener('input',e=>{if(e.target.id==='lsearch'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#llist .rowi').forEach(r=>{r.hidden=!!q&&!r.dataset.q.includes(q)})}});
 const bootAt=Date.now();function hideSplash(){const sp=$('#splash');if(!sp||sp.classList.contains('out'))return;setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),450)},Math.max(0,700-(Date.now()-bootAt)))}
+
+// Photos are shrunk on the phone before upload: a square crop, 800 px, JPEG. Keeps uploads small and fast.
+async function shrinkPhoto(file){
+ const img=await createImageBitmap(file,{imageOrientation:'from-image'}).catch(()=>null);if(!img)throw new Error('This file is not a photo we can read.');
+ const n=Math.min(img.width,img.height),size=Math.min(800,n),c=document.createElement('canvas');c.width=c.height=size;
+ c.getContext('2d').drawImage(img,(img.width-n)/2,(img.height-n)/2,n,n,0,0,size,size);
+ return await new Promise(r=>c.toBlob(r,'image/jpeg',.85));
+}
+document.addEventListener('change',async e=>{if(e.target.id!=='photoin')return;const f=e.target.files[0];e.target.value='';if(!f)return;
+ const lab=e.target.closest('label');lab.setAttribute('aria-busy','true');lab.querySelector('span').textContent=T('Uploading…');
+ try{const blob=await shrinkPhoto(f);const j=await mut('POST','/me/photo',blob);if(j){reProfile();toast(T('Photo saved'))}}
+ catch(err){toast(err.message,true)}finally{if(lab.isConnected){lab.removeAttribute('aria-busy')}}});
 
 /* ---------- start ---------- */
 (async()=>{

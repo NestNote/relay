@@ -161,6 +161,14 @@ CREATE TABLE IF NOT EXISTS message_translations(
   PRIMARY KEY(message_id, lang)
 );
 
+-- profile photos, deleted with their account
+CREATE TABLE IF NOT EXISTS photos(
+  user_id    TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+  mime       TEXT NOT NULL,
+  data       BLOB NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+
 -- machine-translated interface labels, cached per language
 CREATE TABLE IF NOT EXISTS ui_translations(
   lang TEXT NOT NULL,

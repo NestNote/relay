@@ -77,6 +77,8 @@ const CS = {
   'or': 'nebo', 'New to RELAY?': 'Jste na RELAY noví?', 'Create an account': 'Vytvořit účet',
   'The demo is a private sample just for you. It is deleted after 24 hours.': 'Demo je soukromá ukázka jen pro vás. Po 24 hodinách se smaže.',
   'Welcome to RELAY': 'Vítejte v RELAY',
+  'Add photo': 'Přidat fotku', 'Change photo': 'Změnit fotku', 'Remove photo': 'Odebrat fotku', 'Photo saved': 'Fotka uložena',
+  'Photo removed': 'Fotka odebrána', 'Uploading…': 'Nahrávám…', 'Choose a JPEG, PNG or WebP photo.': 'Vyberte fotku ve formátu JPEG, PNG nebo WebP.',
   // auth
   'Full name': 'Celé jméno', 'Email': 'E-mail', 'Password': 'Heslo', 'Create account': 'Vytvořit účet', 'Log in': 'Přihlásit se',
   'Already have an account?': 'Už máte účet?', 'Explore the demo without an account': 'Vyzkoušet demo bez účtu', 'At least 8 characters.': 'Alespoň 8 znaků.',

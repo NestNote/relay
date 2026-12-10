@@ -105,7 +105,7 @@ function publicProfile(db, uid) {
   const items = db.q('SELECT * FROM portfolio_items WHERE user_id=? AND visible=1 ORDER BY pos, created_at DESC').all(uid).map(i => itemView(db, i, { pub: true }));
   return {
     id: u.id, name: p.name, roles, title: p.title || (roles.includes('founder') && p.biz ? `Founder, ${p.biz}` : roles.map(r => ROLES[r].name).join(', ')),
-    loc: p.loc || '', bio: p.intro || '', headline: p.headline || '', offers: p.offers || [], needs: p.needs || [], sample: u.kind === 'seed',
+    loc: p.loc || '', bio: p.intro || '', headline: p.headline || '', photo: p.photo ? `/api/photos/${u.id}?v=${p.photo}` : '', offers: p.offers || [], needs: p.needs || [], sample: u.kind === 'seed',
     ...ratingOf(db, u), proof: proofSummary(db, u), badges: badgesOf(db, uid), items
   };
 }
@@ -150,7 +150,7 @@ main{padding:8px 16px calc(40px + env(safe-area-inset-bottom,0px))}
 .sleeve{width:100%;background:rgba(255,255,255,.45);border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.12)}
 .bdg{background:#fff;border-radius:8px;padding:16px 16px 12px}
 .bh{font:800 30px/.92 Archivo,sans-serif;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 14px}
-.ph{width:66%;aspect-ratio:1;margin:0 auto 12px;display:grid;place-items:center;font:800 54px Archivo,sans-serif;color:#14161a;background:linear-gradient(135deg,${role.color},${role.deep})}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}.ph{overflow:hidden;width:66%;aspect-ratio:1;margin:0 auto 12px;display:grid;place-items:center;font:800 54px Archivo,sans-serif;color:#14161a;background:linear-gradient(135deg,${role.color},${role.deep})}
 .bf{display:flex;align-items:baseline;gap:10px;border-bottom:1.5px dashed #b9b3aa;padding:6px 0 2px}.bf span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);flex:none}
 .bf b{font:700 25px/1.1 Caveat,cursive;flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 h3{margin:6px 0 8px;font-size:18px}p{margin:6px 0}
@@ -174,7 +174,7 @@ blockquote{margin:10px 0;padding:8px 12px;background:var(--bg);border-radius:12p
 <main>
 ${pr.sample ? '<p class="sample">This is a sample profile that shows how RELAY profiles look.</p>' : ''}
 <div class="badge">${badgeClip()}<div class="sleeve"><div class="bdg"><p class="bh">${esc(badgeLine({ ...pr, role: pr.roles[0] }))}</p>
-<div class="ph" aria-hidden="true">${initials}</div>
+<div class="ph">${pr.photo ? `<img src="${esc(pr.photo)}" alt="${esc(pr.name)}">` : `<span aria-hidden="true">${initials}</span>`}</div>
 <div class="bf"><span>Name</span><b>${esc(pr.name)}</b></div><div class="bf"><span>Occupation</span><b>${esc(pr.title)}</b></div></div></div></div>
 ${pr.bio ? `<p>${esc(pr.bio)}</p>` : ''}
 ${pr.badges.length ? `<p>${pr.badges.map(b => `<span class="pill">${esc(b)}</span>`).join('')}</p>` : ''}
