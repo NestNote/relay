@@ -57,33 +57,77 @@ const DEMO_COLLABS = [
     tasks: [['Hand over samples', 0], ['Photo shoot', 0], ['Deliver edited photos', 0]], msgs: [[0, 'Hi! I need real products for my final portfolio. Would this work for you?', 1440]], files: [] },
   { partner: 'aisha', from: 'me', title: 'Launch plan for spring', type: 'Portfolio experience for services', give: 'Case study + written testimonial', get: 'One-page launch plan and 10 captions', deliv: 'Plan, caption doc, tracking sheet', days: 20, status: 'proposed', agree: [0, 0],
     tasks: [['Kick-off call', 0], ['Draft plan', 0], ['Final plan + captions', 0]], msgs: [], files: [] },
-  { partner: 'mira', from: 'me', title: 'Logo cleanup', type: 'Service for service', give: 'Phone case + testimonial', get: 'Vector logo and colour palette', deliv: 'SVG logo, 3 colours', days: -20, status: 'done', rating: 5, agree: [1, 1],
+  { partner: 'mira', from: 'me', title: 'Logo cleanup', type: 'Service for service', give: 'Phone case + testimonial', get: 'Vector logo and colour palette', deliv: 'SVG logo, 3 colours', days: -20, status: 'done', rating: 5, review: 'Clear brief and paid in product on day one.', agree: [1, 1],
     tasks: [['Brief', 1], ['Logo delivered', 1]], msgs: [[0, 'Final files are uploaded. Thanks!', 60 * 24 * 40]], files: [['logo.svg', 'mira']] }
 ];
-const DEMO_CUSTOMERS = [['Petra K.', 'Emma Novak', 390, -12], ['Jonas M.', 'Emma Novak', 390, -10], ['Sara L.', 'Charles Uni Design Club', 350, -7], ['Ondřej V.', 'Charles Uni Design Club', 350, -6], ['Lena P.', 'Charles Uni Design Club', 350, -3], ['Max T.', 'Instagram', 390, -1]];
+// [name, source, amount, days ago, project partner (credits the project)]
+const DEMO_CUSTOMERS = [['Petra K.', 'Three launch videos', 390, -12, 'emma'], ['Jonas M.', 'Three launch videos', 390, -10, 'emma'], ['Sara L.', 'Member perk at the maker market', 350, -7, 'uni'], ['Ondřej V.', 'Member perk at the maker market', 350, -6, 'uni'], ['Lena P.', 'Member perk at the maker market', 350, -3, 'uni'], ['Max T.', 'Instagram', 390, -1], ['Eva D.', 'Logo cleanup', 390, -15, 'mira']];
 const DEMO_ACTIVITY = [['New customer: Max T. via Instagram', 1440], ['Leo Martins sent you a proposal', 1440], ['Emma Novak finished “Submit first video”', 1440], ['Charles Uni Design Club sent the newsletter', 120]];
+
+/* A team project in the demo: me is the demo user. Members: [id, role, gives, gets, state, agreed, partDone]. */
+const DEMO_TEAM = {
+  title: 'Spring drop: one shoot, three channels', type: 'Product for content', shape: 'relay', days: 12, status: 'active',
+  deliv: '', me: ['founder', 'Products, shop credit, final say on copy', 'Photos, a reel and a newsletter feature'],
+  members: [
+    ['leo', 'photographer', '12 product photos', 'Samples + portfolio credit'],
+    ['emma', 'creator', 'One reel cut from the shoot', 'Two phone cases + credit'],
+    ['uni', 'community', 'Newsletter feature to 640 members', '10% member code']
+  ],
+  // [text, owner, done, waits on (index)]
+  tasks: [['Send samples to Leo', 'me', 1], ['Studio shoot', 'leo', 1, 0], ['Cut the reel from the shoot', 'emma', 0, 1], ['Newsletter goes out with photos', 'uni', 0, 1], ['Approve the reel', 'me', 0, 2]],
+  msgs: [['leo', 'Photos are up. Emma, the lifestyle ones are best for the reel.', 300], ['emma', 'On it, first cut by Friday.', 240]],
+  files: [['spring-shoot-selects.zip', 'leo']]
+};
 
 /** Fill a user's data with the demo sample. Expects an existing user row; wipes their own data first. */
 function fillDemo(db, uid) {
   const now = Date.now(), min = m => now - m * 60000;
-  db.q('DELETE FROM collabs WHERE a_id=? OR b_id=?').run(uid, uid);
-  for (const t of ['connections', 'swipes', 'offers', 'customers', 'mission_progress', 'tests', 'reads', 'activity']) db.q(`DELETE FROM ${t} WHERE user_id=?`).run(uid);
+  db.q('DELETE FROM collabs WHERE organizer_id=?').run(uid);
+  db.q('DELETE FROM collabs WHERE id IN (SELECT collab_id FROM collab_members WHERE user_id=?)').run(uid);
+  for (const t of ['connections', 'swipes', 'offers', 'customers', 'mission_progress', 'tests', 'reads', 'activity', 'portfolio_items']) db.q(`DELETE FROM ${t} WHERE user_id=?`).run(uid);
   db.q('UPDATE users SET profile=?, onboarded=1, beginner=1, pledge=0 WHERE id=?').run(JSON.stringify(DEMO_PROFILE), uid);
+  const insC = db.q(`INSERT INTO collabs(id,organizer_id,title,type,shape,deliv,deadline,status,created_at,updated_at,done_at) VALUES(?,?,?,?,?,?,?,?,?,?,?)`);
+  const insM = db.q(`INSERT INTO collab_members(collab_id,user_id,pos,role,gives,gets,state,agreed,part_done,last_active) VALUES(?,?,?,?,?,?,?,?,?,?)`);
+  const insT = db.q('INSERT INTO tasks(id,collab_id,pos,text,done,owner_id,waits_on) VALUES(?,?,?,?,?,?,?)');
+  const insMsg = db.q('INSERT INTO messages(collab_id,sender_id,body,created_at) VALUES(?,?,?,?)');
+  const insF = db.q('INSERT INTO files(id,collab_id,uploader_id,name,mime,size,stored,created_at) VALUES(?,?,?,?,?,0,0,?)');
+  const ids = {};
 
   for (const c of DEMO_COLLABS) {
-    const id = newId(), mine = c.from === 'me';
-    const a = mine ? uid : c.partner, b = mine ? c.partner : uid;
+    const id = newId(), mine = c.from === 'me', org = mine ? uid : c.partner, other = mine ? c.partner : uid;
+    ids[c.partner] = id;
     // give = what the demo user gives; get = what the partner gives
-    const giveA = mine ? c.give : c.get, giveB = mine ? c.get : c.give;
-    const rA = mine ? (c.rating || null) : null, rB = mine ? null : (c.rating || null);
-    db.q(`INSERT INTO collabs(id,a_id,b_id,proposer_id,title,type,give_a,give_b,deliv,deadline,cash,cash_payer_id,status,agree_a,agree_b,rating_a,rating_b,created_at,updated_at)
-      VALUES(?,?,?,?,?,?,?,?,?,?,0,NULL,?,?,?,?,?,?,?)`).run(id, a, b, a, c.title, c.type, giveA, giveB, c.deliv, addDays(c.days), c.status, c.agree[0], c.agree[1], rA, rB, now, now);
-    c.tasks.forEach(([t, d], i) => db.q('INSERT INTO tasks(id,collab_id,pos,text,done) VALUES(?,?,?,?,?)').run(newId(), id, i, t, d));
-    for (const [m, t, ago] of c.msgs) db.q('INSERT INTO messages(collab_id,sender_id,body,created_at) VALUES(?,?,?,?)').run(id, m ? uid : c.partner, t, min(ago));
-    for (const [name, by] of c.files) db.q('INSERT INTO files(id,collab_id,uploader_id,name,mime,size,stored,created_at) VALUES(?,?,?,?,?,0,0,?)').run(newId(), id, by, name, 'application/octet-stream', now);
+    const orgGives = mine ? c.give : c.get, otherGives = mine ? c.get : c.give;
+    const status = c.status === 'proposed' ? 'forming' : c.status;
+    const joined = c.status !== 'proposed';
+    const doneAt = c.status === 'done' ? now + (c.days - 2) * 864e5 : null;
+    insC.run(id, org, c.title, c.type, 'pair', c.deliv, addDays(c.days), status, now, now, doneAt);
+    insM.run(id, org, 0, null, orgGives, otherGives, 'joined', c.agree[0], c.status === 'done' ? 1 : 0, now);
+    insM.run(id, other, 1, null, otherGives, orgGives, joined ? 'joined' : 'invited', c.agree[1], c.status === 'done' ? 1 : 0, now);
+    c.tasks.forEach(([t, d], i) => insT.run(newId(), id, i, t, d, null, null));
+    for (const [m, t, ago] of c.msgs) insMsg.run(id, m ? uid : c.partner, t, min(ago));
+    for (const [name, by] of c.files) insF.run(newId(), id, by, name, 'application/octet-stream', now);
+    if (c.rating) {
+      db.q('INSERT INTO ratings(collab_id,rater_id,ratee_id,stars,review,created_at) VALUES(?,?,?,?,?,?)').run(id, uid, c.partner, c.rating, '', now);
+      db.q('INSERT INTO ratings(collab_id,rater_id,ratee_id,stars,review,created_at) VALUES(?,?,?,?,?,?)').run(id, c.partner, uid, 5, c.review || '', now);
+    }
   }
+
+  const T = DEMO_TEAM, tid = newId(), who = x => x === 'me' ? uid : x;
+  insC.run(tid, uid, T.title, T.type, T.shape, T.deliv, addDays(T.days), T.status, now, now + 1000, null);
+  insM.run(tid, uid, 0, T.me[0], T.me[1], T.me[2], 'joined', 1, 0, now);
+  T.members.forEach(([m, role, gives, gets], i) => insM.run(tid, m, i + 1, role, gives, gets, 'joined', 1, 0, now));
+  const taskIds = T.tasks.map(() => newId());
+  T.tasks.forEach(([t, o, d, w], i) => insT.run(taskIds[i], tid, i, t, d, who(o), w == null ? null : taskIds[w]));
+  for (const [m, t, ago] of T.msgs) insMsg.run(tid, m, t, min(ago));
+  for (const [name, by] of T.files) insF.run(newId(), tid, by, name, 'application/octet-stream', now);
+
+  // the finished logo project is already proof
+  db.q(`INSERT INTO portfolio_items(id,user_id,collab_id,title,summary,result,sample,created_at) VALUES(?,?,?,?,?,?,1,?)`)
+    .run(newId(), uid, ids.mira, 'Logo cleanup with Mira', 'Swapped phone cases and a testimonial for a vector logo.', 'New logo on the shop and packaging', now);
+
   for (const id of ['emma', 'uni', 'leo', 'aisha', 'mira', 'bea']) db.q('INSERT OR IGNORE INTO connections(user_id,target_id,created_at) VALUES(?,?,?)').run(uid, id, now);
-  for (const [name, src, amt, d] of DEMO_CUSTOMERS) db.q('INSERT INTO customers(id,user_id,name,src,amt,date,created_at) VALUES(?,?,?,?,?,?,?)').run(newId(), uid, name, src, amt, addDays(d), now);
+  for (const [name, src, amt, d, p] of DEMO_CUSTOMERS) db.q('INSERT INTO customers(id,user_id,name,src,amt,date,collab_id,created_at) VALUES(?,?,?,?,?,?,?,?)').run(newId(), uid, name, src, amt, addDays(d), p ? ids[p] : null, now);
   for (const [m, v] of [['m1', 5], ['m3', 2], ['m4', 1]]) db.q('INSERT INTO mission_progress(user_id,mission_id,value) VALUES(?,?,?)').run(uid, m, v);
   db.q(`INSERT INTO offers(id,user_id,title,need,offer,deliv,type,people,deadline,status,created_at) VALUES(?,?,?,?,?,?,?,?,?,'open',?)`).run(newId(), uid,
     'Help us launch our phone case brand', 'One content creator, one photographer, one person with access to a student community',
