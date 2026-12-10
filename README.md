@@ -28,6 +28,17 @@ Data lives in `data/relay.db` and uploaded files in `data/uploads/`. Delete the 
 | `RELAY_TRANSLATE` | auto | `claude` or `off`. Auto means on when `ANTHROPIC_API_KEY` is set |
 | `RELAY_TRANSLATE_MODEL` | `claude-opus-5-5` | Model used for translation |
 
+## Put it online
+
+The repo includes `render.yaml` for [Render](https://render.com). Open
+https://render.com/deploy?repo=https://github.com/YaStepka/Relay, sign in with GitHub, and Render builds the
+app and gives it a public address like `https://relay-xxxx.onrender.com`. Leave `ANTHROPIC_API_KEY` empty or
+paste a key to turn on translation. On the free plan the server sleeps when unused (the first visit takes
+about a minute) and the database starts empty again after each restart or deploy; add a Render disk and
+set `RELAY_DATA` to its path to keep data.
+
+On a phone, open the address and choose "Add to Home Screen": RELAY then opens full screen with its own icon.
+
 ## How it works
 
 **Accounts.** Email and password, hashed with scrypt. Login creates a random session token, kept in an
@@ -61,9 +72,13 @@ accounts have none, and demo activity never counts toward anyone's public record
 **Suggestions.** `/api/suggest` finds trade circles of three or four people (each offers what the next
 one needs) and, for each of your needs, the people who could fill it, for building a squad.
 
+**Phone app.** RELAY is built for phones only: full screen on a phone, shown inside a phone frame on a
+computer. It can be installed to the home screen (`manifest.webmanifest`, `icon.svg`). People appear as
+badge cards with a headline they can write themselves. All collaboration is online.
+
 **Languages.** The app is written in English with a hand-written Czech dictionary
-(`server/i18n.js`); with translation on, Slovak, Ukrainian, Polish, German, Spanish and French are
-machine-translated once and cached. Each person picks a language in their profile. Chat messages are
+(`server/i18n.js`); with translation on, more than 40 other languages are machine-translated once
+and cached. The language button is on the sign-in screen and in the profile. Each person picks a language in their profile. Chat messages are
 translated into each reader's language in the background (`server/translate.js`, using Claude with a
 JSON schema for the reply); older messages are translated when a chat is opened, and "Show original"
 shows what was written. Without a translator the app offers English and Czech and shows chats as written.

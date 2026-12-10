@@ -9,7 +9,8 @@ const { proofSummary, itemView, publicProfile, filesConsented, ratingOf } = requ
 const { suggest } = require('./suggest');
 const { LANGS, BUILT_IN } = require('./translate');
 const { CS, UI_KEYS } = require('./i18n');
-const langsFor = db => db.features?.translation ? LANGS : LANGS.filter(l => BUILT_IN.includes(l.code));
+const langsFor = db => LANGS.map(l => ({ ...l, ready: BUILT_IN.includes(l.code) || !!db.features?.translation }));
+const readyLangs = db => langsFor(db).filter(l => l.ready).map(l => l.code);
 
 class HttpError extends Error { constructor(status, msg, field) { super(msg); this.status = status; this.field = field; } }
 const bad = (msg, field) => new HttpError(400, msg, field);
@@ -88,7 +89,7 @@ function publicPerson(db, u, disc) {
   const title = p.title || (roles.includes('founder') && p.biz ? `Founder, ${p.biz}` : roles.map(r => ROLES[r].name).join(', '));
   return {
     id: u.id, name: p.name || 'RELAY member', role: roles[0], roles, title, loc: p.loc || 'Online', mode: p.mode || 'both',
-    ind: p.ind || [], offers: p.offers || [], needs: p.needs || [], bio: p.intro || '', biz: p.biz || '',
+    ind: p.ind || [], offers: p.offers || [], needs: p.needs || [], bio: p.intro || '', headline: p.headline || '', biz: p.biz || '',
     collabs: u.base_collabs + proof.verified, rating, ratingCount, proof, sample: u.kind === 'seed', d: disc ? 1 : 0
   };
 }
@@ -173,7 +174,7 @@ function stateFor(db, u) {
       team: membersOf(db, s.collab_id).filter(m => m.state === 'joined').map(m => m.user_id) }));
   return {
     account: { email: u.email || 'demo', demo: u.kind === 'demo' },
-    me: { id: me, lang: 'en', name: '', roles: ['founder'], intro: '', loc: '', mode: 'both', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '', ...p },
+    me: { id: me, lang: 'en', name: '', roles: ['founder'], intro: '', loc: '', mode: 'online', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '', ...p },
     onboarded: !!u.onboarded, beginner: !!u.beginner, pledge: !!u.pledge, locked: isLocked(db, u),
     publicPage: u.kind === 'demo' ? null : `/u/${me}`,
     languages: langsFor(db), translation: !!db.features?.translation,
@@ -350,7 +351,7 @@ function buildRoutes(app) {
     if (db.q('SELECT 1 FROM users WHERE email=?').get(email)) throw new HttpError(409, 'An account with this email already exists. Log in instead.', 'email');
     const hash = await auth.hashPassword(pw);
     const id = newId();
-    const profile = { name, roles: ['founder'], intro: '', loc: '', mode: 'both', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '' };
+    const profile = { name, roles: ['founder'], intro: '', loc: '', mode: 'online', ind: [], skills: '', offers: [], needs: [], biz: '', product: '', icp: '', base: 0, budget: '0', goal: '', link: '' };
     db.tx(() => {
       db.q(`INSERT INTO users(id,email,pw_hash,kind,profile,created_at) VALUES(?,?,?,'member',?,?)`).run(id, email, hash, JSON.stringify(profile), now());
       log(db, id, 'Welcome to RELAY');
@@ -392,8 +393,9 @@ function buildRoutes(app) {
     if ('name' in body) p.name = str(body.name, 'name', { max: 80, required: true });
     S('intro', { max: 600 }); S('loc', { max: 80 }); S('skills', { max: 200 }); S('biz', { max: 80 });
     S('product', { max: 600 }); S('icp', { max: 600 }); S('link', { max: 200 }); S('goal', { max: 200 }); S('title', { max: 80 });
-    if ('mode' in body) p.mode = oneOf(body.mode, MODES, 'mode');
-    if ('lang' in body) p.lang = oneOf(body.lang, langsFor(db).map(l => l.code), 'lang');
+    p.mode = 'online'; // RELAY is for online collaboration only
+    if ('lang' in body) p.lang = oneOf(body.lang, readyLangs(db), 'lang');
+    if ('headline' in body) p.headline = str(body.headline, 'headline', { max: 60 });
     if ('base' in body) p.base = int(body.base, 'base', { max: 1e6 });
     if ('budget' in body) p.budget = String(int(body.budget === '' ? 0 : body.budget, 'budget', { max: 1e9 }));
     if ('roles' in body) p.roles = listOf(body.roles, ROLE_KEYS, 'roles', { min: 1 });
@@ -963,9 +965,10 @@ function buildRoutes(app) {
   });
 
   /* --- interface languages (public, so the sign-in screen can use them too) --- */
+  route('GET', '/i18n', () => ({ languages: langsFor(db), translation: !!translator }), { public: true });
   route('GET', '/i18n/:lang', async ({ params }) => {
     const lang = params.lang;
-    if (!langsFor(db).some(l => l.code === lang)) throw notFound('Language not available');
+    if (!readyLangs(db).includes(lang)) throw notFound('Language not available');
     if (lang === 'en') return { lang, dict: {} };
     if (lang === 'cs') return { lang, dict: CS };
     if (!uiCache.has(lang)) uiCache.set(lang, uiDict(lang).finally(() => setTimeout(() => uiCache.delete(lang), 1000)));

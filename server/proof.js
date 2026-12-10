@@ -1,6 +1,7 @@
 'use strict';
 // Proof of work: per-person summaries, proof cards (portfolio items) and the public profile.
-const { ROLES, QUIZ } = require('../public/content.js');
+const { ROLES, QUIZ, badgeLine } = require('../public/content.js');
+const { relayMark, badgeClip } = require('../public/logo.js');
 
 const prof = u => JSON.parse(u.profile || '{}');
 const ymd = ms => { const d = new Date(ms); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
@@ -104,7 +105,7 @@ function publicProfile(db, uid) {
   const items = db.q('SELECT * FROM portfolio_items WHERE user_id=? AND visible=1 ORDER BY pos, created_at DESC').all(uid).map(i => itemView(db, i, { pub: true }));
   return {
     id: u.id, name: p.name, roles, title: p.title || (roles.includes('founder') && p.biz ? `Founder, ${p.biz}` : roles.map(r => ROLES[r].name).join(', ')),
-    loc: p.loc || '', bio: p.intro || '', offers: p.offers || [], needs: p.needs || [], sample: u.kind === 'seed',
+    loc: p.loc || '', bio: p.intro || '', headline: p.headline || '', offers: p.offers || [], needs: p.needs || [], sample: u.kind === 'seed',
     ...ratingOf(db, u), proof: proofSummary(db, u), badges: badgesOf(db, uid), items
   };
 }
@@ -132,20 +133,31 @@ ${i.link ? `<p><a href="${esc(i.link)}" rel="nofollow noopener noreferrer" targe
 ${i.partner && i.trust === 'confirmed' ? `<p class="mut">Confirmed by ${esc(i.partner.name)}</p>` : ''}
 </article>`;
   };
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  const initials = esc(String(pr.name || '?').split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase());
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14161a"><link rel="icon" href="/icon.svg"><link rel="manifest" href="/manifest.webmanifest">
 <title>${esc(pr.name)} · RELAY</title><meta name="description" content="${esc(pr.title)} on RELAY: ${pr.proof.verified} verified projects.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Caveat:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#14161a;--mut:#5d636e;--bg:#f6f3ef;--card:#fff;--acc:#ff5a36;--ok:#1f9d55;--line:#e7e2db}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
-main{max-width:680px;margin:0 auto;padding:28px 18px 60px}
-.hero{display:flex;gap:16px;align-items:center;margin-bottom:14px}
-.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:800 26px Archivo,sans-serif;flex:none;background:${role.color}}
-h1{font:800 30px/1.1 Archivo,sans-serif;margin:0}h3{margin:6px 0 8px;font-size:18px}p{margin:6px 0}
+:root{--ink:#14161a;--mut:#5d636e;--bg:#efebe6;--card:#fff;--acc:#ff5a36;--ok:#1f9d55;--line:#e2ddd5}
+*{box-sizing:border-box}html{background:#14161a}body{margin:0 auto;max-width:440px;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 0}
+header a{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:800 18px Archivo,sans-serif}
+main{padding:8px 16px calc(40px + env(safe-area-inset-bottom,0px))}
+.badge{width:min(300px,86%);margin:0 auto 18px;display:flex;flex-direction:column;align-items:center;animation:swing 1.2s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 0}
+@keyframes swing{0%{transform:rotate(-4deg)}50%{transform:rotate(2deg)}100%{transform:none}}
+.clip{width:84px;height:46px;margin-bottom:-10px;position:relative;z-index:1}
+.sleeve{width:100%;background:rgba(255,255,255,.45);border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:10px;box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.bdg{background:#fff;border-radius:8px;padding:16px 16px 12px}
+.bh{font:800 30px/.92 Archivo,sans-serif;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 14px}
+.ph{width:66%;aspect-ratio:1;margin:0 auto 12px;display:grid;place-items:center;font:800 54px Archivo,sans-serif;color:#14161a;background:linear-gradient(135deg,${role.color},${role.deep})}
+.bf{display:flex;align-items:baseline;gap:10px;border-bottom:1.5px dashed #b9b3aa;padding:6px 0 2px}.bf span{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);flex:none}
+.bf b{font:700 25px/1.1 Caveat,cursive;flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+h3{margin:6px 0 8px;font-size:18px}p{margin:6px 0}
 .mut{color:var(--mut);font-size:14px}.tags span{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin:2px 4px 2px 0;font-size:13px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
-.st{background:var(--card);border-radius:14px;padding:12px}.st b{display:block;font:800 24px Archivo,sans-serif}.st span{font-size:13px;color:var(--mut)}
-.card{background:var(--card);border-radius:18px;padding:16px 18px;margin:12px 0;box-shadow:0 1px 0 var(--line)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+.st{background:var(--card);border-radius:16px;padding:12px}.st b{display:block;font:800 24px Archivo,sans-serif}.st span{font-size:13px;color:var(--mut)}
+.card{background:var(--card);border-radius:18px;padding:16px;margin:12px 0}
 .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .trust{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;background:#eceae6}
 .t-verified{background:#e3f5ea;color:#13693a}.t-confirmed{background:#e6f0fb;color:#1d5e9e}
@@ -153,21 +165,24 @@ h1{font:800 30px/1.1 Archivo,sans-serif;margin:0}h3{margin:6px 0 8px;font-size:1
 .team{border-top:1px solid var(--line);padding-top:8px}
 blockquote{margin:10px 0;padding:8px 12px;background:var(--bg);border-radius:12px}cite{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:4px}
 .files a{display:inline-block;margin:0 10px 4px 0}a{color:#c2381a}
-.badge{display:inline-block;background:#ffd166;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700;margin:2px 4px 2px 0}
-.sample{background:#fff3cd;border-radius:12px;padding:8px 12px;font-size:14px;margin-bottom:12px}
-footer{margin-top:30px;text-align:center}.cta{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:12px 22px}
-@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
-</style></head><body><main>
+.pill{display:inline-block;background:#ffd166;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700;margin:2px 4px 2px 0}
+.sample{background:#fff3cd;border-radius:12px;padding:8px 12px;font-size:14px;margin:0 0 12px}
+.cta{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:block;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;border-radius:16px;padding:15px 22px;margin-top:24px;box-shadow:0 10px 24px rgba(255,90,54,.35)}
+@media(prefers-reduced-motion:reduce){.badge{animation:none}}
+</style></head><body>
+<header><a href="/">${relayMark(22, '#14161a', '#efebe6')}RELAY</a></header>
+<main>
 ${pr.sample ? '<p class="sample">This is a sample profile that shows how RELAY profiles look.</p>' : ''}
-<div class="hero"><div class="av" aria-hidden="true">${esc(String(pr.name || '?').split(' ').map(w => w[0]).slice(0, 2).join('').toUpperCase())}</div>
-<div><h1>${esc(pr.name)}</h1><p class="mut">${esc(pr.title)}${pr.loc ? ' · ' + esc(pr.loc) : ''}</p></div></div>
+<div class="badge">${badgeClip()}<div class="sleeve"><div class="bdg"><p class="bh">${esc(badgeLine({ ...pr, role: pr.roles[0] }))}</p>
+<div class="ph" aria-hidden="true">${initials}</div>
+<div class="bf"><span>Name</span><b>${esc(pr.name)}</b></div><div class="bf"><span>Occupation</span><b>${esc(pr.title)}</b></div></div></div></div>
 ${pr.bio ? `<p>${esc(pr.bio)}</p>` : ''}
-${pr.badges.length ? `<p>${pr.badges.map(b => `<span class="badge">${esc(b)}</span>`).join('')}</p>` : ''}
+${pr.badges.length ? `<p>${pr.badges.map(b => `<span class="pill">${esc(b)}</span>`).join('')}</p>` : ''}
 <div class="stats">${stat(pr.proof.verified, 'verified projects')}${stat(pr.proof.customers, 'customers helped')}${stat(pr.proof.onTime, 'finished on time')}${stat(pr.rating != null ? '★ ' + pr.rating : '–', pr.ratingCount ? `${pr.ratingCount} rating${pr.ratingCount === 1 ? '' : 's'}` : 'rating')}</div>
 ${pr.offers.length ? `<p class="tags"><b>Offers</b> ${pr.offers.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
 <h2 style="font:800 22px Archivo,sans-serif;margin:22px 0 4px">Proven work</h2>
 ${pr.items.length ? pr.items.map(card).join('') : '<p class="mut">No projects shown yet.</p>'}
-<footer><a class="cta" href="/">Collaborate on RELAY</a></footer>
+<a class="cta" href="/">Collaborate on RELAY</a>
 </main></body></html>`;
 }
 

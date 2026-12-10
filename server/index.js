@@ -10,8 +10,10 @@ const { publicProfile, renderPublicPage } = require('./proof');
 const { translatorFromEnv } = require('./translate');
 
 const PUBLIC = path.join(__dirname, '..', 'public');
-const STATIC = { '/': 'index.html', '/index.html': 'index.html', '/content.js': 'content.js' };
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
+const STATIC = { '/': 'index.html', '/index.html': 'index.html', '/content.js': 'content.js', '/logo.js': 'logo.js',
+  '/icon.svg': 'icon.svg', '/manifest.webmanifest': 'manifest.webmanifest' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml',
+  '.webmanifest': 'application/manifest+json' };
 const SECURITY = {
   'x-content-type-options': 'nosniff',
   'referrer-policy': 'same-origin',

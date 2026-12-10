@@ -79,12 +79,12 @@ test('older messages are translated on request after someone changes language', 
   assert.equal((await stranger.call('POST', `/collabs/${id}/translate`)).status, 404);
 });
 
-test('without a translator the app still works: English and Czech only, no chat translation', async () => {
+test('without a translator the app still works: only English and Czech are ready, no chat translation', async () => {
   bare = await startApp();
   const a = await member(bare.base, { name: 'No Trans' });
   const s = ok(await a.call('PATCH', '/me', { lang: 'cs' })).state;
   assert.equal(s.translation, false);
-  assert.deepEqual(s.languages.map(l => l.code).sort(), ['cs', 'en']);
+  assert.deepEqual(s.languages.filter(l => l.ready).map(l => l.code).sort(), ['cs', 'en']);
   assert.equal((await a.call('PATCH', '/me', { lang: 'de' })).status, 400);
   assert.equal((await client(bare.base).call('GET', '/i18n/de')).status, 404);
 });

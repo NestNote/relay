@@ -3,11 +3,18 @@
 // A translator is `async (texts: string[], to: string) => [{ text, from }]`, same order and count;
 // `from` is the ISO 639-1 code of the source language. Tests pass their own; production uses Claude.
 
+// Each language is listed in its own name; rtl marks right-to-left scripts.
 const LANGS = [
-  { code: 'en', name: 'English' }, { code: 'cs', name: 'Čeština' }, { code: 'sk', name: 'Slovenčina' },
-  { code: 'uk', name: 'Українська' }, { code: 'pl', name: 'Polski' }, { code: 'de', name: 'Deutsch' },
-  { code: 'es', name: 'Español' }, { code: 'fr', name: 'Français' }
-];
+  ['en', 'English'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['uk', 'Українська'], ['pl', 'Polski'],
+  ['de', 'Deutsch'], ['es', 'Español'], ['fr', 'Français'], ['it', 'Italiano'], ['pt', 'Português'],
+  ['nl', 'Nederlands'], ['ru', 'Русский'], ['be', 'Беларуская'], ['ro', 'Română'], ['hu', 'Magyar'],
+  ['bg', 'Български'], ['hr', 'Hrvatski'], ['sr', 'Srpski'], ['sl', 'Slovenščina'], ['el', 'Ελληνικά'],
+  ['tr', 'Türkçe'], ['sv', 'Svenska'], ['nb', 'Norsk'], ['da', 'Dansk'], ['fi', 'Suomi'],
+  ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['ka', 'ქართული'], ['hy', 'Հայերեն'],
+  ['kk', 'Қазақша'], ['ar', 'العربية', 1], ['he', 'עברית', 1], ['fa', 'فارسی', 1], ['ur', 'اردو', 1],
+  ['hi', 'हिन्दी'], ['bn', 'বাংলা'], ['id', 'Bahasa Indonesia'], ['ms', 'Bahasa Melayu'], ['vi', 'Tiếng Việt'],
+  ['th', 'ไทย'], ['fil', 'Filipino'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['sw', 'Kiswahili']
+].map(([code, name, rtl]) => ({ code, name, ...(rtl ? { rtl: true } : {}) }));
 const BUILT_IN = ['en', 'cs'];   // these work without a translator
 
 const SYSTEM = `You translate text for RELAY, an app where young founders, creators, marketers and student communities collaborate.
