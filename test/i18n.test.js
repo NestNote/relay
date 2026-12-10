@@ -2,6 +2,7 @@
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
 const { startApp, client, member, later, ok, sleep } = require('./helpers');
+const { UI_KEYS } = require('../server/i18n');
 
 // A stand-in for the real translator: marks text with the target language.
 const calls = [];
@@ -33,18 +34,15 @@ test('each person picks an app language; unknown languages are refused', async (
   assert.equal(s.translation, true);
 });
 
-test('Czech ships with the app; other languages are machine-translated once and cached', async () => {
+test('interface languages ship with the app and are served without the translator', async () => {
   const c = client(base);
   const cs = ok(await c.call('GET', '/i18n/cs'));
   assert.equal(cs.dict['Collabs'], 'Spolupráce');
   assert.deepEqual(ok(await c.call('GET', '/i18n/en')).dict, {});
   calls.length = 0;
   const de = ok(await c.call('GET', '/i18n/de'));
-  assert.equal(de.dict['Collabs'], '[de] Collabs');
-  const n = calls.length;
-  assert.ok(n >= 1);
-  ok(await c.call('GET', '/i18n/de'));
-  assert.equal(calls.length, n, 'the second request comes from the cache');
+  assert.equal(de.dict['Collabs'], 'Kooperationen');
+  assert.equal(calls.length, 0, 'a shipped dictionary costs no translation');
   assert.equal((await c.call('GET', '/i18n/xx')).status, 404);
 });
 
@@ -79,12 +77,26 @@ test('older messages are translated on request after someone changes language', 
   assert.equal((await stranger.call('POST', `/collabs/${id}/translate`)).status, 404);
 });
 
-test('without a translator the app still works: only English and Czech are ready, no chat translation', async () => {
+test('without a translator every interface language still works from built-in dictionaries; chat is not translated', async () => {
   bare = await startApp();
   const a = await member(bare.base, { name: 'No Trans' });
   const s = ok(await a.call('PATCH', '/me', { lang: 'cs' })).state;
   assert.equal(s.translation, false);
-  assert.deepEqual(s.languages.filter(l => l.ready).map(l => l.code).sort(), ['cs', 'en']);
-  assert.equal((await a.call('PATCH', '/me', { lang: 'de' })).status, 400);
-  assert.equal((await client(bare.base).call('GET', '/i18n/de')).status, 404);
+  assert.ok(s.languages.every(l => l.ready), 'not ready: ' + s.languages.filter(l => !l.ready).map(l => l.code));
+  ok(await a.call('PATCH', '/me', { lang: 'de' }));
+  const de = ok(await client(bare.base).call('GET', '/i18n/de')).dict;
+  assert.equal(de['Home'], 'Start');
+  assert.equal(Object.keys(de).length, UI_KEYS.length);
+  assert.equal((await client(bare.base).call('GET', '/i18n/xx')).status, 404);
+});
+
+test('every built-in dictionary covers every interface string', () => {
+  const fs = require('node:fs'), path = require('node:path');
+  const { LANGS, BUILT_IN } = require('../server/translate');
+  for (const { code } of LANGS) {
+    if (BUILT_IN.includes(code)) continue;
+    const d = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'server', 'locales', code + '.json'), 'utf8'));
+    const gaps = UI_KEYS.filter(k => !String(d[k] || '').trim());
+    assert.deepEqual(gaps, [], code + ' is missing strings');
+  }
 });

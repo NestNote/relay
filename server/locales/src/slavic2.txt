@@ -1,0 +1,1476 @@
+@@ pl
+0|Start
+1|Odkrywaj
+2|Współprace
+3|Wzrost
+4|Nauka
+5|Wstecz
+6|Zapisz
+7|Anuluj
+8|Gotowe
+9|Wyślij
+10|Dodaj
+11|Opublikuj
+12|Później
+13|Zobacz wszystkie
+14|Wszystkie
+15|Filtry
+16|Aktywne współprace
+17|Czeka na ciebie
+18|Nowe mocne dopasowania
+19|Brakujący klienci
+20|pierwszych klientów
+21|Proponowany krok
+22|Zacznij przeglądać
+23|Najlepsze dopasowania
+24|Aktywne współprace
+25|Następna misja
+26|Ostatnia aktywność
+27|Brak aktywnych współprac.
+28|Znajdź współpracowników
+29|Potwierdź ich pracę
+30|Nieprawda
+31|Potwierdź
+32|Twoje zestawy startowe
+33|Ludzie
+34|Okazje
+35|Mogę pomóc
+36|Poproś o dołączenie
+37|Twoja otwarta oferta
+38|Widzisz już wszystkich
+39|Zacznij od nowa
+40|Rola
+41|Dostępność
+42|Wszyscy
+43|Założyciele
+44|Twórcy
+45|Marketerzy
+46|Społeczności
+47|Dowolna
+48|Online
+49|Na żywo
+50|Brak otwartych okazji.
+51|Oferuje
+52|Szuka
+53|Wyślij propozycję
+54|Zaproś do zespołu
+55|Zobacz potwierdzone prace
+56|Nowe dopasowania
+57|Aktywne
+58|Propozycje
+59|Moje oferty
+60|Pracuj z więcej niż jedną osobą
+61|Znajdź zespół
+62|Zacznij od zera
+63|Nic tu jeszcze nie ma.
+64|Zamknij ofertę
+65|Brak otwartych ofert.
+66|Utwórz ofertę
+67|Propozycja dla ciebie
+68|Czeka na odpowiedź
+69|Potwierdź umowę
+70|W toku
+71|Zakończone
+72|Odrzucone
+73|Wyszedłeś
+74|Czat
+75|Zadania
+76|Zespół
+77|Umowa
+78|Pliki
+79|Wiadomość
+80|Dodaj zadanie
+81|Ktokolwiek
+82|Dowolny termin
+83|Brak plików.
+84|Brak zadań.
+85|Udostępnij plik
+86|przykład
+87|Pałeczka jest u ciebie
+88|Ty
+89|Moja część gotowa
+90|Potwierdź ukończenie
+91|Twoje następne zadanie czeka na zespół
+92|Wyniki i dowody
+93|Zapisz wynik
+94|Dodaj do portfolio
+95|W twoim portfolio
+96|Pokazuj pliki na stronach publicznych
+97|Oceń zespół
+98|Odrzuć
+99|Zmień
+100|Akceptuj
+101|Wycofaj
+102|Wycofaj propozycję
+103|Wycofaj projekt
+104|Podgląd: akceptują
+105|Zgadzam się na te warunki
+106|Sprawdź w zakładce Zespół
+107|Organizator
+108|W zespole
+109|Zaproszony
+110|Chce zmian
+111|Prosi o dołączenie
+112|Wyszedł
+113|Potwierdzone
+114|Niepotwierdzone
+115|Część gotowa
+116|Pracuje
+117|Usuń
+118|Wpuść
+119|Akceptuj zmiany
+120|Wolne miejsca
+121|Zaproś
+122|Zacznij z obecnymi
+123|Opuść projekt
+124|Wyjdź
+125|Zostań
+126|Termin
+127|Dajesz
+128|Otrzymujesz
+129|Dostajesz
+130|Rezultaty
+131|Prawa do treści
+132|Rezygnacja
+133|Wolne miejsce
+134|Jak to się zaczyna i kończy
+135|Jeśli ktoś zrezygnuje
+136|Przetłumaczono
+137|Pokaż oryginał
+138|Pokaż tłumaczenie
+139|Nowy projekt zespołowy
+140|Tytuł
+141|Jak działa zespół
+142|Wciąż szukamy (opcjonalnie)
+143|Nikt więcej
+144|Wybierz osobę
+145|Nikt
+146|Dają
+147|Dostają
+148|Rodzaj wymiany
+149|Zbuduj zespół
+150|Kręgi wymiany
+151|Rozpocznij ten krąg
+152|Ludzie do każdej twojej potrzeby
+153|Załóż zespół z tymi osobami
+154|Załóż zespół od zera
+155|Jeszcze nikogo
+156|Zapisz klienta
+157|Skąd przyszli klienci
+158|Misje wzrostu
+159|Ostatni klienci
+160|Zapisane ze źródłem
+161|Przychód, CZK
+162|Imię lub inicjały
+163|Skąd przyszedł
+164|Kwota, CZK
+165|Zapisz pierwszego klienta
+166|Profil
+167|Potwierdzone prace
+168|potwierdzone
+169|pozyskanych klientów
+170|na czas
+171|Dodaj pracę spoza RELAY
+172|Zobacz swoją stronę publiczną
+173|Konta demo nie mają strony publicznej.
+174|Ukryj
+175|Pokaż
+176|✓ Potwierdzone w RELAY
+177|✓ Potwierdzone przez partnera
+178|Deklarowane
+179|O tobie
+180|Imię
+181|Lokalizacja
+182|Umiejętności i doświadczenie
+183|Krótkie przedstawienie
+184|Współpraca
+185|Role
+186|Firma
+187|Nazwa firmy
+188|Produkt lub usługa
+189|Idealny klient
+190|Co mogę zaoferować
+191|Czego szukam
+192|Przejdź wprowadzenie ponownie
+193|Tryb początkującego
+194|Wł.
+195|Wył.
+196|Resetuj dane przykładowe
+197|Wyloguj się
+198|Język
+199|Tłumacz czaty automatycznie
+200|Przeglądasz prywatne demo
+201|Projekt
+202|Co zrobiłeś
+203|Wynik
+204|Link
+205|Pliki do pokazania
+206|Wiadomości na czacie są automatycznie tłumaczone na twój język. Naciśnij „Pokaż oryginał” pod wiadomością, aby zobaczyć, co napisano.
+207|Tłumaczenie czatów włączy się, gdy serwer będzie miał skonfigurowane tłumaczenie.
+208|To ten, kto buduje produkt
+209|To ten, kto tworzy treści
+210|To ten, kto niesie wieść
+211|To ten, kto przyciąga ludzi
+212|Zajęcie
+213|Napis na identyfikatorze
+214|Miasto lub strefa czasowa
+215|Współprace w RELAY odbywają się online, więc to tylko pomaga planować rozmowy.
+216|Szukaj
+217|Wymaga tłumaczenia na serwerze
+218|Ten język wymaga skonfigurowania tłumaczenia na serwerze.
+219|Podaj pałeczkę.
+220|Rośnijcie razem.
+221|Wymieniaj się online umiejętnościami, produktami i odbiorcami, aby zdobyć pierwszych 100 klientów. Bez budżetu na reklamę.
+222|Witaj ponownie
+223|Zaloguj się, aby zobaczyć dopasowania i współprace.
+224|lub
+225|Nowy w RELAY?
+226|Utwórz konto
+227|Demo to prywatny przykład tylko dla ciebie. Zostanie usunięte po 24 godzinach.
+228|Witaj w RELAY
+229|Dodaj zdjęcie
+230|Zmień zdjęcie
+231|Usuń zdjęcie
+232|Zdjęcie zapisane
+233|Zdjęcie usunięte
+234|Przesyłanie…
+235|Wybierz zdjęcie JPEG, PNG lub WebP.
+236|Imię i nazwisko
+237|E-mail
+238|Hasło
+239|Utwórz konto
+240|Zaloguj się
+241|Masz już konto?
+242|Zobacz demo bez konta
+243|Co najmniej 8 znaków.
+244|Akceptuję zasady społeczności i politykę prywatności
+@@ sk
+0|Domov
+1|Objavuj
+2|Spolupráce
+3|Rast
+4|Učenie
+5|Späť
+6|Uložiť
+7|Zrušiť
+8|Hotovo
+9|Odoslať
+10|Pridať
+11|Zverejniť
+12|Neskôr
+13|Zobraziť všetko
+14|Všetko
+15|Filtre
+16|Aktívne spolupráce
+17|Čaká na vás
+18|Nové silné zhody
+19|Zostáva zákazníkov
+20|prvých zákazníkov
+21|Odporúčaný krok
+22|Začať prezerať
+23|Najlepšie zhody
+24|Aktívne spolupráce
+25|Ďalšia misia
+26|Nedávna aktivita
+27|Zatiaľ žiadne aktívne spolupráce.
+28|Nájsť spolupracovníkov
+29|Potvrďte ich prácu
+30|Nepresné
+31|Potvrdiť
+32|Vaše štartovacie sady
+33|Ľudia
+34|Príležitosti
+35|Môžem pomôcť
+36|Požiadať o pridanie
+37|Vaša otvorená ponuka
+38|Videli ste všetkých
+39|Začať odznova
+40|Rola
+41|Dostupnosť
+42|Všetci
+43|Zakladatelia
+44|Tvorcovia
+45|Marketéri
+46|Komunity
+47|Ľubovoľné
+48|Online
+49|Osobne
+50|Momentálne žiadne otvorené príležitosti.
+51|Ponúka
+52|Hľadá
+53|Poslať návrh
+54|Pozvať do tímu
+55|Pozrieť overenú prácu
+56|Nové zhody
+57|Aktívne
+58|Návrhy
+59|Moje ponuky
+60|Pracovať s viacerými ľuďmi
+61|Nájsť tím
+62|Začať od nuly
+63|Zatiaľ tu nič nie je.
+64|Zavrieť ponuku
+65|Žiadne otvorené ponuky.
+66|Vytvoriť ponuku
+67|Návrh pre vás
+68|Čaká na odpoveď
+69|Potvrďte dohodu
+70|Prebieha
+71|Dokončené
+72|Odmietnuté
+73|Odišli ste
+74|Chat
+75|Úlohy
+76|Tím
+77|Dohoda
+78|Súbory
+79|Správa
+80|Pridať úlohu
+81|Ktokoľvek
+82|Kedykoľvek
+83|Zatiaľ žiadne súbory.
+84|Zatiaľ žiadne úlohy.
+85|Zdieľať súbor
+86|ukážka
+87|Štafeta je u vás
+88|Vy
+89|Moja časť je hotová
+90|Potvrdiť dokončenie
+91|Vaša ďalšia úloha čaká na tím
+92|Výsledky a dôkazy
+93|Zapísať
+94|Pridať do portfólia
+95|Vo vašom portfóliu
+96|Zobrazovať súbory na verejných stránkach
+97|Ohodnoťte tím
+98|Odmietnuť
+99|Zmeniť
+100|Prijať
+101|Stiahnuť
+102|Stiahnuť návrh
+103|Stiahnuť projekt
+104|Ukážka: súhlasia
+105|Súhlasím s týmito podmienkami
+106|Skontrolovať v Tíme
+107|Organizátor
+108|V tíme
+109|Pozvaný
+110|Chce zmeny
+111|Žiada o pridanie
+112|Odišiel
+113|Potvrdené
+114|Nepotvrdené
+115|Časť hotová
+116|Pracuje
+117|Odstrániť
+118|Pustiť dnu
+119|Prijať zmeny
+120|Voľné miesta
+121|Pozvať
+122|Začať s tými, kto sú
+123|Opustiť projekt
+124|Odísť
+125|Zostať
+126|Termín
+127|Dávate
+128|Dostávate
+129|Získate
+130|Výstupy
+131|Práva k obsahu
+132|Zrušenie
+133|Voľné miesto
+134|Ako sa začína a končí
+135|Ak niekto odstúpi
+136|Preložené
+137|Zobraziť originál
+138|Zobraziť preklad
+139|Nový tímový projekt
+140|Názov
+141|Ako tím funguje
+142|Ešte hľadáme (voliteľné)
+143|Nikto ďalší
+144|Vyberte niekoho
+145|Nikto
+146|Dávajú
+147|Dostanú
+148|Typ výmeny
+149|Zostaviť tím
+150|Výmenné kruhy
+151|Spustiť tento kruh
+152|Ľudia pre každú vašu potrebu
+153|Založiť tím s týmito ľuďmi
+154|Založiť tím od nuly
+155|Zatiaľ nikto
+156|Zapísať zákazníka
+157|Odkiaľ prišli zákazníci
+158|Rastové misie
+159|Najnovší zákazníci
+160|Zapísané so zdrojom
+161|Tržby, CZK
+162|Meno alebo iniciály
+163|Odkiaľ prišli
+164|Suma, CZK
+165|Zapíšte prvého zákazníka
+166|Profil
+167|Overená práca
+168|overené
+169|získaných zákazníkov
+170|načas
+171|Pridať prácu mimo RELAY
+172|Pozrieť verejnú stránku
+173|Demo účty nemajú verejnú stránku.
+174|Skryť
+175|Zobraziť
+176|✓ Overené na RELAY
+177|✓ Potvrdené partnerom
+178|Uvedené autorom
+179|O vás
+180|Meno
+181|Poloha
+182|Zručnosti a skúsenosti
+183|Krátke predstavenie
+184|Spolupráca
+185|Roly
+186|Podnikanie
+187|Názov firmy
+188|Produkt alebo služba
+189|Ideálny zákazník
+190|Čo môžem ponúknuť
+191|Čo hľadám
+192|Znova prejsť úvodom
+193|Režim začiatočníka
+194|Zap.
+195|Vyp.
+196|Obnoviť ukážkové dáta
+197|Odhlásiť sa
+198|Jazyk
+199|Automaticky prekladať chaty
+200|Prezeráte si súkromné demo
+201|Projekt
+202|Čo ste urobili
+203|Výsledok
+204|Odkaz
+205|Súbory na zobrazenie
+206|Správy v chate sa automaticky prekladajú do vášho jazyka. Stlačte „Zobraziť originál“ pod správou a uvidíte pôvodný text.
+207|Preklad chatov sa zapne, keď bude mať server nastavený preklad.
+208|Toto je ten, kto stavia produkt
+209|Toto je ten, kto tvorí obsah
+210|Toto je ten, kto šíri správu
+211|Toto je ten, kto privedie ľudí
+212|Povolanie
+213|Text na visačke
+214|Mesto alebo časové pásmo
+215|Spolupráce na RELAY prebiehajú online, takže to len pomáha plánovať hovory.
+216|Hľadať
+217|Vyžaduje preklad na serveri
+218|Tento jazyk vyžaduje nastavený preklad na serveri.
+219|Odovzdaj štafetu.
+220|Rastite spolu.
+221|Vymieňajte si online zručnosti, produkty a publikum a získajte prvých 100 zákazníkov. Bez rozpočtu na reklamu.
+222|Vitajte späť
+223|Prihláste sa a uvidíte svoje zhody a spolupráce.
+224|alebo
+225|Ste na RELAY noví?
+226|Vytvoriť účet
+227|Demo je súkromná ukážka len pre vás. Po 24 hodinách sa vymaže.
+228|Vitajte v RELAY
+229|Pridať fotku
+230|Zmeniť fotku
+231|Odstrániť fotku
+232|Fotka uložená
+233|Fotka odstránená
+234|Nahráva sa…
+235|Vyberte fotku vo formáte JPEG, PNG alebo WebP.
+236|Celé meno
+237|E-mail
+238|Heslo
+239|Vytvoriť účet
+240|Prihlásiť sa
+241|Už máte účet?
+242|Vyskúšať demo bez účtu
+243|Aspoň 8 znakov.
+244|Súhlasím s pravidlami komunity a zásadami ochrany súkromia
+@@ bg
+0|Начало
+1|Откривай
+2|Сътрудничества
+3|Растеж
+4|Учене
+5|Назад
+6|Запази
+7|Отказ
+8|Готово
+9|Изпрати
+10|Добави
+11|Публикувай
+12|По-късно
+13|Виж всички
+14|Всички
+15|Филтри
+16|Активни сътрудничества
+17|Чака те
+18|Нови силни съвпадения
+19|Оставащи клиенти
+20|първи клиенти
+21|Предложено действие
+22|Започни да разглеждаш
+23|Най-добри съвпадения
+24|Активни сътрудничества
+25|Следваща мисия
+26|Последна активност
+27|Все още няма активни сътрудничества.
+28|Намери партньори
+29|Потвърди работата им
+30|Не е точно
+31|Потвърди
+32|Твоите стартови пакети
+33|Хора
+34|Възможности
+35|Мога да помогна
+36|Помоли да се присъединиш
+37|Твоята отворена оферта
+38|Видя всички
+39|Започни отначало
+40|Роля
+41|Наличност
+42|Всички
+43|Основатели
+44|Създатели
+45|Маркетолози
+46|Общности
+47|Всякаква
+48|Онлайн
+49|На живо
+50|В момента няма отворени възможности.
+51|Предлага
+52|Търси
+53|Изпрати предложение
+54|Покани в екип
+55|Виж доказаната работа
+56|Нови съвпадения
+57|Активни
+58|Предложения
+59|Моите оферти
+60|Работи с повече от един човек
+61|Намери екип
+62|Започни от нулата
+63|Тук още няма нищо.
+64|Затвори офертата
+65|Няма отворени оферти.
+66|Създай оферта
+67|Предложение за теб
+68|Чака отговор
+69|Потвърди споразумението
+70|В процес
+71|Завършено
+72|Отказано
+73|Ти напусна
+74|Чат
+75|Задачи
+76|Екип
+77|Споразумение
+78|Файлове
+79|Съобщение
+80|Добави задача
+81|Всеки
+82|По всяко време
+83|Все още няма файлове.
+84|Все още няма задачи.
+85|Сподели файл
+86|пример
+87|Щафетата е у теб
+88|Ти
+89|Моята част е готова
+90|Потвърди завършването
+91|Следващата ти задача чака екипа
+92|Резултати и доказателства
+93|Запиши
+94|Добави в портфолиото
+95|В портфолиото ти
+96|Показвай файловете на публичните страници
+97|Оцени екипа
+98|Откажи
+99|Промени
+100|Приеми
+101|Оттегли
+102|Оттегли предложението
+103|Оттегли проекта
+104|Преглед: те приемат
+105|Съгласен съм с тези условия
+106|Прегледай в Екип
+107|Организатор
+108|В екипа
+109|Поканен
+110|Иска промени
+111|Иска да се присъедини
+112|Напусна
+113|Потвърдено
+114|Непотвърдено
+115|Частта е готова
+116|Работи
+117|Премахни
+118|Пусни ги
+119|Приеми промените
+120|Свободни места
+121|Покани
+122|Започни с наличните
+123|Напусни проекта
+124|Напусни
+125|Остани
+126|Краен срок
+127|Даваш
+128|Получаваш
+129|Получаваш
+130|Резултати
+131|Права върху съдържанието
+132|Прекратяване
+133|Свободно място
+134|Как започва и завършва
+135|Ако някой се откаже
+136|Преведено
+137|Покажи оригинала
+138|Покажи превода
+139|Нов екипен проект
+140|Заглавие
+141|Как работи екипът
+142|Все още търсим (по избор)
+143|Никой друг
+144|Избери човек
+145|Никой
+146|Те дават
+147|Те получават
+148|Вид размяна
+149|Сформирай екип
+150|Кръгове за размяна
+151|Започни този кръг
+152|Хора за всяка твоя нужда
+153|Сформирай екип с тези хора
+154|Сформирай екип от нулата
+155|Все още никой
+156|Запиши клиент
+157|Откъде дойдоха клиентите
+158|Мисии за растеж
+159|Последни клиенти
+160|Записан с източник
+161|Приходи, CZK
+162|Име или инициали
+163|Откъде дойде
+164|Сума, CZK
+165|Запиши първия си клиент
+166|Профил
+167|Доказана работа
+168|потвърдени
+169|привлечени клиенти
+170|навреме
+171|Добави работа извън RELAY
+172|Виж публичната си страница
+173|Демо профилите нямат публична страница.
+174|Скрий
+175|Покажи
+176|✓ Потвърдено в RELAY
+177|✓ Потвърдено от партньор
+178|По думите на автора
+179|За теб
+180|Име
+181|Местоположение
+182|Умения и опит
+183|Кратко представяне
+184|Сътрудничество
+185|Роли
+186|Бизнес
+187|Име на бизнеса
+188|Продукт или услуга
+189|Идеален клиент
+190|Какво мога да предложа
+191|Какво търся
+192|Мини въведението отново
+193|Режим за начинаещи
+194|Вкл.
+195|Изкл.
+196|Нулирай примерните данни
+197|Изход
+198|Език
+199|Превеждай чатовете автоматично
+200|Разглеждаш лично демо
+201|Проект
+202|Какво направи
+203|Резултат
+204|Връзка
+205|Файлове за показване
+206|Съобщенията в чата се превеждат автоматично на твоя език. Натисни „Покажи оригинала“ под съобщението, за да видиш какво е написано.
+207|Преводът на чатовете се включва, когато на сървъра е настроен превод.
+208|Това е този, който създава продукта
+209|Това е този, който прави съдържанието
+210|Това е този, който разпространява новината
+211|Това е този, който води хората
+212|Професия
+213|Надпис на бадж
+214|Град или часова зона
+215|Сътрудничествата в RELAY са онлайн, така че това само помага да планираш разговори.
+216|Търсене
+217|Нужен е превод на сървъра
+218|Този език изисква настроен превод на сървъра.
+219|Предай щафетата.
+220|Растете заедно.
+221|Разменяйте онлайн умения, продукти и аудитории, за да спечелите първите си 100 клиенти. Без рекламен бюджет.
+222|Добре дошъл отново
+223|Влез, за да видиш съвпаденията и сътрудничествата си.
+224|или
+225|Нов в RELAY?
+226|Създай профил
+227|Демото е личен пример само за теб. Изтрива се след 24 часа.
+228|Добре дошъл в RELAY
+229|Добави снимка
+230|Смени снимката
+231|Премахни снимката
+232|Снимката е запазена
+233|Снимката е премахната
+234|Качване…
+235|Избери снимка във формат JPEG, PNG или WebP.
+236|Пълно име
+237|Имейл
+238|Парола
+239|Създай профил
+240|Вход
+241|Вече имаш профил?
+242|Разгледай демото без профил
+243|Поне 8 знака.
+244|Приемам правилата на общността и политиката за поверителност
+@@ sr
+0|Почетна
+1|Откриј
+2|Сарадње
+3|Раст
+4|Учење
+5|Назад
+6|Сачувај
+7|Откажи
+8|Готово
+9|Пошаљи
+10|Додај
+11|Објави
+12|Касније
+13|Прикажи све
+14|Све
+15|Филтери
+16|Активне сарадње
+17|Чека те
+18|Нова јака поклапања
+19|Преостало купаца
+20|првих купаца
+21|Предложени корак
+22|Почни да прегледаш
+23|Најбоља поклапања
+24|Активне сарадње
+25|Следећа мисија
+26|Недавна активност
+27|Још нема активних сарадњи.
+28|Пронађи сараднике
+29|Потврди њихов рад
+30|Није тачно
+31|Потврди
+32|Твоји почетни сетови
+33|Људи
+34|Прилике
+35|Могу да помогнем
+36|Затражи да се придружиш
+37|Твоја отворена понуда
+38|Видео си све
+39|Почни испочетка
+40|Улога
+41|Доступност
+42|Сви
+43|Оснивачи
+44|Креатори
+45|Маркетари
+46|Заједнице
+47|Било која
+48|Онлајн
+49|Уживо
+50|Тренутно нема отворених прилика.
+51|Нуди
+52|Тражи
+53|Пошаљи предлог
+54|Позови у тим
+55|Погледај доказани рад
+56|Нова поклапања
+57|Активно
+58|Предлози
+59|Моје понуде
+60|Ради са више људи
+61|Пронађи тим
+62|Почни од нуле
+63|Овде још нема ничега.
+64|Затвори понуду
+65|Нема отворених понуда.
+66|Направи понуду
+67|Предлог за тебе
+68|Чека одговор
+69|Потврди договор
+70|У току
+71|Завршено
+72|Одбијено
+73|Изашао си
+74|Ћаскање
+75|Задаци
+76|Тим
+77|Договор
+78|Фајлови
+79|Порука
+80|Додај задатак
+81|Било ко
+82|Било када
+83|Још нема фајлова.
+84|Још нема задатака.
+85|Подели фајл
+86|пример
+87|Штафета је код тебе
+88|Ти
+89|Мој део је готов
+90|Потврди завршетак
+91|Твој следећи задатак чека тим
+92|Резултати и докази
+93|Забележи
+94|Додај у портфолио
+95|У твом портфолију
+96|Прикажи фајлове на јавним страницама
+97|Оцени тим
+98|Одбиј
+99|Измени
+100|Прихвати
+101|Повуци
+102|Повуци предлог
+103|Повуци пројекат
+104|Преглед: прихватају
+105|Слажем се са овим условима
+106|Погледај у Тиму
+107|Организатор
+108|У тиму
+109|Позван
+110|Тражи измене
+111|Тражи да се придружи
+112|Изашао
+113|Потврђено
+114|Није потврђено
+115|Део готов
+116|Ради
+117|Уклони
+118|Пусти их
+119|Прихвати измене
+120|Слободна места
+121|Позови
+122|Почни са онима који су ту
+123|Напусти пројекат
+124|Напусти
+125|Остани
+126|Рок
+127|Ти дајеш
+128|Ти добијаш
+129|Добијаш
+130|Испоруке
+131|Власништво над садржајем
+132|Отказивање
+133|Слободно место
+134|Како почиње и завршава се
+135|Ако неко одустане
+136|Преведено
+137|Прикажи оригинал
+138|Прикажи превод
+139|Нови тимски пројекат
+140|Наслов
+141|Како тим ради
+142|Још тражимо (опционо)
+143|Нико други
+144|Изабери некога
+145|Нико
+146|Они дају
+147|Они добијају
+148|Врста размене
+149|Направи тим
+150|Кругови размене
+151|Покрени овај круг
+152|Људи за сваку твоју потребу
+153|Покрени тим са овим људима
+154|Покрени тим од нуле
+155|Још нико
+156|Забележи купца
+157|Одакле су дошли купци
+158|Мисије раста
+159|Најновији купци
+160|Забележено са извором
+161|Приход, CZK
+162|Име или иницијали
+163|Одакле су дошли
+164|Износ, CZK
+165|Забележи првог купца
+166|Профил
+167|Доказани рад
+168|потврђено
+169|доведених купаца
+170|на време
+171|Додај рад ван RELAY
+172|Погледај своју јавну страницу
+173|Демо налози немају јавну страницу.
+174|Сакриј
+175|Прикажи
+176|✓ Потврђено на RELAY
+177|✓ Потврдио партнер
+178|Према аутору
+179|О теби
+180|Име
+181|Локација
+182|Вештине и искуство
+183|Кратко представљање
+184|Сарадња
+185|Улоге
+186|Посао
+187|Назив посла
+188|Производ или услуга
+189|Идеалан купац
+190|Шта могу да понудим
+191|Шта тражим
+192|Понови упознавање
+193|Режим за почетнике
+194|Укљ.
+195|Искљ.
+196|Ресетуј пример података
+197|Одјави се
+198|Језик
+199|Аутоматски преводи ћаскања
+200|Прегледаш приватни демо
+201|Пројекат
+202|Шта си урадио
+203|Резултат
+204|Линк
+205|Фајлови за приказ
+206|Поруке у ћаскању се аутоматски преводе на твој језик. Притисни „Прикажи оригинал“ испод поруке да видиш шта је написано.
+207|Превод ћаскања се укључује када сервер има подешен превод.
+208|Ово је онај ко гради производ
+209|Ово је онај ко прави садржај
+210|Ово је онај ко шири вест
+211|Ово је онај ко доводи људе
+212|Занимање
+213|Текст на беџу
+214|Град или временска зона
+215|Сарадње на RELAY се одвијају онлајн, па ово само помаже у планирању позива.
+216|Претрага
+217|Потребан је превод на серверу
+218|За овај језик је потребно подесити превод на серверу.
+219|Предај штафету.
+220|Растите заједно.
+221|Размењујте онлајн вештине, производе и публику да освојите првих 100 купаца. Без буџета за рекламе.
+222|Добро дошао назад
+223|Пријави се да видиш поклапања и сарадње.
+224|или
+225|Нов си на RELAY?
+226|Направи налог
+227|Демо је приватни пример само за тебе. Брише се после 24 сата.
+228|Добро дошао у RELAY
+229|Додај фотографију
+230|Промени фотографију
+231|Уклони фотографију
+232|Фотографија сачувана
+233|Фотографија уклоњена
+234|Отпремање…
+235|Изабери JPEG, PNG или WebP фотографију.
+236|Пуно име
+237|Имејл
+238|Лозинка
+239|Направи налог
+240|Пријави се
+241|Већ имаш налог?
+242|Погледај демо без налога
+243|Најмање 8 знакова.
+244|Прихватам правила заједнице и политику приватности
+@@ hr
+0|Početna
+1|Otkrij
+2|Suradnje
+3|Rast
+4|Učenje
+5|Natrag
+6|Spremi
+7|Odustani
+8|Gotovo
+9|Pošalji
+10|Dodaj
+11|Objavi
+12|Kasnije
+13|Prikaži sve
+14|Sve
+15|Filtri
+16|Aktivne suradnje
+17|Čeka te
+18|Nova jaka podudaranja
+19|Preostalo kupaca
+20|prvih kupaca
+21|Predloženi korak
+22|Počni pregledavati
+23|Najbolja podudaranja
+24|Aktivne suradnje
+25|Sljedeća misija
+26|Nedavna aktivnost
+27|Još nema aktivnih suradnji.
+28|Pronađi suradnike
+29|Potvrdi njihov rad
+30|Nije točno
+31|Potvrdi
+32|Tvoji početni setovi
+33|Ljudi
+34|Prilike
+35|Mogu pomoći
+36|Zatraži pridruživanje
+37|Tvoja otvorena ponuda
+38|Vidio si sve
+39|Počni ispočetka
+40|Uloga
+41|Dostupnost
+42|Svi
+43|Osnivači
+44|Kreatori
+45|Marketinški stručnjaci
+46|Zajednice
+47|Bilo koja
+48|Online
+49|Uživo
+50|Trenutačno nema otvorenih prilika.
+51|Nudi
+52|Traži
+53|Pošalji prijedlog
+54|Pozovi u tim
+55|Pogledaj dokazani rad
+56|Nova podudaranja
+57|Aktivno
+58|Prijedlozi
+59|Moje ponude
+60|Radi s više ljudi
+61|Pronađi tim
+62|Počni od nule
+63|Ovdje još nema ničega.
+64|Zatvori ponudu
+65|Nema otvorenih ponuda.
+66|Izradi ponudu
+67|Prijedlog za tebe
+68|Čeka odgovor
+69|Potvrdi dogovor
+70|U tijeku
+71|Završeno
+72|Odbijeno
+73|Izašao si
+74|Chat
+75|Zadaci
+76|Tim
+77|Dogovor
+78|Datoteke
+79|Poruka
+80|Dodaj zadatak
+81|Bilo tko
+82|Bilo kada
+83|Još nema datoteka.
+84|Još nema zadataka.
+85|Podijeli datoteku
+86|primjer
+87|Štafeta je kod tebe
+88|Ti
+89|Moj dio je gotov
+90|Potvrdi završetak
+91|Tvoj sljedeći zadatak čeka tim
+92|Rezultati i dokazi
+93|Zabilježi
+94|Dodaj u portfelj
+95|U tvom portfelju
+96|Prikaži datoteke na javnim stranicama
+97|Ocijeni tim
+98|Odbij
+99|Promijeni
+100|Prihvati
+101|Povuci
+102|Povuci prijedlog
+103|Povuci projekt
+104|Pregled: prihvaćaju
+105|Slažem se s ovim uvjetima
+106|Pregledaj u Timu
+107|Organizator
+108|U timu
+109|Pozvan
+110|Traži izmjene
+111|Traži pridruživanje
+112|Izašao
+113|Potvrđeno
+114|Nije potvrđeno
+115|Dio gotov
+116|Radi
+117|Ukloni
+118|Pusti ih
+119|Prihvati izmjene
+120|Slobodna mjesta
+121|Pozovi
+122|Počni s onima koji su tu
+123|Napusti projekt
+124|Napusti
+125|Ostani
+126|Rok
+127|Ti daješ
+128|Ti dobivaš
+129|Dobivaš
+130|Isporuke
+131|Vlasništvo nad sadržajem
+132|Otkazivanje
+133|Slobodno mjesto
+134|Kako počinje i završava
+135|Ako netko odustane
+136|Prevedeno
+137|Prikaži izvornik
+138|Prikaži prijevod
+139|Novi timski projekt
+140|Naslov
+141|Kako tim radi
+142|Još tražimo (neobavezno)
+143|Nitko drugi
+144|Odaberi nekoga
+145|Nitko
+146|Oni daju
+147|Oni dobivaju
+148|Vrsta razmjene
+149|Složi tim
+150|Krugovi razmjene
+151|Pokreni ovaj krug
+152|Ljudi za svaku tvoju potrebu
+153|Pokreni tim s ovim ljudima
+154|Pokreni tim od nule
+155|Još nitko
+156|Zabilježi kupca
+157|Odakle su došli kupci
+158|Misije rasta
+159|Najnoviji kupci
+160|Zabilježeno s izvorom
+161|Prihod, CZK
+162|Ime ili inicijali
+163|Odakle su došli
+164|Iznos, CZK
+165|Zabilježi prvog kupca
+166|Profil
+167|Dokazani rad
+168|potvrđeno
+169|dovedenih kupaca
+170|na vrijeme
+171|Dodaj rad izvan RELAY-a
+172|Pogledaj svoju javnu stranicu
+173|Demo računi nemaju javnu stranicu.
+174|Sakrij
+175|Prikaži
+176|✓ Potvrđeno na RELAY-u
+177|✓ Potvrdio partner
+178|Prema autoru
+179|O tebi
+180|Ime
+181|Lokacija
+182|Vještine i iskustvo
+183|Kratko predstavljanje
+184|Suradnja
+185|Uloge
+186|Posao
+187|Naziv posla
+188|Proizvod ili usluga
+189|Idealan kupac
+190|Što mogu ponuditi
+191|Što tražim
+192|Ponovi upoznavanje
+193|Način za početnike
+194|Uklj.
+195|Isklj.
+196|Vrati primjer podataka
+197|Odjava
+198|Jezik
+199|Automatski prevodi chatove
+200|Pregledavaš privatni demo
+201|Projekt
+202|Što si napravio
+203|Rezultat
+204|Poveznica
+205|Datoteke za prikaz
+206|Poruke u chatu automatski se prevode na tvoj jezik. Pritisni „Prikaži izvornik” ispod poruke da vidiš što je napisano.
+207|Prijevod chatova uključuje se kad poslužitelj ima postavljen prijevod.
+208|Ovo je onaj tko gradi proizvod
+209|Ovo je onaj tko stvara sadržaj
+210|Ovo je onaj tko širi vijest
+211|Ovo je onaj tko dovodi ljude
+212|Zanimanje
+213|Tekst na iskaznici
+214|Grad ili vremenska zona
+215|Suradnje na RELAY-u odvijaju se online, pa ovo samo pomaže planirati pozive.
+216|Pretraži
+217|Potreban je prijevod na poslužitelju
+218|Za ovaj jezik treba postaviti prijevod na poslužitelju.
+219|Predaj štafetu.
+220|Rastite zajedno.
+221|Razmjenjujte online vještine, proizvode i publiku da osvojite prvih 100 kupaca. Bez budžeta za oglase.
+222|Dobro došao natrag
+223|Prijavi se da vidiš podudaranja i suradnje.
+224|ili
+225|Nov si na RELAY-u?
+226|Izradi račun
+227|Demo je privatni primjer samo za tebe. Briše se nakon 24 sata.
+228|Dobro došao u RELAY
+229|Dodaj fotografiju
+230|Promijeni fotografiju
+231|Ukloni fotografiju
+232|Fotografija spremljena
+233|Fotografija uklonjena
+234|Prijenos…
+235|Odaberi JPEG, PNG ili WebP fotografiju.
+236|Puno ime
+237|E-pošta
+238|Lozinka
+239|Izradi račun
+240|Prijava
+241|Već imaš račun?
+242|Pogledaj demo bez računa
+243|Najmanje 8 znakova.
+244|Prihvaćam pravila zajednice i pravila privatnosti
+@@ sl
+0|Domov
+1|Odkrivaj
+2|Sodelovanja
+3|Rast
+4|Učenje
+5|Nazaj
+6|Shrani
+7|Prekliči
+8|Končano
+9|Pošlji
+10|Dodaj
+11|Objavi
+12|Pozneje
+13|Prikaži vse
+14|Vse
+15|Filtri
+16|Aktivna sodelovanja
+17|Čaka te
+18|Nova močna ujemanja
+19|Manjkajoče stranke
+20|prvih strank
+21|Predlagani korak
+22|Začni brskati
+23|Najboljša ujemanja
+24|Aktivna sodelovanja
+25|Naslednja misija
+26|Nedavna dejavnost
+27|Še ni aktivnih sodelovanj.
+28|Poišči sodelavce
+29|Potrdi njihovo delo
+30|Ni točno
+31|Potrdi
+32|Tvoji začetni kompleti
+33|Ljudje
+34|Priložnosti
+35|Lahko pomagam
+36|Prosi za pridružitev
+37|Tvoja odprta ponudba
+38|Videl si vse
+39|Začni znova
+40|Vloga
+41|Razpoložljivost
+42|Vsi
+43|Ustanovitelji
+44|Ustvarjalci
+45|Tržniki
+46|Skupnosti
+47|Katera koli
+48|Na spletu
+49|V živo
+50|Trenutno ni odprtih priložnosti.
+51|Ponuja
+52|Išče
+53|Pošlji predlog
+54|Povabi v ekipo
+55|Oglej si dokazano delo
+56|Nova ujemanja
+57|Aktivno
+58|Predlogi
+59|Moje ponudbe
+60|Delaj z več ljudmi
+61|Poišči ekipo
+62|Začni iz nič
+63|Tu še ni ničesar.
+64|Zapri ponudbo
+65|Ni odprtih ponudb.
+66|Ustvari ponudbo
+67|Predlog zate
+68|Čaka na odgovor
+69|Potrdi dogovor
+70|V teku
+71|Končano
+72|Zavrnjeno
+73|Izstopil si
+74|Klepet
+75|Naloge
+76|Ekipa
+77|Dogovor
+78|Datoteke
+79|Sporočilo
+80|Dodaj nalogo
+81|Kdor koli
+82|Kadar koli
+83|Še ni datotek.
+84|Še ni nalog.
+85|Deli datoteko
+86|primer
+87|Štafeta je pri tebi
+88|Ti
+89|Moj del je končan
+90|Potrdi dokončanje
+91|Tvoja naslednja naloga čaka na ekipo
+92|Rezultati in dokazi
+93|Zabeleži
+94|Dodaj v portfelj
+95|V tvojem portfelju
+96|Prikaži datoteke na javnih straneh
+97|Oceni ekipo
+98|Zavrni
+99|Spremeni
+100|Sprejmi
+101|Umakni
+102|Umakni predlog
+103|Umakni projekt
+104|Predogled: sprejmejo
+105|Strinjam se s temi pogoji
+106|Preglej v Ekipi
+107|Organizator
+108|V ekipi
+109|Povabljen
+110|Želi spremembe
+111|Prosi za pridružitev
+112|Izstopil
+113|Potrjeno
+114|Ni potrjeno
+115|Del končan
+116|Dela
+117|Odstrani
+118|Spusti jih
+119|Sprejmi spremembe
+120|Prosta mesta
+121|Povabi
+122|Začni s tistimi, ki so tu
+123|Zapusti projekt
+124|Zapusti
+125|Ostani
+126|Rok
+127|Daješ
+128|Prejmeš
+129|Dobiš
+130|Rezultati dela
+131|Lastništvo vsebine
+132|Preklic
+133|Prosto mesto
+134|Kako se začne in konča
+135|Če kdo odstopi
+136|Prevedeno
+137|Prikaži izvirnik
+138|Prikaži prevod
+139|Nov ekipni projekt
+140|Naslov
+141|Kako ekipa deluje
+142|Še iščemo (neobvezno)
+143|Nihče drug
+144|Izberi nekoga
+145|Nihče
+146|Dajo
+147|Dobijo
+148|Vrsta izmenjave
+149|Sestavi ekipo
+150|Krogi izmenjave
+151|Začni ta krog
+152|Ljudje za vsako tvojo potrebo
+153|Začni ekipo s temi ljudmi
+154|Začni ekipo iz nič
+155|Še nihče
+156|Zabeleži stranko
+157|Od kod so prišle stranke
+158|Misije rasti
+159|Najnovejše stranke
+160|Zabeleženo z virom
+161|Prihodki, CZK
+162|Ime ali začetnice
+163|Od kod so prišli
+164|Znesek, CZK
+165|Zabeleži prvo stranko
+166|Profil
+167|Dokazano delo
+168|potrjeno
+169|pridobljenih strank
+170|pravočasno
+171|Dodaj delo zunaj RELAY
+172|Oglej si svojo javno stran
+173|Demo računi nimajo javne strani.
+174|Skrij
+175|Prikaži
+176|✓ Potrjeno na RELAY
+177|✓ Potrdil partner
+178|Po navedbah avtorja
+179|O tebi
+180|Ime
+181|Lokacija
+182|Spretnosti in izkušnje
+183|Kratka predstavitev
+184|Sodelovanje
+185|Vloge
+186|Posel
+187|Ime podjetja
+188|Izdelek ali storitev
+189|Idealna stranka
+190|Kaj lahko ponudim
+191|Kaj iščem
+192|Ponovi uvod
+193|Način za začetnike
+194|Vklj.
+195|Izklj.
+196|Ponastavi vzorčne podatke
+197|Odjava
+198|Jezik
+199|Samodejno prevajaj klepete
+200|Brskaš po zasebnem demu
+201|Projekt
+202|Kaj si naredil
+203|Rezultat
+204|Povezava
+205|Datoteke za prikaz
+206|Sporočila v klepetu se samodejno prevedejo v tvoj jezik. Pritisni »Prikaži izvirnik« pod sporočilom, da vidiš, kaj je bilo napisano.
+207|Prevajanje klepetov se vklopi, ko ima strežnik nastavljeno prevajanje.
+208|To je tisti, ki gradi izdelek
+209|To je tisti, ki ustvarja vsebino
+210|To je tisti, ki širi besedo
+211|To je tisti, ki pripelje ljudi
+212|Poklic
+213|Napis na priponki
+214|Mesto ali časovni pas
+215|Sodelovanja na RELAY potekajo na spletu, zato to le pomaga načrtovati klice.
+216|Iskanje
+217|Potreben je prevod na strežniku
+218|Za ta jezik je treba nastaviti prevajanje na strežniku.
+219|Predaj štafeto.
+220|Rastite skupaj.
+221|Izmenjujte spretnosti, izdelke in občinstvo na spletu in pridobite prvih 100 strank. Brez proračuna za oglase.
+222|Dobrodošel nazaj
+223|Prijavi se, da vidiš ujemanja in sodelovanja.
+224|ali
+225|Si nov na RELAY?
+226|Ustvari račun
+227|Demo je zasebni primer samo zate. Izbriše se po 24 urah.
+228|Dobrodošel v RELAY
+229|Dodaj fotografijo
+230|Zamenjaj fotografijo
+231|Odstrani fotografijo
+232|Fotografija shranjena
+233|Fotografija odstranjena
+234|Nalaganje…
+235|Izberi fotografijo JPEG, PNG ali WebP.
+236|Polno ime
+237|E-pošta
+238|Geslo
+239|Ustvari račun
+240|Prijava
+241|Že imaš račun?
+242|Oglej si demo brez računa
+243|Vsaj 8 znakov.
+244|Strinjam se s pravili skupnosti in pravilnikom o zasebnosti

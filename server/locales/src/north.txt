@@ -1,0 +1,984 @@
+@@ sv
+0|Hem
+1|Upptäck
+2|Samarbeten
+3|Tillväxt
+4|Lär dig
+5|Tillbaka
+6|Spara
+7|Avbryt
+8|Klar
+9|Skicka
+10|Lägg till
+11|Publicera
+12|Senare
+13|Visa alla
+14|Alla
+15|Filter
+16|Aktiva samarbeten
+17|Väntar på dig
+18|Nya starka matchningar
+19|Kunder kvar
+20|första kunder
+21|Föreslagen åtgärd
+22|Börja svepa
+23|Bästa matchningar
+24|Aktiva samarbeten
+25|Nästa uppdrag
+26|Senaste aktivitet
+27|Inga aktiva samarbeten än.
+28|Hitta samarbetspartner
+29|Bekräfta deras arbete
+30|Stämmer inte
+31|Bekräfta
+32|Dina startpaket
+33|Personer
+34|Möjligheter
+35|Jag kan hjälpa till
+36|Be om att gå med
+37|Ditt öppna erbjudande
+38|Du har sett alla
+39|Börja om
+40|Roll
+41|Tillgänglighet
+42|Alla
+43|Grundare
+44|Kreatörer
+45|Marknadsförare
+46|Communityn
+47|Valfri
+48|Online
+49|På plats
+50|Inga öppna möjligheter just nu.
+51|Erbjuder
+52|Söker
+53|Skicka ett förslag
+54|Bjud in till ett team
+55|Se deras bevisade arbete
+56|Nya matchningar
+57|Aktiva
+58|Förslag
+59|Mina erbjudanden
+60|Jobba med fler än en person
+61|Hitta ett team
+62|Börja från noll
+63|Inget här än.
+64|Stäng erbjudandet
+65|Inga öppna erbjudanden.
+66|Skapa ett erbjudande
+67|Förslag till dig
+68|Väntar på svar
+69|Bekräfta överenskommelsen
+70|Pågår
+71|Klart
+72|Avböjt
+73|Du lämnade
+74|Chatt
+75|Uppgifter
+76|Team
+77|Överenskommelse
+78|Filer
+79|Meddelande
+80|Lägg till en uppgift
+81|Vem som helst
+82|När som helst
+83|Inga filer än.
+84|Inga uppgifter än.
+85|Dela en fil
+86|exempel
+87|Stafettpinnen är här
+88|Du
+89|Min del är klar
+90|Bekräfta slutförande
+91|Din nästa uppgift väntar på teamet
+92|Resultat och bevis
+93|Logga ett
+94|Lägg till i portfolion
+95|I din portfolio
+96|Visa filer på offentliga sidor
+97|Betygsätt ditt team
+98|Avböj
+99|Ändra
+100|Acceptera
+101|Dra tillbaka
+102|Dra tillbaka förslaget
+103|Dra tillbaka projektet
+104|Förhandsvisning: de accepterar
+105|Jag godkänner dessa villkor
+106|Granska i Team
+107|Arrangör
+108|Med
+109|Inbjuden
+110|Vill ha ändringar
+111|Bad om att gå med
+112|Lämnade
+113|Bekräftat
+114|Inte bekräftat
+115|Del klar
+116|Arbetar
+117|Ta bort
+118|Släpp in
+119|Godkänn ändringar
+120|Lediga platser
+121|Bjud in
+122|Börja med de som är med
+123|Lämna projektet
+124|Lämna
+125|Stanna
+126|Deadline
+127|Du ger
+128|Du får
+129|Du får
+130|Leveranser
+131|Äganderätt till innehåll
+132|Uppsägning
+133|Ledig plats
+134|Hur det börjar och slutar
+135|Om någon hoppar av
+136|Översatt
+137|Visa original
+138|Visa översättning
+139|Nytt teamprojekt
+140|Titel
+141|Hur teamet jobbar
+142|Söker fortfarande (valfritt)
+143|Ingen annan
+144|Välj någon
+145|Ingen
+146|De ger
+147|De får
+148|Typ av byte
+149|Bygg ett team
+150|Bytescirklar
+151|Starta den här cirkeln
+152|Personer för varje behov du har
+153|Starta en grupp med de här personerna
+154|Starta ett team från noll
+155|Ingen än
+156|Logga en kund
+157|Var kunderna kom ifrån
+158|Tillväxtuppdrag
+159|Senaste kunder
+160|Loggad med källa
+161|Intäkter, CZK
+162|Namn eller initialer
+163|Var de kom ifrån
+164|Belopp, CZK
+165|Logga din första kund
+166|Profil
+167|Bevisat arbete
+168|verifierade
+169|kunder hjälpta
+170|i tid
+171|Lägg till arbete utanför RELAY
+172|Se din offentliga sida
+173|Demokonton har ingen offentlig sida.
+174|Dölj
+175|Visa
+176|✓ Verifierat på RELAY
+177|✓ Bekräftat av partner
+178|Egenrapporterat
+179|Om dig
+180|Namn
+181|Plats
+182|Färdigheter och erfarenhet
+183|Kort presentation
+184|Samarbete
+185|Roller
+186|Företag
+187|Företagsnamn
+188|Produkt eller tjänst
+189|Idealkund
+190|Vad jag kan erbjuda
+191|Vad jag söker
+192|Gör introduktionen igen
+193|Nybörjarläge
+194|På
+195|Av
+196|Återställ exempeldata
+197|Logga ut
+198|Språk
+199|Översätt chattar automatiskt
+200|Du utforskar en privat demo
+201|Projekt
+202|Vad du gjorde
+203|Resultat
+204|Länk
+205|Filer att visa
+206|Chattmeddelanden översätts automatiskt till ditt språk. Tryck på ”Visa original” under ett meddelande för att se vad som skrevs.
+207|Chattöversättning slås på när servern har översättning inställd.
+208|Det här är den som bygger produkten
+209|Det här är den som gör innehållet
+210|Det här är den som sprider ordet
+211|Det här är den som drar publiken
+212|Yrke
+213|Brickans rad
+214|Stad eller tidszon
+215|Samarbeten på RELAY sker online, så det här hjälper bara till att planera samtal.
+216|Sök
+217|Kräver översättning på servern
+218|Det här språket kräver att översättning är inställd på servern.
+219|Lämna över stafettpinnen.
+220|Väx tillsammans.
+221|Byt färdigheter, produkter och publik online för att vinna dina första 100 kunder. Ingen annonsbudget behövs.
+222|Välkommen tillbaka
+223|Logga in för att se dina matchningar och samarbeten.
+224|eller
+225|Ny på RELAY?
+226|Skapa ett konto
+227|Demon är ett privat exempel bara för dig. Den raderas efter 24 timmar.
+228|Välkommen till RELAY
+229|Lägg till foto
+230|Byt foto
+231|Ta bort foto
+232|Foto sparat
+233|Foto borttaget
+234|Laddar upp…
+235|Välj ett JPEG-, PNG- eller WebP-foto.
+236|Fullständigt namn
+237|E-post
+238|Lösenord
+239|Skapa konto
+240|Logga in
+241|Har du redan ett konto?
+242|Utforska demon utan konto
+243|Minst 8 tecken.
+244|Jag godkänner communityreglerna och integritetspolicyn
+@@ nb
+0|Hjem
+1|Utforsk
+2|Samarbeid
+3|Vekst
+4|Lær
+5|Tilbake
+6|Lagre
+7|Avbryt
+8|Ferdig
+9|Send
+10|Legg til
+11|Publiser
+12|Senere
+13|Se alle
+14|Alle
+15|Filtre
+16|Aktive samarbeid
+17|Venter på deg
+18|Nye sterke treff
+19|Kunder igjen
+20|første kunder
+21|Foreslått handling
+22|Begynn å sveipe
+23|Beste treff
+24|Aktive samarbeid
+25|Neste oppdrag
+26|Nylig aktivitet
+27|Ingen aktive samarbeid ennå.
+28|Finn samarbeidspartnere
+29|Bekreft arbeidet deres
+30|Stemmer ikke
+31|Bekreft
+32|Startpakkene dine
+33|Folk
+34|Muligheter
+35|Jeg kan hjelpe
+36|Be om å bli med
+37|Ditt åpne tilbud
+38|Du har sett alle
+39|Start på nytt
+40|Rolle
+41|Tilgjengelighet
+42|Alle
+43|Gründere
+44|Skapere
+45|Markedsførere
+46|Fellesskap
+47|Hvilken som helst
+48|På nett
+49|Fysisk
+50|Ingen åpne muligheter akkurat nå.
+51|Tilbyr
+52|Ser etter
+53|Send et forslag
+54|Inviter til et team
+55|Se dokumentert arbeid
+56|Nye treff
+57|Aktive
+58|Forslag
+59|Mine tilbud
+60|Jobb med flere enn én person
+61|Finn et team
+62|Start fra bunnen
+63|Ingenting her ennå.
+64|Lukk tilbudet
+65|Ingen åpne tilbud.
+66|Lag et tilbud
+67|Forslag til deg
+68|Venter på svar
+69|Bekreft avtalen
+70|Pågår
+71|Fullført
+72|Avslått
+73|Du gikk ut
+74|Chat
+75|Oppgaver
+76|Team
+77|Avtale
+78|Filer
+79|Melding
+80|Legg til en oppgave
+81|Hvem som helst
+82|Når som helst
+83|Ingen filer ennå.
+84|Ingen oppgaver ennå.
+85|Del en fil
+86|eksempel
+87|Stafettpinnen er her
+88|Du
+89|Min del er ferdig
+90|Bekreft fullføring
+91|Den neste oppgaven din venter på teamet
+92|Resultater og bevis
+93|Loggfør én
+94|Legg til i porteføljen
+95|I porteføljen din
+96|Vis filer på offentlige sider
+97|Vurder teamet ditt
+98|Avslå
+99|Endre
+100|Godta
+101|Trekk tilbake
+102|Trekk tilbake forslaget
+103|Trekk tilbake prosjektet
+104|Forhåndsvisning: de godtar
+105|Jeg godtar disse vilkårene
+106|Se gjennom i Team
+107|Arrangør
+108|Med
+109|Invitert
+110|Vil ha endringer
+111|Ba om å bli med
+112|Gikk ut
+113|Bekreftet
+114|Ikke bekreftet
+115|Del ferdig
+116|Jobber
+117|Fjern
+118|Slipp inn
+119|Godta endringer
+120|Ledige plasser
+121|Inviter
+122|Start med de som er med
+123|Forlat prosjektet
+124|Forlat
+125|Bli
+126|Frist
+127|Du gir
+128|Du mottar
+129|Du får
+130|Leveranser
+131|Eierskap til innhold
+132|Avbestilling
+133|Ledig plass
+134|Hvordan det starter og slutter
+135|Hvis noen faller fra
+136|Oversatt
+137|Vis original
+138|Vis oversettelse
+139|Nytt teamprosjekt
+140|Tittel
+141|Hvordan teamet jobber
+142|Ser fortsatt etter (valgfritt)
+143|Ingen andre
+144|Velg noen
+145|Ingen
+146|De gir
+147|De får
+148|Type bytte
+149|Bygg et team
+150|Byttesirkler
+151|Start denne sirkelen
+152|Folk for hvert behov du har
+153|Start en gruppe med disse folkene
+154|Start et team fra bunnen
+155|Ingen ennå
+156|Loggfør en kunde
+157|Hvor kundene kom fra
+158|Vekstoppdrag
+159|Siste kunder
+160|Loggført med kilde
+161|Inntekt, CZK
+162|Navn eller initialer
+163|Hvor de kom fra
+164|Beløp, CZK
+165|Loggfør din første kunde
+166|Profil
+167|Dokumentert arbeid
+168|verifisert
+169|kunder hjulpet
+170|i tide
+171|Legg til arbeid utenfor RELAY
+172|Se den offentlige siden din
+173|Demokontoer har ingen offentlig side.
+174|Skjul
+175|Vis
+176|✓ Verifisert på RELAY
+177|✓ Bekreftet av partner
+178|Egenrapportert
+179|Om deg
+180|Navn
+181|Sted
+182|Ferdigheter og erfaring
+183|Kort introduksjon
+184|Samarbeid
+185|Roller
+186|Bedrift
+187|Bedriftsnavn
+188|Produkt eller tjeneste
+189|Ideell kunde
+190|Hva jeg kan tilby
+191|Hva jeg ser etter
+192|Ta introduksjonen på nytt
+193|Nybegynnermodus
+194|På
+195|Av
+196|Tilbakestill eksempeldata
+197|Logg ut
+198|Språk
+199|Oversett chatter automatisk
+200|Du utforsker en privat demo
+201|Prosjekt
+202|Hva du gjorde
+203|Resultat
+204|Lenke
+205|Filer som skal vises
+206|Chatmeldinger oversettes automatisk til språket ditt. Trykk på «Vis original» under en melding for å se hva som ble skrevet.
+207|Chatoversettelse slås på når serveren har satt opp oversettelse.
+208|Dette er den som bygger produktet
+209|Dette er den som lager innholdet
+210|Dette er den som sprer ordet
+211|Dette er den som får med folk
+212|Yrke
+213|Navneskiltlinje
+214|By eller tidssone
+215|Samarbeid på RELAY skjer på nett, så dette hjelper bare med å planlegge samtaler.
+216|Søk
+217|Krever oversettelse på serveren
+218|Dette språket krever at oversettelse er satt opp på serveren.
+219|Gi stafettpinnen videre.
+220|Voks sammen.
+221|Bytt ferdigheter, produkter og publikum på nett for å vinne de første 100 kundene dine. Ingen annonsebudsjett nødvendig.
+222|Velkommen tilbake
+223|Logg inn for å se treffene og samarbeidene dine.
+224|eller
+225|Ny på RELAY?
+226|Opprett en konto
+227|Demoen er et privat eksempel bare for deg. Den slettes etter 24 timer.
+228|Velkommen til RELAY
+229|Legg til bilde
+230|Bytt bilde
+231|Fjern bilde
+232|Bildet er lagret
+233|Bildet er fjernet
+234|Laster opp…
+235|Velg et JPEG-, PNG- eller WebP-bilde.
+236|Fullt navn
+237|E-post
+238|Passord
+239|Opprett konto
+240|Logg inn
+241|Har du allerede en konto?
+242|Utforsk demoen uten konto
+243|Minst 8 tegn.
+244|Jeg godtar fellesskapsreglene og personvernerklæringen
+@@ da
+0|Hjem
+1|Opdag
+2|Samarbejder
+3|Vækst
+4|Lær
+5|Tilbage
+6|Gem
+7|Annuller
+8|Færdig
+9|Send
+10|Tilføj
+11|Udgiv
+12|Senere
+13|Se alle
+14|Alle
+15|Filtre
+16|Aktive samarbejder
+17|Venter på dig
+18|Nye stærke match
+19|Kunder tilbage
+20|første kunder
+21|Foreslået handling
+22|Begynd at swipe
+23|Bedste match
+24|Aktive samarbejder
+25|Næste mission
+26|Seneste aktivitet
+27|Ingen aktive samarbejder endnu.
+28|Find samarbejdspartnere
+29|Bekræft deres arbejde
+30|Passer ikke
+31|Bekræft
+32|Dine startpakker
+33|Personer
+34|Muligheder
+35|Jeg kan hjælpe
+36|Bed om at deltage
+37|Dit åbne tilbud
+38|Du har set alle
+39|Start forfra
+40|Rolle
+41|Tilgængelighed
+42|Alle
+43|Stiftere
+44|Skabere
+45|Marketingfolk
+46|Fællesskaber
+47|Hvilken som helst
+48|Online
+49|Fysisk
+50|Ingen åbne muligheder lige nu.
+51|Tilbyder
+52|Søger
+53|Send et forslag
+54|Inviter til et team
+55|Se dokumenteret arbejde
+56|Nye match
+57|Aktive
+58|Forslag
+59|Mine tilbud
+60|Arbejd med mere end én person
+61|Find et team
+62|Start fra bunden
+63|Intet her endnu.
+64|Luk tilbuddet
+65|Ingen åbne tilbud.
+66|Opret et tilbud
+67|Forslag til dig
+68|Venter på svar
+69|Bekræft aftalen
+70|I gang
+71|Fuldført
+72|Afvist
+73|Du forlod
+74|Chat
+75|Opgaver
+76|Team
+77|Aftale
+78|Filer
+79|Besked
+80|Tilføj en opgave
+81|Hvem som helst
+82|Når som helst
+83|Ingen filer endnu.
+84|Ingen opgaver endnu.
+85|Del en fil
+86|eksempel
+87|Stafetten er her
+88|Dig
+89|Min del er færdig
+90|Bekræft afslutning
+91|Din næste opgave venter på teamet
+92|Resultater og beviser
+93|Registrér én
+94|Føj til porteføljen
+95|I din portefølje
+96|Vis filer på offentlige sider
+97|Bedøm dit team
+98|Afvis
+99|Ændr
+100|Accepter
+101|Træk tilbage
+102|Træk forslaget tilbage
+103|Træk projektet tilbage
+104|Forhåndsvisning: de accepterer
+105|Jeg accepterer disse vilkår
+106|Gennemse i Team
+107|Arrangør
+108|Med
+109|Inviteret
+110|Ønsker ændringer
+111|Bad om at deltage
+112|Forlod
+113|Bekræftet
+114|Ikke bekræftet
+115|Del færdig
+116|Arbejder
+117|Fjern
+118|Luk ind
+119|Accepter ændringer
+120|Ledige pladser
+121|Inviter
+122|Start med dem, der er med
+123|Forlad projektet
+124|Forlad
+125|Bliv
+126|Deadline
+127|Du giver
+128|Du modtager
+129|Du får
+130|Leverancer
+131|Ejerskab af indhold
+132|Opsigelse
+133|Ledig plads
+134|Hvordan det starter og slutter
+135|Hvis nogen falder fra
+136|Oversat
+137|Vis original
+138|Vis oversættelse
+139|Nyt teamprojekt
+140|Titel
+141|Hvordan teamet arbejder
+142|Søger stadig (valgfrit)
+143|Ingen andre
+144|Vælg nogen
+145|Ingen
+146|De giver
+147|De får
+148|Type af byttehandel
+149|Byg et team
+150|Byttecirkler
+151|Start denne cirkel
+152|Folk til hvert af dine behov
+153|Start en gruppe med disse folk
+154|Start et team fra bunden
+155|Ingen endnu
+156|Registrér en kunde
+157|Hvor kunderne kom fra
+158|Vækstmissioner
+159|Seneste kunder
+160|Registreret med kilde
+161|Omsætning, CZK
+162|Navn eller initialer
+163|Hvor de kom fra
+164|Beløb, CZK
+165|Registrér din første kunde
+166|Profil
+167|Dokumenteret arbejde
+168|verificeret
+169|kunder hjulpet
+170|til tiden
+171|Tilføj arbejde uden for RELAY
+172|Se din offentlige side
+173|Demokonti har ingen offentlig side.
+174|Skjul
+175|Vis
+176|✓ Verificeret på RELAY
+177|✓ Bekræftet af partner
+178|Selvrapporteret
+179|Om dig
+180|Navn
+181|Placering
+182|Færdigheder og erfaring
+183|Kort præsentation
+184|Samarbejde
+185|Roller
+186|Virksomhed
+187|Virksomhedsnavn
+188|Produkt eller ydelse
+189|Ideel kunde
+190|Hvad jeg kan tilbyde
+191|Hvad jeg søger
+192|Tag introduktionen igen
+193|Begyndertilstand
+194|Til
+195|Fra
+196|Nulstil eksempeldata
+197|Log ud
+198|Sprog
+199|Oversæt chats automatisk
+200|Du udforsker en privat demo
+201|Projekt
+202|Hvad du gjorde
+203|Resultat
+204|Link
+205|Filer, der skal vises
+206|Chatbeskeder oversættes automatisk til dit sprog. Tryk på “Vis original” under en besked for at se, hvad der blev skrevet.
+207|Chatoversættelse slås til, når serveren har oversættelse sat op.
+208|Det er den, der bygger produktet
+209|Det er den, der laver indholdet
+210|Det er den, der spreder budskabet
+211|Det er den, der trækker folk til
+212|Beskæftigelse
+213|Badgelinje
+214|By eller tidszone
+215|Samarbejder på RELAY foregår online, så det hjælper kun med at planlægge opkald.
+216|Søg
+217|Kræver oversættelse på serveren
+218|Dette sprog kræver, at oversættelse er sat op på serveren.
+219|Giv stafetten videre.
+220|Voks sammen.
+221|Byt færdigheder, produkter og publikum online for at vinde dine første 100 kunder. Intet annoncebudget nødvendigt.
+222|Velkommen tilbage
+223|Log ind for at se dine match og samarbejder.
+224|eller
+225|Ny på RELAY?
+226|Opret en konto
+227|Demoen er et privat eksempel kun til dig. Den slettes efter 24 timer.
+228|Velkommen til RELAY
+229|Tilføj foto
+230|Skift foto
+231|Fjern foto
+232|Foto gemt
+233|Foto fjernet
+234|Uploader…
+235|Vælg et JPEG-, PNG- eller WebP-foto.
+236|Fulde navn
+237|E-mail
+238|Adgangskode
+239|Opret konto
+240|Log ind
+241|Har du allerede en konto?
+242|Udforsk demoen uden konto
+243|Mindst 8 tegn.
+244|Jeg accepterer fællesskabets regler og privatlivspolitikken
+@@ fi
+0|Etusivu
+1|Löydä
+2|Yhteistyöt
+3|Kasvu
+4|Opi
+5|Takaisin
+6|Tallenna
+7|Peruuta
+8|Valmis
+9|Lähetä
+10|Lisää
+11|Julkaise
+12|Myöhemmin
+13|Näytä kaikki
+14|Kaikki
+15|Suodattimet
+16|Aktiiviset yhteistyöt
+17|Odottaa sinua
+18|Uudet vahvat osumat
+19|Asiakkaita jäljellä
+20|ensimmäistä asiakasta
+21|Ehdotettu toimi
+22|Aloita selaus
+23|Parhaat osumat
+24|Aktiiviset yhteistyöt
+25|Seuraava tehtävä
+26|Viimeaikainen toiminta
+27|Ei vielä aktiivisia yhteistyöprojekteja.
+28|Etsi yhteistyökumppaneita
+29|Vahvista heidän työnsä
+30|Ei pidä paikkaansa
+31|Vahvista
+32|Aloituspakettisi
+33|Ihmiset
+34|Mahdollisuudet
+35|Voin auttaa
+36|Pyydä liittyä
+37|Avoin tarjouksesi
+38|Olet nähnyt kaikki
+39|Aloita alusta
+40|Rooli
+41|Saatavuus
+42|Kaikki
+43|Perustajat
+44|Sisällöntuottajat
+45|Markkinoijat
+46|Yhteisöt
+47|Mikä tahansa
+48|Verkossa
+49|Paikan päällä
+50|Ei avoimia mahdollisuuksia juuri nyt.
+51|Tarjoaa
+52|Etsii
+53|Lähetä ehdotus
+54|Kutsu tiimiin
+55|Katso todennettu työ
+56|Uudet osumat
+57|Aktiiviset
+58|Ehdotukset
+59|Omat tarjoukset
+60|Työskentele useamman ihmisen kanssa
+61|Etsi tiimi
+62|Aloita tyhjästä
+63|Täällä ei ole vielä mitään.
+64|Sulje tarjous
+65|Ei avoimia tarjouksia.
+66|Luo tarjous
+67|Ehdotus sinulle
+68|Odottaa vastausta
+69|Vahvista sopimus
+70|Käynnissä
+71|Valmis
+72|Hylätty
+73|Lähdit
+74|Chat
+75|Tehtävät
+76|Tiimi
+77|Sopimus
+78|Tiedostot
+79|Viesti
+80|Lisää tehtävä
+81|Kuka tahansa
+82|Milloin tahansa
+83|Ei vielä tiedostoja.
+84|Ei vielä tehtäviä.
+85|Jaa tiedosto
+86|esimerkki
+87|Viestikapula on sinulla
+88|Sinä
+89|Minun osuuteni on valmis
+90|Vahvista valmistuminen
+91|Seuraava tehtäväsi odottaa tiimiä
+92|Tulokset ja todisteet
+93|Kirjaa yksi
+94|Lisää portfolioon
+95|Portfoliossasi
+96|Näytä tiedostot julkisilla sivuilla
+97|Arvioi tiimisi
+98|Hylkää
+99|Muuta
+100|Hyväksy
+101|Peru
+102|Peru ehdotus
+103|Peru projekti
+104|Esikatselu: he hyväksyvät
+105|Hyväksyn nämä ehdot
+106|Tarkista Tiimi-osiossa
+107|Järjestäjä
+108|Mukana
+109|Kutsuttu
+110|Haluaa muutoksia
+111|Pyysi liittyä
+112|Lähti
+113|Vahvistettu
+114|Ei vahvistettu
+115|Osuus valmis
+116|Työskentelee
+117|Poista
+118|Päästä mukaan
+119|Hyväksy muutokset
+120|Vapaat paikat
+121|Kutsu
+122|Aloita mukana olevien kanssa
+123|Poistu projektista
+124|Poistu
+125|Jää
+126|Määräaika
+127|Sinä annat
+128|Sinä saat
+129|Saat
+130|Toimitettavat
+131|Sisällön omistus
+132|Peruutus
+133|Vapaa paikka
+134|Miten se alkaa ja päättyy
+135|Jos joku jättää kesken
+136|Käännetty
+137|Näytä alkuperäinen
+138|Näytä käännös
+139|Uusi tiimiprojekti
+140|Otsikko
+141|Miten tiimi toimii
+142|Etsitään vielä (valinnainen)
+143|Ei muita
+144|Valitse joku
+145|Ei kukaan
+146|He antavat
+147|He saavat
+148|Vaihdon tyyppi
+149|Kokoa tiimi
+150|Vaihtopiirit
+151|Aloita tämä piiri
+152|Ihmisiä jokaiseen tarpeeseesi
+153|Aloita ryhmä näiden ihmisten kanssa
+154|Aloita tiimi tyhjästä
+155|Ei vielä ketään
+156|Kirjaa asiakas
+157|Mistä asiakkaat tulivat
+158|Kasvutehtävät
+159|Uusimmat asiakkaat
+160|Kirjattu lähteen kanssa
+161|Liikevaihto, CZK
+162|Nimi tai nimikirjaimet
+163|Mistä he tulivat
+164|Summa, CZK
+165|Kirjaa ensimmäinen asiakkaasi
+166|Profiili
+167|Todennettu työ
+168|vahvistettu
+169|asiakasta autettu
+170|ajallaan
+171|Lisää RELAYn ulkopuolella tehty työ
+172|Katso julkinen sivusi
+173|Demotileillä ei ole julkista sivua.
+174|Piilota
+175|Näytä
+176|✓ Vahvistettu RELAYssa
+177|✓ Kumppanin vahvistama
+178|Itse ilmoitettu
+179|Sinusta
+180|Nimi
+181|Sijainti
+182|Taidot ja kokemus
+183|Lyhyt esittely
+184|Yhteistyö
+185|Roolit
+186|Yritys
+187|Yrityksen nimi
+188|Tuote tai palvelu
+189|Ihanneasiakas
+190|Mitä voin tarjota
+191|Mitä etsin
+192|Tee esittely uudelleen
+193|Aloittelijatila
+194|Päällä
+195|Pois
+196|Palauta esimerkkitiedot
+197|Kirjaudu ulos
+198|Kieli
+199|Käännä chatit automaattisesti
+200|Tutkit yksityistä demoa
+201|Projekti
+202|Mitä teit
+203|Tulos
+204|Linkki
+205|Näytettävät tiedostot
+206|Chat-viestit käännetään automaattisesti kielellesi. Napauta viestin alla ”Näytä alkuperäinen” nähdäksesi, mitä kirjoitettiin.
+207|Chattien käännös otetaan käyttöön, kun palvelimelle on määritetty käännös.
+208|Tämä on se, joka rakentaa tuotteen
+209|Tämä on se, joka tekee sisällön
+210|Tämä on se, joka levittää sanaa
+211|Tämä on se, joka tuo yleisön
+212|Ammatti
+213|Nimikyltin teksti
+214|Kaupunki tai aikavyöhyke
+215|RELAYn yhteistyöt tehdään verkossa, joten tämä auttaa vain puheluiden suunnittelussa.
+216|Haku
+217|Vaatii käännöksen palvelimella
+218|Tämä kieli vaatii käännöksen määrittämisen palvelimelle.
+219|Ojenna viestikapula.
+220|Kasvakaa yhdessä.
+221|Vaihda taitoja, tuotteita ja yleisöä verkossa ja voita ensimmäiset 100 asiakastasi. Ilman mainosbudjettia.
+222|Tervetuloa takaisin
+223|Kirjaudu sisään nähdäksesi osumat ja yhteistyöt.
+224|tai
+225|Uusi RELAYssa?
+226|Luo tili
+227|Demo on yksityinen esimerkki vain sinulle. Se poistetaan 24 tunnin kuluttua.
+228|Tervetuloa RELAYhin
+229|Lisää kuva
+230|Vaihda kuva
+231|Poista kuva
+232|Kuva tallennettu
+233|Kuva poistettu
+234|Ladataan…
+235|Valitse JPEG-, PNG- tai WebP-kuva.
+236|Koko nimi
+237|Sähköposti
+238|Salasana
+239|Luo tili
+240|Kirjaudu sisään
+241|Onko sinulla jo tili?
+242|Tutustu demoon ilman tiliä
+243|Vähintään 8 merkkiä.
+244|Hyväksyn yhteisön säännöt ja tietosuojakäytännön

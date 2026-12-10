@@ -1,0 +1,1230 @@
+@@ fil
+0|Home
+1|Tuklasin
+2|Mga collab
+3|Paglago
+4|Matuto
+5|Bumalik
+6|I-save
+7|Kanselahin
+8|Tapos
+9|Ipadala
+10|Idagdag
+11|I-publish
+12|Mamaya
+13|Tingnan lahat
+14|Lahat
+15|Mga filter
+16|Mga aktibong collab
+17|Naghihintay sa iyo
+18|Mga bagong malakas na match
+19|Natitirang customer
+20|unang customer
+21|Iminumungkahing hakbang
+22|Magsimulang mag-swipe
+23|Pinakamagagandang match
+24|Mga aktibong collab
+25|Susunod na misyon
+26|Kamakailang aktibidad
+27|Wala pang aktibong collab.
+28|Maghanap ng ka-collab
+29|Kumpirmahin ang kanilang gawa
+30|Hindi tama
+31|Kumpirmahin
+32|Mga starter set mo
+33|Mga tao
+34|Mga oportunidad
+35|Makakatulong ako
+36|Humiling sumali
+37|Ang bukas mong alok
+38|Nakita mo na silang lahat
+39|Magsimula ulit
+40|Tungkulin
+41|Availability
+42|Lahat
+43|Mga founder
+44|Mga creator
+45|Mga marketer
+46|Mga komunidad
+47|Kahit ano
+48|Online
+49|Harapan
+50|Walang bukas na oportunidad ngayon.
+51|Nag-aalok
+52|Naghahanap
+53|Magpadala ng panukala
+54|Imbitahan sa team
+55|Tingnan ang napatunayang gawa
+56|Mga bagong match
+57|Aktibo
+58|Mga panukala
+59|Mga alok ko
+60|Makipagtulungan sa higit sa isang tao
+61|Maghanap ng team
+62|Magsimula mula sa wala
+63|Wala pang laman dito.
+64|Isara ang alok
+65|Walang bukas na alok.
+66|Gumawa ng alok
+67|Panukala para sa iyo
+68|Naghihintay ng sagot
+69|Kumpirmahin ang kasunduan
+70|Ginagawa
+71|Tapos na
+72|Tinanggihan
+73|Umalis ka
+74|Chat
+75|Mga gawain
+76|Team
+77|Kasunduan
+78|Mga file
+79|Mensahe
+80|Magdagdag ng gawain
+81|Kahit sino
+82|Kahit kailan
+83|Wala pang file.
+84|Wala pang gawain.
+85|Magbahagi ng file
+86|sample
+87|Nasa iyo ang baton
+88|Ikaw
+89|Tapos na ang bahagi ko
+90|Kumpirmahing tapos
+91|Ang susunod mong gawain ay naghihintay sa team
+92|Mga resulta at patunay
+93|Magtala ng isa
+94|Idagdag sa portfolio
+95|Nasa portfolio mo
+96|Ipakita ang mga file sa pampublikong pahina
+97|I-rate ang team mo
+98|Tanggihan
+99|Baguhin
+100|Tanggapin
+101|Bawiin
+102|Bawiin ang panukala
+103|Bawiin ang proyekto
+104|Preview: tumatanggap sila
+105|Sang-ayon ako sa mga kondisyong ito
+106|Suriin sa Team
+107|Organizer
+108|Kasali
+109|Inimbitahan
+110|Gusto ng pagbabago
+111|Humiling sumali
+112|Umalis
+113|Kumpirmado
+114|Hindi kumpirmado
+115|Tapos ang bahagi
+116|Nagtatrabaho
+117|Alisin
+118|Papasukin
+119|Tanggapin ang pagbabago
+120|Mga bakanteng puwesto
+121|Imbitahan
+122|Magsimula kasama ang mga nasa loob
+123|Umalis sa proyekto
+124|Umalis
+125|Manatili
+126|Deadline
+127|Ibibigay mo
+128|Matatanggap mo
+129|Makukuha mo
+130|Mga deliverable
+131|Pagmamay-ari ng content
+132|Pagkansela
+133|Bakanteng puwesto
+134|Paano ito nagsisimula at nagtatapos
+135|Kung may umatras
+136|Isinalin
+137|Ipakita ang orihinal
+138|Ipakita ang salin
+139|Bagong team project
+140|Pamagat
+141|Paano nagtatrabaho ang team
+142|Naghahanap pa (opsyonal)
+143|Wala nang iba
+144|Pumili ng isa
+145|Wala
+146|Ibibigay nila
+147|Makukuha nila
+148|Uri ng palitan
+149|Bumuo ng team
+150|Mga bilog ng palitan
+151|Simulan ang bilog na ito
+152|Mga tao para sa bawat kailangan mo
+153|Bumuo ng team kasama ang mga taong ito
+154|Bumuo ng team mula sa wala
+155|Wala pa
+156|Magtala ng customer
+157|Saan nanggaling ang mga customer
+158|Mga misyon sa paglago
+159|Pinakabagong customer
+160|Naitala kasama ang source
+161|Kita, CZK
+162|Pangalan o inisyal
+163|Saan sila nanggaling
+164|Halaga, CZK
+165|Itala ang una mong customer
+166|Profile
+167|Napatunayang gawa
+168|beripikado
+169|customer na natulungan
+170|nasa oras
+171|Magdagdag ng gawa sa labas ng RELAY
+172|Tingnan ang pampublikong pahina mo
+173|Walang pampublikong pahina ang mga demo account.
+174|Itago
+175|Ipakita
+176|✓ Beripikado sa RELAY
+177|✓ Kinumpirma ng partner
+178|Sariling pahayag
+179|Tungkol sa iyo
+180|Pangalan
+181|Lokasyon
+182|Kasanayan at karanasan
+183|Maikling pakilala
+184|Pakikipagtulungan
+185|Mga tungkulin
+186|Negosyo
+187|Pangalan ng negosyo
+188|Produkto o serbisyo
+189|Ideal na customer
+190|Ano ang maiaalok ko
+191|Ano ang hinahanap ko
+192|Ulitin ang pakilala
+193|Beginner mode
+194|On
+195|Off
+196|I-reset ang sample data
+197|Mag-sign out
+198|Wika
+199|Awtomatikong isalin ang mga chat
+200|Tinitingnan mo ang pribadong demo
+201|Proyekto
+202|Ano ang ginawa mo
+203|Resulta
+204|Link
+205|Mga file na ipapakita
+206|Awtomatikong isinasalin ang mga mensahe sa chat sa wika mo. I-tap ang “Ipakita ang orihinal” sa ilalim ng mensahe para makita ang isinulat.
+207|Gagana ang pagsasalin ng chat kapag naka-set up na ang pagsasalin sa server.
+208|Siya ang gumagawa ng produkto
+209|Siya ang gumagawa ng content
+210|Siya ang nagpapakalat ng balita
+211|Siya ang nagdadala ng tao
+212|Trabaho
+213|Linya sa badge
+214|Lungsod o time zone
+215|Online ang mga collab sa RELAY, kaya nakakatulong lang ito sa pag-iskedyul ng tawag.
+216|Maghanap
+217|Kailangan ng pagsasalin sa server
+218|Kailangang i-set up ang pagsasalin sa server para sa wikang ito.
+219|Ipasa ang baton.
+220|Sabay na lumago.
+221|Magpalitan ng kasanayan, produkto at audience online para makuha ang unang 100 customer mo. Walang ad budget.
+222|Maligayang pagbabalik
+223|Mag-sign in para makita ang mga match at collab mo.
+224|o
+225|Bago sa RELAY?
+226|Gumawa ng account
+227|Ang demo ay pribadong sample para sa iyo lang. Binubura ito pagkalipas ng 24 oras.
+228|Maligayang pagdating sa RELAY
+229|Magdagdag ng larawan
+230|Palitan ang larawan
+231|Alisin ang larawan
+232|Na-save ang larawan
+233|Naalis ang larawan
+234|Ina-upload…
+235|Pumili ng larawang JPEG, PNG o WebP.
+236|Buong pangalan
+237|Email
+238|Password
+239|Gumawa ng account
+240|Mag-sign in
+241|May account ka na?
+242|Tingnan ang demo nang walang account
+243|Hindi bababa sa 8 character.
+244|Sang-ayon ako sa mga patakaran ng komunidad at patakaran sa privacy
+@@ zh
+0|首页
+1|发现
+2|合作
+3|增长
+4|学习
+5|返回
+6|保存
+7|取消
+8|完成
+9|发送
+10|添加
+11|发布
+12|稍后
+13|查看全部
+14|全部
+15|筛选
+16|进行中的合作
+17|等你处理
+18|新的高匹配
+19|剩余客户
+20|首批客户
+21|建议的下一步
+22|开始滑动
+23|最佳匹配
+24|进行中的合作
+25|下一个任务
+26|最近动态
+27|还没有进行中的合作。
+28|寻找合作者
+29|确认他们的工作
+30|不准确
+31|确认
+32|你的入门组合
+33|人
+34|机会
+35|我能帮忙
+36|申请加入
+37|你的公开提议
+38|你已经看完所有人了
+39|重新开始
+40|角色
+41|可用时间
+42|全部
+43|创始人
+44|创作者
+45|营销人员
+46|社群
+47|不限
+48|线上
+49|线下
+50|目前没有开放的机会。
+51|提供
+52|寻找
+53|发送提议
+54|邀请加入团队
+55|查看已验证的作品
+56|新匹配
+57|进行中
+58|提议
+59|我的提议
+60|与多人合作
+61|寻找团队
+62|从零开始
+63|这里还什么都没有。
+64|关闭提议
+65|没有开放的提议。
+66|创建提议
+67|给你的提议
+68|等待回复
+69|确认协议
+70|进行中
+71|已完成
+72|已拒绝
+73|你已退出
+74|聊天
+75|任务
+76|团队
+77|协议
+78|文件
+79|消息
+80|添加任务
+81|任何人
+82|随时
+83|还没有文件。
+84|还没有任务。
+85|分享文件
+86|示例
+87|接力棒在你手上
+88|你
+89|我的部分完成了
+90|确认完成
+91|你的下一个任务在等团队
+92|成果与证明
+93|记录一个
+94|添加到作品集
+95|在你的作品集中
+96|在公开页面显示文件
+97|为你的团队评分
+98|拒绝
+99|修改
+100|接受
+101|撤回
+102|撤回提议
+103|撤回项目
+104|预览：对方接受
+105|我同意这些条款
+106|在团队中查看
+107|组织者
+108|已加入
+109|已邀请
+110|希望修改
+111|已申请加入
+112|已退出
+113|已确认
+114|未确认
+115|部分完成
+116|工作中
+117|移除
+118|让其加入
+119|接受修改
+120|空缺位置
+121|邀请
+122|与已加入的人开始
+123|退出项目
+124|退出
+125|留下
+126|截止日期
+127|你提供
+128|你获得
+129|你将得到
+130|交付内容
+131|内容所有权
+132|取消条款
+133|空缺位置
+134|如何开始与结束
+135|如果有人退出
+136|已翻译
+137|显示原文
+138|显示译文
+139|新的团队项目
+140|标题
+141|团队如何合作
+142|仍在寻找（可选）
+143|没有其他人
+144|选择一个人
+145|无人
+146|他们提供
+147|他们获得
+148|交换类型
+149|组建团队
+150|交换圈
+151|发起这个圈
+152|满足你每个需求的人
+153|与这些人组建团队
+154|从零组建团队
+155|还没有人
+156|记录客户
+157|客户从哪里来
+158|增长任务
+159|最新客户
+160|已记录来源
+161|收入，CZK
+162|姓名或缩写
+163|从哪里来
+164|金额，CZK
+165|记录你的第一个客户
+166|个人资料
+167|已验证的作品
+168|已验证
+169|帮助的客户
+170|准时
+171|添加 RELAY 之外的作品
+172|查看你的公开页面
+173|演示账户没有公开页面。
+174|隐藏
+175|显示
+176|✓ 已在 RELAY 验证
+177|✓ 已由合作伙伴确认
+178|本人自述
+179|关于你
+180|姓名
+181|所在地
+182|技能与经验
+183|简短介绍
+184|合作
+185|角色
+186|业务
+187|业务名称
+188|产品或服务
+189|理想客户
+190|我能提供什么
+191|我在寻找什么
+192|重新进行引导
+193|新手模式
+194|开
+195|关
+196|重置示例数据
+197|退出登录
+198|语言
+199|自动翻译聊天
+200|你正在浏览私人演示
+201|项目
+202|你做了什么
+203|结果
+204|链接
+205|要展示的文件
+206|聊天消息会自动翻译成你的语言。点按消息下方的“显示原文”即可查看原始内容。
+207|服务器配置翻译后，聊天翻译才会开启。
+208|这是负责打造产品的人
+209|这是负责制作内容的人
+210|这是负责传播的人
+211|这是负责聚集人气的人
+212|职业
+213|徽章标语
+214|城市或时区
+215|RELAY 上的合作在线进行，这只用于安排通话时间。
+216|搜索
+217|需要在服务器上翻译
+218|此语言需要在服务器上配置翻译。
+219|传递接力棒。
+220|一起成长。
+221|在线交换技能、产品和受众，赢得你的前 100 位客户。无需广告预算。
+222|欢迎回来
+223|登录以查看你的匹配与合作。
+224|或
+225|第一次使用 RELAY？
+226|创建账户
+227|演示是只属于你的私人示例，24 小时后删除。
+228|欢迎来到 RELAY
+229|添加照片
+230|更换照片
+231|删除照片
+232|照片已保存
+233|照片已删除
+234|正在上传…
+235|请选择 JPEG、PNG 或 WebP 照片。
+236|全名
+237|电子邮箱
+238|密码
+239|创建账户
+240|登录
+241|已有账户？
+242|无需账户浏览演示
+243|至少 8 个字符。
+244|我同意社区规则和隐私政策
+@@ ja
+0|ホーム
+1|見つける
+2|コラボ
+3|成長
+4|学ぶ
+5|戻る
+6|保存
+7|キャンセル
+8|完了
+9|送信
+10|追加
+11|公開
+12|あとで
+13|すべて見る
+14|すべて
+15|フィルター
+16|進行中のコラボ
+17|あなたの対応待ち
+18|新しい高マッチ
+19|残りの顧客
+20|最初の顧客
+21|おすすめの次の一歩
+22|スワイプを始める
+23|ベストマッチ
+24|進行中のコラボ
+25|次のミッション
+26|最近のアクティビティ
+27|進行中のコラボはまだありません。
+28|コラボ相手を探す
+29|相手の仕事を確認
+30|正しくない
+31|確認する
+32|あなたのスターターセット
+33|人
+34|チャンス
+35|手伝えます
+36|参加をリクエスト
+37|あなたの公開オファー
+38|全員見終わりました
+39|最初から
+40|役割
+41|対応可能な形
+42|すべて
+43|創業者
+44|クリエイター
+45|マーケター
+46|コミュニティ
+47|どれでも
+48|オンライン
+49|対面
+50|現在募集中のチャンスはありません。
+51|提供
+52|探している
+53|提案を送る
+54|チームに招待
+55|実績を見る
+56|新しいマッチ
+57|進行中
+58|提案
+59|自分のオファー
+60|複数人でコラボ
+61|チームを探す
+62|ゼロから始める
+63|まだ何もありません。
+64|オファーを締め切る
+65|公開中のオファーはありません。
+66|オファーを作成
+67|あなたへの提案
+68|返信待ち
+69|合意を確認
+70|進行中
+71|完了
+72|辞退
+73|退出しました
+74|チャット
+75|タスク
+76|チーム
+77|合意
+78|ファイル
+79|メッセージ
+80|タスクを追加
+81|誰でも
+82|いつでも
+83|ファイルはまだありません。
+84|タスクはまだありません。
+85|ファイルを共有
+86|サンプル
+87|バトンはあなたに
+88|あなた
+89|自分の担当は完了
+90|完了を確認
+91|次のタスクはチーム待ちです
+92|成果と証拠
+93|記録する
+94|ポートフォリオに追加
+95|ポートフォリオに掲載中
+96|公開ページにファイルを表示
+97|チームを評価
+98|辞退する
+99|変更する
+100|承諾する
+101|取り下げる
+102|提案を取り下げる
+103|プロジェクトを取り下げる
+104|プレビュー：相手が承諾
+105|この条件に同意します
+106|チームで確認
+107|主催者
+108|参加中
+109|招待済み
+110|変更を希望
+111|参加をリクエスト
+112|退出
+113|確認済み
+114|未確認
+115|担当完了
+116|作業中
+117|外す
+118|参加を許可
+119|変更を承諾
+120|空き枠
+121|招待
+122|参加者で始める
+123|プロジェクトを退出
+124|退出する
+125|残る
+126|締め切り
+127|あなたが提供
+128|あなたが受け取る
+129|得られるもの
+130|成果物
+131|コンテンツの権利
+132|キャンセル条件
+133|空き枠
+134|始まりと終わり
+135|誰かが抜けた場合
+136|翻訳済み
+137|原文を表示
+138|翻訳を表示
+139|新しいチームプロジェクト
+140|タイトル
+141|チームの進め方
+142|まだ募集中（任意）
+143|ほかにいない
+144|誰かを選ぶ
+145|なし
+146|相手が提供
+147|相手が受け取る
+148|交換の種類
+149|チームを作る
+150|交換サークル
+151|このサークルを始める
+152|あなたのニーズごとの人
+153|この人たちでチームを作る
+154|ゼロからチームを作る
+155|まだいません
+156|顧客を記録
+157|顧客の流入元
+158|成長ミッション
+159|最近の顧客
+160|流入元つきで記録
+161|売上、CZK
+162|名前またはイニシャル
+163|流入元
+164|金額、CZK
+165|最初の顧客を記録
+166|プロフィール
+167|実績
+168|確認済み
+169|支援した顧客
+170|期限どおり
+171|RELAY外の仕事を追加
+172|公開ページを見る
+173|デモアカウントには公開ページがありません。
+174|隠す
+175|表示
+176|✓ RELAYで確認済み
+177|✓ パートナーが確認
+178|自己申告
+179|あなたについて
+180|名前
+181|所在地
+182|スキルと経験
+183|ひとこと紹介
+184|コラボ
+185|役割
+186|ビジネス
+187|ビジネス名
+188|商品またはサービス
+189|理想の顧客
+190|提供できること
+191|探していること
+192|導入をやり直す
+193|初心者モード
+194|オン
+195|オフ
+196|サンプルデータをリセット
+197|ログアウト
+198|言語
+199|チャットを自動翻訳
+200|プライベートデモを表示中
+201|プロジェクト
+202|やったこと
+203|成果
+204|リンク
+205|表示するファイル
+206|チャットのメッセージは自動であなたの言語に翻訳されます。メッセージの下の「原文を表示」をタップすると元の文章が見られます。
+207|チャット翻訳は、サーバーで翻訳が設定されると有効になります。
+208|プロダクトを作る人です
+209|コンテンツを作る人です
+210|話題を広める人です
+211|人を集める人です
+212|職業
+213|バッジの一言
+214|都市またはタイムゾーン
+215|RELAYのコラボはオンラインなので、これは通話の予定調整に使うだけです。
+216|検索
+217|サーバーでの翻訳が必要
+218|この言語はサーバーで翻訳を設定する必要があります。
+219|バトンをつなごう。
+220|一緒に成長しよう。
+221|スキル、商品、オーディエンスをオンラインで交換して、最初の100人の顧客を獲得。広告予算は不要です。
+222|おかえりなさい
+223|ログインしてマッチとコラボを確認しましょう。
+224|または
+225|RELAYは初めてですか？
+226|アカウントを作成
+227|デモはあなた専用のプライベートなサンプルです。24時間後に削除されます。
+228|RELAYへようこそ
+229|写真を追加
+230|写真を変更
+231|写真を削除
+232|写真を保存しました
+233|写真を削除しました
+234|アップロード中…
+235|JPEG、PNG、WebPの写真を選んでください。
+236|氏名
+237|メールアドレス
+238|パスワード
+239|アカウントを作成
+240|ログイン
+241|すでにアカウントをお持ちですか？
+242|アカウントなしでデモを見る
+243|8文字以上。
+244|コミュニティルールとプライバシーポリシーに同意します
+@@ ko
+0|홈
+1|찾아보기
+2|협업
+3|성장
+4|배우기
+5|뒤로
+6|저장
+7|취소
+8|완료
+9|보내기
+10|추가
+11|게시
+12|나중에
+13|모두 보기
+14|전체
+15|필터
+16|진행 중인 협업
+17|내 응답 대기
+18|새로운 강한 매칭
+19|남은 고객
+20|첫 고객
+21|추천 다음 단계
+22|스와이프 시작
+23|최고의 매칭
+24|진행 중인 협업
+25|다음 미션
+26|최근 활동
+27|아직 진행 중인 협업이 없어요.
+28|협업 상대 찾기
+29|상대의 작업 확인하기
+30|정확하지 않음
+31|확인
+32|나의 스타터 세트
+33|사람
+34|기회
+35|도울 수 있어요
+36|참여 요청
+37|내 공개 제안
+38|모두 둘러봤어요
+39|처음부터
+40|역할
+41|가능 방식
+42|전체
+43|창업자
+44|크리에이터
+45|마케터
+46|커뮤니티
+47|상관없음
+48|온라인
+49|대면
+50|지금은 열린 기회가 없어요.
+51|제공
+52|찾는 것
+53|제안 보내기
+54|팀에 초대
+55|검증된 작업 보기
+56|새 매칭
+57|진행 중
+58|제안
+59|내 제안
+60|여러 사람과 협업하기
+61|팀 찾기
+62|처음부터 시작
+63|아직 아무것도 없어요.
+64|제안 마감
+65|열린 제안이 없어요.
+66|제안 만들기
+67|나에게 온 제안
+68|답변 대기 중
+69|합의 확인
+70|진행 중
+71|완료됨
+72|거절됨
+73|나갔어요
+74|채팅
+75|할 일
+76|팀
+77|합의
+78|파일
+79|메시지
+80|할 일 추가
+81|누구나
+82|언제든지
+83|아직 파일이 없어요.
+84|아직 할 일이 없어요.
+85|파일 공유
+86|샘플
+87|바통이 나에게 있어요
+88|나
+89|내 몫 완료
+90|완료 확인
+91|다음 할 일이 팀을 기다리고 있어요
+92|결과와 증거
+93|하나 기록하기
+94|포트폴리오에 추가
+95|포트폴리오에 있음
+96|공개 페이지에 파일 표시
+97|팀 평가하기
+98|거절
+99|수정
+100|수락
+101|철회
+102|제안 철회
+103|프로젝트 철회
+104|미리보기: 상대가 수락
+105|이 조건에 동의합니다
+106|팀에서 확인
+107|주최자
+108|참여 중
+109|초대됨
+110|수정 요청
+111|참여 요청함
+112|나감
+113|확인됨
+114|미확인
+115|맡은 몫 완료
+116|작업 중
+117|내보내기
+118|참여 허락
+119|수정 수락
+120|빈자리
+121|초대
+122|참여한 사람들로 시작
+123|프로젝트 나가기
+124|나가기
+125|남기
+126|마감일
+127|내가 주는 것
+128|내가 받는 것
+129|얻는 것
+130|결과물
+131|콘텐츠 소유권
+132|취소 조건
+133|빈자리
+134|시작과 끝
+135|누군가 빠지면
+136|번역됨
+137|원문 보기
+138|번역 보기
+139|새 팀 프로젝트
+140|제목
+141|팀 진행 방식
+142|아직 찾는 중 (선택)
+143|다른 사람 없음
+144|사람 선택
+145|없음
+146|상대가 주는 것
+147|상대가 받는 것
+148|교환 유형
+149|팀 만들기
+150|교환 서클
+151|이 서클 시작하기
+152|나의 각 필요에 맞는 사람들
+153|이 사람들과 팀 만들기
+154|처음부터 팀 만들기
+155|아직 아무도 없음
+156|고객 기록
+157|고객 유입 경로
+158|성장 미션
+159|최근 고객
+160|유입 경로와 함께 기록됨
+161|매출, CZK
+162|이름 또는 이니셜
+163|유입 경로
+164|금액, CZK
+165|첫 고객을 기록하세요
+166|프로필
+167|검증된 작업
+168|검증됨
+169|도운 고객
+170|기한 준수
+171|RELAY 밖의 작업 추가
+172|내 공개 페이지 보기
+173|데모 계정에는 공개 페이지가 없어요.
+174|숨기기
+175|보이기
+176|✓ RELAY에서 검증됨
+177|✓ 파트너가 확인함
+178|본인 작성
+179|내 소개
+180|이름
+181|위치
+182|기술과 경험
+183|짧은 소개
+184|협업
+185|역할
+186|비즈니스
+187|비즈니스 이름
+188|제품 또는 서비스
+189|이상적인 고객
+190|내가 줄 수 있는 것
+191|내가 찾는 것
+192|소개 다시 보기
+193|초보자 모드
+194|켬
+195|끔
+196|샘플 데이터 초기화
+197|로그아웃
+198|언어
+199|채팅 자동 번역
+200|비공개 데모를 둘러보는 중
+201|프로젝트
+202|한 일
+203|결과
+204|링크
+205|보여줄 파일
+206|채팅 메시지는 자동으로 내 언어로 번역돼요. 원래 쓴 내용을 보려면 메시지 아래 ‘원문 보기’를 누르세요.
+207|채팅 번역은 서버에 번역이 설정되면 켜져요.
+208|제품을 만드는 사람이에요
+209|콘텐츠를 만드는 사람이에요
+210|소문을 퍼뜨리는 사람이에요
+211|사람을 모으는 사람이에요
+212|직업
+213|배지 문구
+214|도시 또는 시간대
+215|RELAY 협업은 온라인으로 진행되므로 이 정보는 통화 일정 잡기에만 쓰여요.
+216|검색
+217|서버 번역 필요
+218|이 언어는 서버에 번역 설정이 필요해요.
+219|바통을 넘기세요.
+220|함께 성장해요.
+221|온라인으로 기술, 제품, 오디언스를 교환해 첫 고객 100명을 만드세요. 광고 예산 없이.
+222|다시 오신 걸 환영해요
+223|로그인해서 매칭과 협업을 확인하세요.
+224|또는
+225|RELAY가 처음인가요?
+226|계정 만들기
+227|데모는 나만 보는 비공개 샘플이에요. 24시간 후 삭제돼요.
+228|RELAY에 오신 걸 환영해요
+229|사진 추가
+230|사진 변경
+231|사진 삭제
+232|사진을 저장했어요
+233|사진을 삭제했어요
+234|업로드 중…
+235|JPEG, PNG 또는 WebP 사진을 선택하세요.
+236|이름
+237|이메일
+238|비밀번호
+239|계정 만들기
+240|로그인
+241|이미 계정이 있나요?
+242|계정 없이 데모 둘러보기
+243|8자 이상.
+244|커뮤니티 규칙과 개인정보 처리방침에 동의합니다
+@@ sw
+0|Nyumbani
+1|Gundua
+2|Ushirikiano
+3|Ukuaji
+4|Jifunze
+5|Rudi
+6|Hifadhi
+7|Ghairi
+8|Imekamilika
+9|Tuma
+10|Ongeza
+11|Chapisha
+12|Baadaye
+13|Ona zote
+14|Zote
+15|Vichujio
+16|Ushirikiano unaoendelea
+17|Inakusubiri
+18|Ulinganifu mpya imara
+19|Wateja waliobaki
+20|wateja wa kwanza
+21|Hatua inayopendekezwa
+22|Anza kutelezesha
+23|Ulinganifu bora
+24|Ushirikiano unaoendelea
+25|Dhamira inayofuata
+26|Shughuli za hivi karibuni
+27|Bado hakuna ushirikiano unaoendelea.
+28|Tafuta washirika
+29|Thibitisha kazi yao
+30|Si sahihi
+31|Thibitisha
+32|Seti zako za kuanzia
+33|Watu
+34|Fursa
+35|Naweza kusaidia
+36|Omba kujiunga
+37|Ofa yako iliyo wazi
+38|Umewaona wote
+39|Anza upya
+40|Jukumu
+41|Upatikanaji
+42|Wote
+43|Waanzilishi
+44|Watayarishi
+45|Wauzaji
+46|Jumuiya
+47|Yoyote
+48|Mtandaoni
+49|Ana kwa ana
+50|Hakuna fursa zilizo wazi sasa.
+51|Inatoa
+52|Inatafuta
+53|Tuma pendekezo
+54|Alika kwenye timu
+55|Ona kazi zilizothibitishwa
+56|Ulinganifu mpya
+57|Inaendelea
+58|Mapendekezo
+59|Ofa zangu
+60|Fanya kazi na zaidi ya mtu mmoja
+61|Tafuta timu
+62|Anza kutoka mwanzo
+63|Bado hakuna kitu hapa.
+64|Funga ofa
+65|Hakuna ofa zilizo wazi.
+66|Tengeneza ofa
+67|Pendekezo kwako
+68|Inasubiri jibu
+69|Thibitisha makubaliano
+70|Inaendelea
+71|Imekamilika
+72|Imekataliwa
+73|Umeondoka
+74|Gumzo
+75|Kazi
+76|Timu
+77|Makubaliano
+78|Faili
+79|Ujumbe
+80|Ongeza kazi
+81|Yeyote
+82|Wakati wowote
+83|Bado hakuna faili.
+84|Bado hakuna kazi.
+85|Shiriki faili
+86|mfano
+87|Kijiti kiko kwako
+88|Wewe
+89|Sehemu yangu imekamilika
+90|Thibitisha kukamilika
+91|Kazi yako inayofuata inasubiri timu
+92|Matokeo na ushahidi
+93|Rekodi moja
+94|Ongeza kwenye jalada
+95|Kwenye jalada lako
+96|Onyesha faili kwenye kurasa za umma
+97|Tathmini timu yako
+98|Kataa
+99|Badilisha
+100|Kubali
+101|Ondoa
+102|Ondoa pendekezo
+103|Ondoa mradi
+104|Hakiki: wanakubali
+105|Nakubaliana na masharti haya
+106|Kagua kwenye Timu
+107|Mratibu
+108|Ndani
+109|Amealikwa
+110|Anataka mabadiliko
+111|Aliomba kujiunga
+112|Ameondoka
+113|Imethibitishwa
+114|Haijathibitishwa
+115|Sehemu imekamilika
+116|Anafanya kazi
+117|Ondoa
+118|Mruhusu aingie
+119|Kubali mabadiliko
+120|Nafasi wazi
+121|Alika
+122|Anza na waliopo
+123|Ondoka kwenye mradi
+124|Ondoka
+125|Baki
+126|Tarehe ya mwisho
+127|Unatoa
+128|Unapokea
+129|Unapata
+130|Vitu vya kukabidhi
+131|Umiliki wa maudhui
+132|Kughairi
+133|Nafasi wazi
+134|Jinsi unavyoanza na kuisha
+135|Mtu akijitoa
+136|Imetafsiriwa
+137|Onyesha asili
+138|Onyesha tafsiri
+139|Mradi mpya wa timu
+140|Kichwa
+141|Jinsi timu inavyofanya kazi
+142|Bado tunatafuta (si lazima)
+143|Hakuna mwingine
+144|Chagua mtu
+145|Hakuna
+146|Wanatoa
+147|Wanapata
+148|Aina ya kubadilishana
+149|Unda timu
+150|Duara za kubadilishana
+151|Anzisha duara hili
+152|Watu kwa kila hitaji lako
+153|Unda timu na watu hawa
+154|Unda timu kutoka mwanzo
+155|Bado hakuna mtu
+156|Rekodi mteja
+157|Wateja walitoka wapi
+158|Dhamira za ukuaji
+159|Wateja wa karibuni
+160|Imerekodiwa pamoja na chanzo
+161|Mapato, CZK
+162|Jina au herufi za mwanzo
+163|Walitoka wapi
+164|Kiasi, CZK
+165|Rekodi mteja wako wa kwanza
+166|Wasifu
+167|Kazi zilizothibitishwa
+168|zimethibitishwa
+169|wateja waliosaidiwa
+170|kwa wakati
+171|Ongeza kazi nje ya RELAY
+172|Ona ukurasa wako wa umma
+173|Akaunti za majaribio hazina ukurasa wa umma.
+174|Ficha
+175|Onyesha
+176|✓ Imethibitishwa kwenye RELAY
+177|✓ Imethibitishwa na mshirika
+178|Kwa maelezo yake mwenyewe
+179|Kuhusu wewe
+180|Jina
+181|Mahali
+182|Ujuzi na uzoefu
+183|Utambulisho mfupi
+184|Ushirikiano
+185|Majukumu
+186|Biashara
+187|Jina la biashara
+188|Bidhaa au huduma
+189|Mteja bora
+190|Ninachoweza kutoa
+191|Ninachotafuta
+192|Rudia utangulizi
+193|Hali ya mwanzilishi
+194|Imewashwa
+195|Imezimwa
+196|Weka upya data ya mfano
+197|Toka
+198|Lugha
+199|Tafsiri gumzo kiotomatiki
+200|Unachunguza onyesho la faragha
+201|Mradi
+202|Ulichofanya
+203|Matokeo
+204|Kiungo
+205|Faili za kuonyesha
+206|Ujumbe wa gumzo hutafsiriwa kiotomatiki kwa lugha yako. Gusa “Onyesha asili” chini ya ujumbe kuona kilichoandikwa.
+207|Tafsiri ya gumzo huwashwa seva ikiwa imewekewa tafsiri.
+208|Huyu ndiye anayejenga bidhaa
+209|Huyu ndiye anayetengeneza maudhui
+210|Huyu ndiye anayeeneza habari
+211|Huyu ndiye anayeleta watu
+212|Kazi
+213|Mstari wa beji
+214|Jiji au saa za eneo
+215|Ushirikiano kwenye RELAY hufanyika mtandaoni, kwa hivyo hii husaidia tu kupanga simu.
+216|Tafuta
+217|Inahitaji tafsiri kwenye seva
+218|Lugha hii inahitaji tafsiri iwekwe kwenye seva.
+219|Pitisha kijiti.
+220|Kueni pamoja.
+221|Badilishaneni ujuzi, bidhaa na hadhira mtandaoni ili kupata wateja 100 wa kwanza. Bila bajeti ya matangazo.
+222|Karibu tena
+223|Ingia ili uone ulinganifu na ushirikiano wako.
+224|au
+225|Mgeni kwenye RELAY?
+226|Fungua akaunti
+227|Onyesho ni mfano wa faragha kwa ajili yako tu. Hufutwa baada ya saa 24.
+228|Karibu RELAY
+229|Ongeza picha
+230|Badilisha picha
+231|Ondoa picha
+232|Picha imehifadhiwa
+233|Picha imeondolewa
+234|Inapakia…
+235|Chagua picha ya JPEG, PNG au WebP.
+236|Jina kamili
+237|Barua pepe
+238|Nenosiri
+239|Fungua akaunti
+240|Ingia
+241|Tayari una akaunti?
+242|Chunguza onyesho bila akaunti
+243|Angalau herufi 8.
+244|Nakubaliana na sheria za jumuiya na sera ya faragha

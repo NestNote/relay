@@ -14,9 +14,10 @@ test('the app lists many languages, and says which ones work on this server', as
   const by = Object.fromEntries(s.languages.map(l => [l.code, l]));
   assert.equal(by.cs.ready, true);
   assert.equal(by.en.ready, true);
-  assert.equal(by.ja.ready, false, 'without a translator only built-in languages are ready');
+  assert.equal(by.ja.ready, true, 'built-in dictionaries work without a translator');
   assert.equal(by.ar.rtl, true);
-  assert.equal((await a.call('PATCH', '/me', { lang: 'ja' })).status, 400);
+  ok(await a.call('PATCH', '/me', { lang: 'ja' }));
+  assert.equal((await a.call('PATCH', '/me', { lang: 'xx' })).status, 400);
 });
 
 test('the language list is public, so the sign-in screen can offer it', async () => {

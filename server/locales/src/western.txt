@@ -1,0 +1,1476 @@
+@@ de
+0|Start
+1|Entdecken
+2|Kooperationen
+3|Wachstum
+4|Lernen
+5|Zurück
+6|Speichern
+7|Abbrechen
+8|Fertig
+9|Senden
+10|Hinzufügen
+11|Veröffentlichen
+12|Später
+13|Alle ansehen
+14|Alle
+15|Filter
+16|Aktive Kooperationen
+17|Wartet auf dich
+18|Neue starke Treffer
+19|Kunden fehlen noch
+20|erste Kunden
+21|Vorgeschlagener Schritt
+22|Losswipen
+23|Top-Treffer
+24|Aktive Kooperationen
+25|Nächste Mission
+26|Letzte Aktivität
+27|Noch keine aktiven Kooperationen.
+28|Partner finden
+29|Ihre Arbeit bestätigen
+30|Stimmt nicht
+31|Bestätigen
+32|Deine Starter-Sets
+33|Menschen
+34|Gelegenheiten
+35|Ich kann helfen
+36|Beitritt anfragen
+37|Dein offenes Angebot
+38|Du hast alle gesehen
+39|Von vorn beginnen
+40|Rolle
+41|Verfügbarkeit
+42|Alle
+43|Gründer
+44|Creator
+45|Marketer
+46|Communitys
+47|Beliebig
+48|Online
+49|Persönlich
+50|Gerade keine offenen Gelegenheiten.
+51|Bietet
+52|Sucht
+53|Vorschlag senden
+54|Ins Team einladen
+55|Bewiesene Arbeit ansehen
+56|Neue Treffer
+57|Aktiv
+58|Vorschläge
+59|Meine Angebote
+60|Mit mehreren Leuten arbeiten
+61|Team finden
+62|Bei null anfangen
+63|Hier ist noch nichts.
+64|Angebot schließen
+65|Keine offenen Angebote.
+66|Angebot erstellen
+67|Vorschlag für dich
+68|Wartet auf Antwort
+69|Vereinbarung bestätigen
+70|In Arbeit
+71|Abgeschlossen
+72|Abgelehnt
+73|Du bist ausgestiegen
+74|Chat
+75|Aufgaben
+76|Team
+77|Vereinbarung
+78|Dateien
+79|Nachricht
+80|Aufgabe hinzufügen
+81|Jeder
+82|Jederzeit
+83|Noch keine Dateien.
+84|Noch keine Aufgaben.
+85|Datei teilen
+86|Beispiel
+87|Der Staffelstab ist bei dir
+88|Du
+89|Mein Teil ist fertig
+90|Abschluss bestätigen
+91|Deine nächste Aufgabe wartet auf das Team
+92|Ergebnisse und Nachweise
+93|Eintragen
+94|Zum Portfolio hinzufügen
+95|In deinem Portfolio
+96|Dateien auf öffentlichen Seiten zeigen
+97|Bewerte dein Team
+98|Ablehnen
+99|Ändern
+100|Annehmen
+101|Zurückziehen
+102|Vorschlag zurückziehen
+103|Projekt zurückziehen
+104|Vorschau: Sie nehmen an
+105|Ich stimme diesen Bedingungen zu
+106|Im Team ansehen
+107|Organisator
+108|Dabei
+109|Eingeladen
+110|Will Änderungen
+111|Möchte beitreten
+112|Ausgestiegen
+113|Bestätigt
+114|Nicht bestätigt
+115|Teil fertig
+116|Arbeitet
+117|Entfernen
+118|Reinlassen
+119|Änderungen annehmen
+120|Freie Plätze
+121|Einladen
+122|Mit den Dabeigebliebenen starten
+123|Projekt verlassen
+124|Verlassen
+125|Bleiben
+126|Frist
+127|Du gibst
+128|Du erhältst
+129|Du bekommst
+130|Ergebnisse
+131|Rechte an Inhalten
+132|Kündigung
+133|Freier Platz
+134|Wie es beginnt und endet
+135|Wenn jemand aussteigt
+136|Übersetzt
+137|Original anzeigen
+138|Übersetzung anzeigen
+139|Neues Teamprojekt
+140|Titel
+141|Wie das Team arbeitet
+142|Wir suchen noch (optional)
+143|Niemand sonst
+144|Person wählen
+145|Niemand
+146|Sie geben
+147|Sie bekommen
+148|Art des Tauschs
+149|Team bilden
+150|Tauschkreise
+151|Diesen Kreis starten
+152|Menschen für jeden deiner Bedarfe
+153|Squad mit diesen Leuten starten
+154|Team bei null starten
+155|Noch niemand
+156|Kunden eintragen
+157|Woher die Kunden kamen
+158|Wachstumsmissionen
+159|Neueste Kunden
+160|Mit Quelle eingetragen
+161|Umsatz, CZK
+162|Name oder Initialen
+163|Woher sie kamen
+164|Betrag, CZK
+165|Trag deinen ersten Kunden ein
+166|Profil
+167|Arbeitsnachweise
+168|bestätigt
+169|Kunden gewonnen
+170|pünktlich
+171|Arbeit außerhalb von RELAY hinzufügen
+172|Deine öffentliche Seite ansehen
+173|Demo-Konten haben keine öffentliche Seite.
+174|Ausblenden
+175|Anzeigen
+176|✓ Auf RELAY bestätigt
+177|✓ Vom Partner bestätigt
+178|Selbst angegeben
+179|Über dich
+180|Name
+181|Ort
+182|Fähigkeiten und Erfahrung
+183|Kurze Vorstellung
+184|Zusammenarbeit
+185|Rollen
+186|Unternehmen
+187|Firmenname
+188|Produkt oder Dienstleistung
+189|Idealer Kunde
+190|Was ich anbieten kann
+191|Was ich suche
+192|Einführung wiederholen
+193|Anfängermodus
+194|An
+195|Aus
+196|Beispieldaten zurücksetzen
+197|Abmelden
+198|Sprache
+199|Chats automatisch übersetzen
+200|Du siehst eine private Demo
+201|Projekt
+202|Was du gemacht hast
+203|Ergebnis
+204|Link
+205|Anzuzeigende Dateien
+206|Chatnachrichten werden automatisch in deine Sprache übersetzt. Tippe unter einer Nachricht auf „Original anzeigen“, um den ursprünglichen Text zu sehen.
+207|Die Chat-Übersetzung wird aktiv, sobald der Server Übersetzung eingerichtet hat.
+208|Das ist, wer das Produkt baut
+209|Das ist, wer die Inhalte macht
+210|Das ist, wer es bekannt macht
+211|Das ist, wer die Leute bringt
+212|Beruf
+213|Badge-Zeile
+214|Stadt oder Zeitzone
+215|Kooperationen auf RELAY laufen online, das hilft also nur bei der Planung von Calls.
+216|Suchen
+217|Braucht Übersetzung auf dem Server
+218|Für diese Sprache muss auf dem Server Übersetzung eingerichtet sein.
+219|Gib den Staffelstab weiter.
+220|Wachst gemeinsam.
+221|Tausche online Fähigkeiten, Produkte und Reichweite, um deine ersten 100 Kunden zu gewinnen. Ohne Werbebudget.
+222|Willkommen zurück
+223|Melde dich an, um deine Treffer und Kooperationen zu sehen.
+224|oder
+225|Neu bei RELAY?
+226|Konto erstellen
+227|Die Demo ist ein privates Beispiel nur für dich. Sie wird nach 24 Stunden gelöscht.
+228|Willkommen bei RELAY
+229|Foto hinzufügen
+230|Foto ändern
+231|Foto entfernen
+232|Foto gespeichert
+233|Foto entfernt
+234|Wird hochgeladen…
+235|Wähle ein JPEG-, PNG- oder WebP-Foto.
+236|Vollständiger Name
+237|E-Mail
+238|Passwort
+239|Konto erstellen
+240|Anmelden
+241|Schon ein Konto?
+242|Demo ohne Konto ansehen
+243|Mindestens 8 Zeichen.
+244|Ich stimme den Community-Regeln und der Datenschutzerklärung zu
+@@ es
+0|Inicio
+1|Descubrir
+2|Colaboraciones
+3|Crecimiento
+4|Aprender
+5|Atrás
+6|Guardar
+7|Cancelar
+8|Listo
+9|Enviar
+10|Añadir
+11|Publicar
+12|Más tarde
+13|Ver todo
+14|Todo
+15|Filtros
+16|Colaboraciones activas
+17|Te espera
+18|Nuevas coincidencias fuertes
+19|Clientes que faltan
+20|primeros clientes
+21|Acción sugerida
+22|Empezar a deslizar
+23|Mejores coincidencias
+24|Colaboraciones activas
+25|Próxima misión
+26|Actividad reciente
+27|Aún no hay colaboraciones activas.
+28|Buscar colaboradores
+29|Confirma su trabajo
+30|No es correcto
+31|Confirmar
+32|Tus kits de inicio
+33|Personas
+34|Oportunidades
+35|Puedo ayudar
+36|Pedir unirme
+37|Tu oferta abierta
+38|Ya has visto a todos
+39|Empezar de nuevo
+40|Rol
+41|Disponibilidad
+42|Todos
+43|Fundadores
+44|Creadores
+45|Marketers
+46|Comunidades
+47|Cualquiera
+48|En línea
+49|En persona
+50|No hay oportunidades abiertas ahora mismo.
+51|Ofrece
+52|Busca
+53|Enviar una propuesta
+54|Invitar a un equipo
+55|Ver su trabajo demostrado
+56|Nuevas coincidencias
+57|Activas
+58|Propuestas
+59|Mis ofertas
+60|Trabajar con más de una persona
+61|Buscar un equipo
+62|Empezar desde cero
+63|Aún no hay nada aquí.
+64|Cerrar oferta
+65|No hay ofertas abiertas.
+66|Crear una oferta
+67|Propuesta para ti
+68|Esperando respuesta
+69|Confirmar acuerdo
+70|En curso
+71|Completada
+72|Rechazada
+73|Saliste
+74|Chat
+75|Tareas
+76|Equipo
+77|Acuerdo
+78|Archivos
+79|Mensaje
+80|Añadir una tarea
+81|Cualquiera
+82|Cuando sea
+83|Aún no hay archivos.
+84|Aún no hay tareas.
+85|Compartir un archivo
+86|ejemplo
+87|El testigo está aquí
+88|Tú
+89|Mi parte está hecha
+90|Confirmar finalización
+91|Tu próxima tarea espera al equipo
+92|Resultados y pruebas
+93|Registrar uno
+94|Añadir a tu portafolio
+95|En tu portafolio
+96|Mostrar archivos en páginas públicas
+97|Valora a tu equipo
+98|Rechazar
+99|Cambiar
+100|Aceptar
+101|Retirar
+102|Retirar propuesta
+103|Retirar proyecto
+104|Vista previa: aceptan
+105|Acepto estas condiciones
+106|Revisar en Equipo
+107|Organizador
+108|Dentro
+109|Invitado
+110|Quiere cambios
+111|Pidió unirse
+112|Salió
+113|Confirmado
+114|Sin confirmar
+115|Parte hecha
+116|Trabajando
+117|Quitar
+118|Dejarle entrar
+119|Aceptar cambios
+120|Plazas libres
+121|Invitar
+122|Empezar con quienes están
+123|Dejar el proyecto
+124|Salir
+125|Quedarse
+126|Fecha límite
+127|Tú das
+128|Tú recibes
+129|Obtienes
+130|Entregables
+131|Propiedad del contenido
+132|Cancelación
+133|Plaza libre
+134|Cómo empieza y termina
+135|Si alguien se retira
+136|Traducido
+137|Ver original
+138|Ver traducción
+139|Nuevo proyecto de equipo
+140|Título
+141|Cómo trabaja el equipo
+142|Aún buscamos (opcional)
+143|Nadie más
+144|Elige a alguien
+145|Nadie
+146|Ellos dan
+147|Ellos obtienen
+148|Tipo de intercambio
+149|Formar un equipo
+150|Círculos de intercambio
+151|Iniciar este círculo
+152|Personas para cada una de tus necesidades
+153|Formar un grupo con estas personas
+154|Formar un equipo desde cero
+155|Nadie todavía
+156|Registrar un cliente
+157|De dónde vinieron los clientes
+158|Misiones de crecimiento
+159|Últimos clientes
+160|Registrado con fuente
+161|Ingresos, CZK
+162|Nombre o iniciales
+163|De dónde vino
+164|Importe, CZK
+165|Registra tu primer cliente
+166|Perfil
+167|Trabajo demostrado
+168|verificados
+169|clientes conseguidos
+170|a tiempo
+171|Añadir trabajo hecho fuera de RELAY
+172|Ver tu página pública
+173|Las cuentas demo no tienen página pública.
+174|Ocultar
+175|Mostrar
+176|✓ Verificado en RELAY
+177|✓ Confirmado por el socio
+178|Declarado por el autor
+179|Sobre ti
+180|Nombre
+181|Ubicación
+182|Habilidades y experiencia
+183|Presentación breve
+184|Colaboración
+185|Roles
+186|Negocio
+187|Nombre del negocio
+188|Producto o servicio
+189|Cliente ideal
+190|Lo que puedo ofrecer
+191|Lo que busco
+192|Repetir la bienvenida
+193|Modo principiante
+194|Sí
+195|No
+196|Restablecer datos de ejemplo
+197|Cerrar sesión
+198|Idioma
+199|Traducir chats automáticamente
+200|Estás viendo una demo privada
+201|Proyecto
+202|Lo que hiciste
+203|Resultado
+204|Enlace
+205|Archivos para mostrar
+206|Los mensajes del chat se traducen automáticamente a tu idioma. Pulsa «Ver original» bajo un mensaje para ver lo que se escribió.
+207|La traducción de chats se activa cuando el servidor tiene la traducción configurada.
+208|Esta es quien construye el producto
+209|Esta es quien crea el contenido
+210|Esta es quien corre la voz
+211|Esta es quien atrae a la gente
+212|Ocupación
+213|Frase de la credencial
+214|Ciudad o zona horaria
+215|Las colaboraciones en RELAY son en línea, así que esto solo ayuda a planificar llamadas.
+216|Buscar
+217|Necesita traducción en el servidor
+218|Este idioma necesita la traducción configurada en el servidor.
+219|Pasa el testigo.
+220|Creced juntos.
+221|Intercambia habilidades, productos y audiencias en línea para conseguir tus primeros 100 clientes. Sin presupuesto publicitario.
+222|Hola de nuevo
+223|Inicia sesión para ver tus coincidencias y colaboraciones.
+224|o
+225|¿Nuevo en RELAY?
+226|Crear una cuenta
+227|La demo es un ejemplo privado solo para ti. Se borra a las 24 horas.
+228|Bienvenido a RELAY
+229|Añadir foto
+230|Cambiar foto
+231|Quitar foto
+232|Foto guardada
+233|Foto eliminada
+234|Subiendo…
+235|Elige una foto JPEG, PNG o WebP.
+236|Nombre completo
+237|Correo electrónico
+238|Contraseña
+239|Crear cuenta
+240|Iniciar sesión
+241|¿Ya tienes cuenta?
+242|Explorar la demo sin cuenta
+243|Al menos 8 caracteres.
+244|Acepto las normas de la comunidad y la política de privacidad
+@@ fr
+0|Accueil
+1|Découvrir
+2|Collabs
+3|Croissance
+4|Apprendre
+5|Retour
+6|Enregistrer
+7|Annuler
+8|OK
+9|Envoyer
+10|Ajouter
+11|Publier
+12|Plus tard
+13|Tout voir
+14|Tout
+15|Filtres
+16|Collabs actives
+17|Vous attend
+18|Nouvelles correspondances fortes
+19|Clients restants
+20|premiers clients
+21|Action suggérée
+22|Commencer à swiper
+23|Meilleures correspondances
+24|Collaborations actives
+25|Prochaine mission
+26|Activité récente
+27|Aucune collaboration active pour l’instant.
+28|Trouver des partenaires
+29|Confirmez leur travail
+30|Inexact
+31|Confirmer
+32|Vos kits de démarrage
+33|Personnes
+34|Opportunités
+35|Je peux aider
+36|Demander à rejoindre
+37|Votre offre ouverte
+38|Vous avez vu tout le monde
+39|Recommencer
+40|Rôle
+41|Disponibilité
+42|Tout le monde
+43|Fondateurs
+44|Créateurs
+45|Marketeurs
+46|Communautés
+47|Peu importe
+48|En ligne
+49|En personne
+50|Aucune opportunité ouverte pour le moment.
+51|Propose
+52|Recherche
+53|Envoyer une proposition
+54|Inviter dans une équipe
+55|Voir son travail prouvé
+56|Nouvelles correspondances
+57|Actives
+58|Propositions
+59|Mes offres
+60|Travailler avec plusieurs personnes
+61|Trouver une équipe
+62|Partir de zéro
+63|Rien ici pour l’instant.
+64|Fermer l’offre
+65|Aucune offre ouverte.
+66|Créer une offre
+67|Proposition pour vous
+68|En attente de réponse
+69|Confirmer l’accord
+70|En cours
+71|Terminée
+72|Refusée
+73|Vous êtes parti
+74|Chat
+75|Tâches
+76|Équipe
+77|Accord
+78|Fichiers
+79|Message
+80|Ajouter une tâche
+81|N’importe qui
+82|N’importe quand
+83|Aucun fichier pour l’instant.
+84|Aucune tâche pour l’instant.
+85|Partager un fichier
+86|exemple
+87|Le relais est chez vous
+88|Vous
+89|Ma partie est faite
+90|Confirmer la fin
+91|Votre prochaine tâche attend l’équipe
+92|Résultats et preuves
+93|En noter un
+94|Ajouter au portfolio
+95|Dans votre portfolio
+96|Afficher les fichiers sur les pages publiques
+97|Évaluez votre équipe
+98|Refuser
+99|Modifier
+100|Accepter
+101|Retirer
+102|Retirer la proposition
+103|Retirer le projet
+104|Aperçu : ils acceptent
+105|J’accepte ces conditions
+106|Voir dans Équipe
+107|Organisateur
+108|Dedans
+109|Invité
+110|Veut des changements
+111|A demandé à rejoindre
+112|Parti
+113|Confirmé
+114|Non confirmé
+115|Partie faite
+116|En travail
+117|Retirer
+118|Le faire entrer
+119|Accepter les changements
+120|Places libres
+121|Inviter
+122|Commencer avec les présents
+123|Quitter le projet
+124|Quitter
+125|Rester
+126|Échéance
+127|Vous donnez
+128|Vous recevez
+129|Vous obtenez
+130|Livrables
+131|Propriété du contenu
+132|Annulation
+133|Place libre
+134|Comment ça commence et finit
+135|Si quelqu’un abandonne
+136|Traduit
+137|Voir l’original
+138|Voir la traduction
+139|Nouveau projet d’équipe
+140|Titre
+141|Comment l’équipe fonctionne
+142|On cherche encore (facultatif)
+143|Personne d’autre
+144|Choisir quelqu’un
+145|Personne
+146|Ils donnent
+147|Ils obtiennent
+148|Type d’échange
+149|Former une équipe
+150|Cercles d’échange
+151|Lancer ce cercle
+152|Des personnes pour chacun de vos besoins
+153|Lancer une équipe avec ces personnes
+154|Lancer une équipe de zéro
+155|Personne pour l’instant
+156|Noter un client
+157|D’où viennent les clients
+158|Missions de croissance
+159|Derniers clients
+160|Noté avec la source
+161|Chiffre d’affaires, CZK
+162|Nom ou initiales
+163|D’où il vient
+164|Montant, CZK
+165|Notez votre premier client
+166|Profil
+167|Travail prouvé
+168|vérifiés
+169|clients aidés
+170|à temps
+171|Ajouter un travail fait hors de RELAY
+172|Voir votre page publique
+173|Les comptes démo n’ont pas de page publique.
+174|Masquer
+175|Afficher
+176|✓ Vérifié sur RELAY
+177|✓ Confirmé par le partenaire
+178|Déclaré par l’auteur
+179|À propos de vous
+180|Nom
+181|Lieu
+182|Compétences et expérience
+183|Courte présentation
+184|Collaboration
+185|Rôles
+186|Entreprise
+187|Nom de l’entreprise
+188|Produit ou service
+189|Client idéal
+190|Ce que je peux offrir
+191|Ce que je recherche
+192|Refaire l’accueil
+193|Mode débutant
+194|Activé
+195|Désactivé
+196|Réinitialiser les données d’exemple
+197|Se déconnecter
+198|Langue
+199|Traduire les chats automatiquement
+200|Vous explorez une démo privée
+201|Projet
+202|Ce que vous avez fait
+203|Résultat
+204|Lien
+205|Fichiers à afficher
+206|Les messages du chat sont traduits automatiquement dans votre langue. Touchez « Voir l’original » sous un message pour voir ce qui a été écrit.
+207|La traduction des chats s’active quand le serveur a la traduction configurée.
+208|Voici qui construit le produit
+209|Voici qui crée le contenu
+210|Voici qui fait passer le mot
+211|Voici qui attire le public
+212|Métier
+213|Phrase du badge
+214|Ville ou fuseau horaire
+215|Les collaborations RELAY se font en ligne, cela sert seulement à planifier les appels.
+216|Rechercher
+217|Nécessite une traduction sur le serveur
+218|Cette langue nécessite que la traduction soit configurée sur le serveur.
+219|Passez le relais.
+220|Grandissez ensemble.
+221|Échangez en ligne compétences, produits et audiences pour gagner vos 100 premiers clients. Sans budget pub.
+222|Bon retour
+223|Connectez-vous pour voir vos correspondances et collaborations.
+224|ou
+225|Nouveau sur RELAY ?
+226|Créer un compte
+227|La démo est un exemple privé rien que pour vous. Elle est supprimée après 24 heures.
+228|Bienvenue sur RELAY
+229|Ajouter une photo
+230|Changer la photo
+231|Supprimer la photo
+232|Photo enregistrée
+233|Photo supprimée
+234|Envoi…
+235|Choisissez une photo JPEG, PNG ou WebP.
+236|Nom complet
+237|E-mail
+238|Mot de passe
+239|Créer un compte
+240|Se connecter
+241|Vous avez déjà un compte ?
+242|Explorer la démo sans compte
+243|Au moins 8 caractères.
+244|J’accepte les règles de la communauté et la politique de confidentialité
+@@ it
+0|Home
+1|Scopri
+2|Collab
+3|Crescita
+4|Impara
+5|Indietro
+6|Salva
+7|Annulla
+8|Fatto
+9|Invia
+10|Aggiungi
+11|Pubblica
+12|Più tardi
+13|Vedi tutti
+14|Tutti
+15|Filtri
+16|Collab attive
+17|Ti aspetta
+18|Nuove corrispondenze forti
+19|Clienti mancanti
+20|primi clienti
+21|Azione consigliata
+22|Inizia a scorrere
+23|Migliori corrispondenze
+24|Collaborazioni attive
+25|Prossima missione
+26|Attività recente
+27|Ancora nessuna collaborazione attiva.
+28|Trova collaboratori
+29|Conferma il loro lavoro
+30|Non corretto
+31|Conferma
+32|I tuoi kit iniziali
+33|Persone
+34|Opportunità
+35|Posso aiutare
+36|Chiedi di unirti
+37|La tua offerta aperta
+38|Hai visto tutti
+39|Ricomincia
+40|Ruolo
+41|Disponibilità
+42|Tutti
+43|Fondatori
+44|Creator
+45|Marketer
+46|Community
+47|Qualsiasi
+48|Online
+49|Di persona
+50|Nessuna opportunità aperta al momento.
+51|Offre
+52|Cerca
+53|Invia una proposta
+54|Invita in un team
+55|Vedi il lavoro dimostrato
+56|Nuove corrispondenze
+57|Attive
+58|Proposte
+59|Le mie offerte
+60|Lavora con più persone
+61|Trova un team
+62|Parti da zero
+63|Ancora niente qui.
+64|Chiudi offerta
+65|Nessuna offerta aperta.
+66|Crea un’offerta
+67|Proposta per te
+68|In attesa di risposta
+69|Conferma l’accordo
+70|In corso
+71|Completata
+72|Rifiutata
+73|Sei uscito
+74|Chat
+75|Attività
+76|Team
+77|Accordo
+78|File
+79|Messaggio
+80|Aggiungi un’attività
+81|Chiunque
+82|Quando vuoi
+83|Ancora nessun file.
+84|Ancora nessuna attività.
+85|Condividi un file
+86|esempio
+87|Il testimone è qui
+88|Tu
+89|La mia parte è fatta
+90|Conferma il completamento
+91|La tua prossima attività aspetta il team
+92|Risultati e prove
+93|Registrane uno
+94|Aggiungi al portfolio
+95|Nel tuo portfolio
+96|Mostra i file nelle pagine pubbliche
+97|Valuta il tuo team
+98|Rifiuta
+99|Modifica
+100|Accetta
+101|Ritira
+102|Ritira la proposta
+103|Ritira il progetto
+104|Anteprima: accettano
+105|Accetto queste condizioni
+106|Rivedi in Team
+107|Organizzatore
+108|Dentro
+109|Invitato
+110|Vuole modifiche
+111|Ha chiesto di unirsi
+112|Uscito
+113|Confermato
+114|Non confermato
+115|Parte fatta
+116|Al lavoro
+117|Rimuovi
+118|Fallo entrare
+119|Accetta le modifiche
+120|Posti liberi
+121|Invita
+122|Inizia con chi c’è
+123|Lascia il progetto
+124|Lascia
+125|Resta
+126|Scadenza
+127|Tu dai
+128|Tu ricevi
+129|Ottieni
+130|Consegne
+131|Proprietà dei contenuti
+132|Annullamento
+133|Posto libero
+134|Come inizia e finisce
+135|Se qualcuno si ritira
+136|Tradotto
+137|Mostra originale
+138|Mostra traduzione
+139|Nuovo progetto di team
+140|Titolo
+141|Come lavora il team
+142|Cerchiamo ancora (facoltativo)
+143|Nessun altro
+144|Scegli qualcuno
+145|Nessuno
+146|Loro danno
+147|Loro ottengono
+148|Tipo di scambio
+149|Forma un team
+150|Cerchie di scambio
+151|Avvia questa cerchia
+152|Persone per ogni tua esigenza
+153|Avvia una squadra con queste persone
+154|Avvia un team da zero
+155|Ancora nessuno
+156|Registra un cliente
+157|Da dove arrivano i clienti
+158|Missioni di crescita
+159|Ultimi clienti
+160|Registrato con la fonte
+161|Ricavi, CZK
+162|Nome o iniziali
+163|Da dove arriva
+164|Importo, CZK
+165|Registra il tuo primo cliente
+166|Profilo
+167|Lavoro dimostrato
+168|verificati
+169|clienti aiutati
+170|puntuali
+171|Aggiungi lavoro fatto fuori da RELAY
+172|Vedi la tua pagina pubblica
+173|Gli account demo non hanno una pagina pubblica.
+174|Nascondi
+175|Mostra
+176|✓ Verificato su RELAY
+177|✓ Confermato dal partner
+178|Dichiarato dall’autore
+179|Su di te
+180|Nome
+181|Luogo
+182|Competenze ed esperienza
+183|Breve presentazione
+184|Collaborazione
+185|Ruoli
+186|Attività
+187|Nome dell’attività
+188|Prodotto o servizio
+189|Cliente ideale
+190|Cosa posso offrire
+191|Cosa cerco
+192|Rifai l’introduzione
+193|Modalità principiante
+194|Attiva
+195|Disattiva
+196|Ripristina i dati di esempio
+197|Esci
+198|Lingua
+199|Traduci le chat automaticamente
+200|Stai esplorando una demo privata
+201|Progetto
+202|Cosa hai fatto
+203|Risultato
+204|Link
+205|File da mostrare
+206|I messaggi della chat vengono tradotti automaticamente nella tua lingua. Tocca «Mostra originale» sotto un messaggio per vedere cosa è stato scritto.
+207|La traduzione delle chat si attiva quando il server ha la traduzione configurata.
+208|Ecco chi costruisce il prodotto
+209|Ecco chi crea i contenuti
+210|Ecco chi spande la voce
+211|Ecco chi porta la gente
+212|Occupazione
+213|Frase del badge
+214|Città o fuso orario
+215|Le collaborazioni su RELAY sono online, quindi serve solo a pianificare le chiamate.
+216|Cerca
+217|Serve la traduzione sul server
+218|Questa lingua richiede la traduzione configurata sul server.
+219|Passa il testimone.
+220|Crescete insieme.
+221|Scambia online competenze, prodotti e pubblico per conquistare i tuoi primi 100 clienti. Senza budget pubblicitario.
+222|Bentornato
+223|Accedi per vedere corrispondenze e collaborazioni.
+224|oppure
+225|Nuovo su RELAY?
+226|Crea un account
+227|La demo è un esempio privato solo per te. Viene eliminata dopo 24 ore.
+228|Benvenuto su RELAY
+229|Aggiungi foto
+230|Cambia foto
+231|Rimuovi foto
+232|Foto salvata
+233|Foto rimossa
+234|Caricamento…
+235|Scegli una foto JPEG, PNG o WebP.
+236|Nome e cognome
+237|Email
+238|Password
+239|Crea account
+240|Accedi
+241|Hai già un account?
+242|Esplora la demo senza account
+243|Almeno 8 caratteri.
+244|Accetto le regole della community e l’informativa sulla privacy
+@@ pt
+0|Início
+1|Descobrir
+2|Colabs
+3|Crescimento
+4|Aprender
+5|Voltar
+6|Salvar
+7|Cancelar
+8|Concluído
+9|Enviar
+10|Adicionar
+11|Publicar
+12|Mais tarde
+13|Ver tudo
+14|Tudo
+15|Filtros
+16|Colabs ativas
+17|À sua espera
+18|Novas combinações fortes
+19|Clientes que faltam
+20|primeiros clientes
+21|Ação sugerida
+22|Começar a deslizar
+23|Melhores combinações
+24|Colaborações ativas
+25|Próxima missão
+26|Atividade recente
+27|Ainda não há colaborações ativas.
+28|Encontrar colaboradores
+29|Confirme o trabalho deles
+30|Não está correto
+31|Confirmar
+32|Seus kits iniciais
+33|Pessoas
+34|Oportunidades
+35|Posso ajudar
+36|Pedir para entrar
+37|Sua oferta aberta
+38|Você já viu todo mundo
+39|Recomeçar
+40|Função
+41|Disponibilidade
+42|Todos
+43|Fundadores
+44|Criadores
+45|Profissionais de marketing
+46|Comunidades
+47|Qualquer
+48|Online
+49|Presencial
+50|Nenhuma oportunidade aberta agora.
+51|Oferece
+52|Procura
+53|Enviar proposta
+54|Convidar para uma equipe
+55|Ver o trabalho comprovado
+56|Novas combinações
+57|Ativas
+58|Propostas
+59|Minhas ofertas
+60|Trabalhar com mais de uma pessoa
+61|Encontrar uma equipe
+62|Começar do zero
+63|Nada aqui ainda.
+64|Fechar oferta
+65|Nenhuma oferta aberta.
+66|Criar uma oferta
+67|Proposta para você
+68|Aguardando resposta
+69|Confirmar acordo
+70|Em andamento
+71|Concluída
+72|Recusada
+73|Você saiu
+74|Chat
+75|Tarefas
+76|Equipe
+77|Acordo
+78|Arquivos
+79|Mensagem
+80|Adicionar tarefa
+81|Qualquer pessoa
+82|A qualquer hora
+83|Ainda não há arquivos.
+84|Ainda não há tarefas.
+85|Compartilhar arquivo
+86|exemplo
+87|O bastão está aqui
+88|Você
+89|Minha parte está feita
+90|Confirmar conclusão
+91|Sua próxima tarefa espera pela equipe
+92|Resultados e provas
+93|Registrar um
+94|Adicionar ao portfólio
+95|No seu portfólio
+96|Mostrar arquivos em páginas públicas
+97|Avalie sua equipe
+98|Recusar
+99|Alterar
+100|Aceitar
+101|Retirar
+102|Retirar proposta
+103|Retirar projeto
+104|Prévia: eles aceitam
+105|Concordo com estes termos
+106|Revisar em Equipe
+107|Organizador
+108|Dentro
+109|Convidado
+110|Quer mudanças
+111|Pediu para entrar
+112|Saiu
+113|Confirmado
+114|Não confirmado
+115|Parte feita
+116|Trabalhando
+117|Remover
+118|Deixar entrar
+119|Aceitar mudanças
+120|Vagas abertas
+121|Convidar
+122|Começar com quem está
+123|Sair do projeto
+124|Sair
+125|Ficar
+126|Prazo
+127|Você dá
+128|Você recebe
+129|Você ganha
+130|Entregas
+131|Propriedade do conteúdo
+132|Cancelamento
+133|Vaga aberta
+134|Como começa e termina
+135|Se alguém desistir
+136|Traduzido
+137|Ver original
+138|Ver tradução
+139|Novo projeto de equipe
+140|Título
+141|Como a equipe trabalha
+142|Ainda procuramos (opcional)
+143|Mais ninguém
+144|Escolha alguém
+145|Ninguém
+146|Eles dão
+147|Eles ganham
+148|Tipo de troca
+149|Montar uma equipe
+150|Círculos de troca
+151|Iniciar este círculo
+152|Pessoas para cada necessidade sua
+153|Montar um grupo com estas pessoas
+154|Montar uma equipe do zero
+155|Ninguém ainda
+156|Registrar cliente
+157|De onde vieram os clientes
+158|Missões de crescimento
+159|Últimos clientes
+160|Registrado com origem
+161|Receita, CZK
+162|Nome ou iniciais
+163|De onde veio
+164|Valor, CZK
+165|Registre seu primeiro cliente
+166|Perfil
+167|Trabalho comprovado
+168|verificados
+169|clientes conquistados
+170|no prazo
+171|Adicionar trabalho feito fora do RELAY
+172|Ver sua página pública
+173|Contas demo não têm página pública.
+174|Ocultar
+175|Mostrar
+176|✓ Verificado no RELAY
+177|✓ Confirmado pelo parceiro
+178|Declarado pelo autor
+179|Sobre você
+180|Nome
+181|Localização
+182|Habilidades e experiência
+183|Apresentação curta
+184|Colaboração
+185|Funções
+186|Negócio
+187|Nome do negócio
+188|Produto ou serviço
+189|Cliente ideal
+190|O que posso oferecer
+191|O que procuro
+192|Refazer a introdução
+193|Modo iniciante
+194|Ligado
+195|Desligado
+196|Redefinir dados de exemplo
+197|Sair
+198|Idioma
+199|Traduzir chats automaticamente
+200|Explorando a demo privada
+201|Projeto
+202|O que você fez
+203|Resultado
+204|Link
+205|Arquivos para mostrar
+206|As mensagens do chat são traduzidas automaticamente para o seu idioma. Toque em “Ver original” abaixo de uma mensagem para ver o que foi escrito.
+207|A tradução de chats é ativada quando o servidor tem a tradução configurada.
+208|Esta é quem constrói o produto
+209|Esta é quem cria o conteúdo
+210|Esta é quem espalha a notícia
+211|Esta é quem traz o público
+212|Ocupação
+213|Frase do crachá
+214|Cidade ou fuso horário
+215|As colaborações no RELAY são online, então isso só ajuda a planejar chamadas.
+216|Pesquisar
+217|Precisa de tradução no servidor
+218|Este idioma precisa de tradução configurada no servidor.
+219|Passe o bastão.
+220|Cresçam juntos.
+221|Troque habilidades, produtos e público online para conquistar seus primeiros 100 clientes. Sem orçamento de anúncios.
+222|Bem-vindo de volta
+223|Entre para ver suas combinações e colaborações.
+224|ou
+225|Novo no RELAY?
+226|Criar uma conta
+227|A demo é um exemplo privado só para você. Ela é apagada após 24 horas.
+228|Bem-vindo ao RELAY
+229|Adicionar foto
+230|Trocar foto
+231|Remover foto
+232|Foto salva
+233|Foto removida
+234|Enviando…
+235|Escolha uma foto JPEG, PNG ou WebP.
+236|Nome completo
+237|E-mail
+238|Senha
+239|Criar conta
+240|Entrar
+241|Já tem uma conta?
+242|Explorar a demo sem conta
+243|Pelo menos 8 caracteres.
+244|Concordo com as regras da comunidade e a política de privacidade
+@@ nl
+0|Home
+1|Ontdekken
+2|Samenwerkingen
+3|Groei
+4|Leren
+5|Terug
+6|Opslaan
+7|Annuleren
+8|Klaar
+9|Versturen
+10|Toevoegen
+11|Publiceren
+12|Later
+13|Alles bekijken
+14|Alles
+15|Filters
+16|Actieve samenwerkingen
+17|Wacht op jou
+18|Nieuwe sterke matches
+19|Klanten te gaan
+20|eerste klanten
+21|Voorgestelde actie
+22|Begin met swipen
+23|Beste matches
+24|Actieve samenwerkingen
+25|Volgende missie
+26|Recente activiteit
+27|Nog geen actieve samenwerkingen.
+28|Vind samenwerkers
+29|Bevestig hun werk
+30|Klopt niet
+31|Bevestigen
+32|Je startersets
+33|Mensen
+34|Kansen
+35|Ik kan helpen
+36|Vragen om mee te doen
+37|Je open aanbod
+38|Je hebt iedereen gezien
+39|Opnieuw beginnen
+40|Rol
+41|Beschikbaarheid
+42|Iedereen
+43|Oprichters
+44|Makers
+45|Marketeers
+46|Community’s
+47|Maakt niet uit
+48|Online
+49|Persoonlijk
+50|Er zijn nu geen open kansen.
+51|Biedt
+52|Zoekt
+53|Voorstel sturen
+54|Uitnodigen voor een team
+55|Bewezen werk bekijken
+56|Nieuwe matches
+57|Actief
+58|Voorstellen
+59|Mijn aanbiedingen
+60|Werk met meer dan één persoon
+61|Vind een team
+62|Begin vanaf nul
+63|Hier is nog niets.
+64|Aanbod sluiten
+65|Geen open aanbiedingen.
+66|Aanbod maken
+67|Voorstel voor jou
+68|Wacht op antwoord
+69|Afspraak bevestigen
+70|Bezig
+71|Afgerond
+72|Afgewezen
+73|Je bent gestopt
+74|Chat
+75|Taken
+76|Team
+77|Afspraak
+78|Bestanden
+79|Bericht
+80|Taak toevoegen
+81|Iedereen
+82|Wanneer dan ook
+83|Nog geen bestanden.
+84|Nog geen taken.
+85|Bestand delen
+86|voorbeeld
+87|Het stokje is hier
+88|Jij
+89|Mijn deel is klaar
+90|Afronding bevestigen
+91|Je volgende taak wacht op het team
+92|Resultaten en bewijs
+93|Eén vastleggen
+94|Toevoegen aan portfolio
+95|In je portfolio
+96|Bestanden tonen op openbare pagina’s
+97|Beoordeel je team
+98|Afwijzen
+99|Wijzigen
+100|Accepteren
+101|Intrekken
+102|Voorstel intrekken
+103|Project intrekken
+104|Voorbeeld: ze accepteren
+105|Ik ga akkoord met deze voorwaarden
+106|Bekijken in Team
+107|Organisator
+108|Doet mee
+109|Uitgenodigd
+110|Wil wijzigingen
+111|Vroeg om mee te doen
+112|Gestopt
+113|Bevestigd
+114|Niet bevestigd
+115|Deel klaar
+116|Bezig
+117|Verwijderen
+118|Binnenlaten
+119|Wijzigingen accepteren
+120|Open plekken
+121|Uitnodigen
+122|Beginnen met wie er is
+123|Project verlaten
+124|Verlaten
+125|Blijven
+126|Deadline
+127|Jij geeft
+128|Jij ontvangt
+129|Jij krijgt
+130|Opleveringen
+131|Eigendom van content
+132|Opzegging
+133|Open plek
+134|Hoe het begint en eindigt
+135|Als iemand afhaakt
+136|Vertaald
+137|Origineel tonen
+138|Vertaling tonen
+139|Nieuw teamproject
+140|Titel
+141|Hoe het team werkt
+142|Nog op zoek naar (optioneel)
+143|Verder niemand
+144|Kies iemand
+145|Niemand
+146|Zij geven
+147|Zij krijgen
+148|Soort ruil
+149|Team vormen
+150|Ruilcirkels
+151|Deze cirkel starten
+152|Mensen voor elk van je behoeften
+153|Start een squad met deze mensen
+154|Start een team vanaf nul
+155|Nog niemand
+156|Klant vastleggen
+157|Waar klanten vandaan kwamen
+158|Groeimissies
+159|Nieuwste klanten
+160|Vastgelegd met bron
+161|Omzet, CZK
+162|Naam of initialen
+163|Waar ze vandaan kwamen
+164|Bedrag, CZK
+165|Leg je eerste klant vast
+166|Profiel
+167|Bewezen werk
+168|geverifieerd
+169|klanten geholpen
+170|op tijd
+171|Werk buiten RELAY toevoegen
+172|Bekijk je openbare pagina
+173|Demo-accounts hebben geen openbare pagina.
+174|Verbergen
+175|Tonen
+176|✓ Geverifieerd op RELAY
+177|✓ Bevestigd door partner
+178|Zelf opgegeven
+179|Over jou
+180|Naam
+181|Locatie
+182|Vaardigheden en ervaring
+183|Korte introductie
+184|Samenwerking
+185|Rollen
+186|Bedrijf
+187|Bedrijfsnaam
+188|Product of dienst
+189|Ideale klant
+190|Wat ik kan bieden
+191|Waar ik naar zoek
+192|Introductie opnieuw doen
+193|Beginnersmodus
+194|Aan
+195|Uit
+196|Voorbeelddata resetten
+197|Uitloggen
+198|Taal
+199|Chats automatisch vertalen
+200|Je bekijkt een privédemo
+201|Project
+202|Wat je deed
+203|Resultaat
+204|Link
+205|Te tonen bestanden
+206|Chatberichten worden automatisch in jouw taal vertaald. Tik op ‘Origineel tonen’ onder een bericht om te zien wat er geschreven is.
+207|Chatvertaling gaat aan zodra de server vertaling heeft ingesteld.
+208|Dit is wie het product bouwt
+209|Dit is wie de content maakt
+210|Dit is wie het nieuws verspreidt
+211|Dit is wie de mensen brengt
+212|Beroep
+213|Badgeregel
+214|Stad of tijdzone
+215|Samenwerkingen op RELAY zijn online, dus dit helpt alleen bij het plannen van gesprekken.
+216|Zoeken
+217|Vertaling op de server nodig
+218|Voor deze taal moet vertaling op de server ingesteld zijn.
+219|Geef het stokje door.
+220|Groei samen.
+221|Ruil online vaardigheden, producten en publiek om je eerste 100 klanten te winnen. Geen advertentiebudget nodig.
+222|Welkom terug
+223|Log in om je matches en samenwerkingen te zien.
+224|of
+225|Nieuw bij RELAY?
+226|Account aanmaken
+227|De demo is een privévoorbeeld alleen voor jou. Hij wordt na 24 uur verwijderd.
+228|Welkom bij RELAY
+229|Foto toevoegen
+230|Foto wijzigen
+231|Foto verwijderen
+232|Foto opgeslagen
+233|Foto verwijderd
+234|Uploaden…
+235|Kies een JPEG-, PNG- of WebP-foto.
+236|Volledige naam
+237|E-mail
+238|Wachtwoord
+239|Account aanmaken
+240|Inloggen
+241|Heb je al een account?
+242|Demo bekijken zonder account
+243|Minstens 8 tekens.
+244|Ik ga akkoord met de communityregels en het privacybeleid

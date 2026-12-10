@@ -9,7 +9,15 @@ const { proofSummary, itemView, publicProfile, filesConsented, ratingOf } = requ
 const { suggest } = require('./suggest');
 const { LANGS, BUILT_IN } = require('./translate');
 const { CS, UI_KEYS } = require('./i18n');
-const langsFor = db => LANGS.map(l => ({ ...l, ready: BUILT_IN.includes(l.code) || !!db.features?.translation }));
+/* Interface dictionaries shipped with the app (server/locales/<lang>.json), so every language works without a translator. */
+const LOCALES = (() => {
+  const dir = require('node:path').join(__dirname, 'locales'), out = {};
+  for (const { code } of LANGS) {
+    try { out[code] = JSON.parse(require('node:fs').readFileSync(require('node:path').join(dir, code + '.json'), 'utf8')); } catch {}
+  }
+  return out;
+})();
+const langsFor = db => LANGS.map(l => ({ ...l, ready: BUILT_IN.includes(l.code) || !!LOCALES[l.code] || !!db.features?.translation }));
 const readyLangs = db => langsFor(db).filter(l => l.ready).map(l => l.code);
 
 class HttpError extends Error { constructor(status, msg, field) { super(msg); this.status = status; this.field = field; } }
@@ -981,6 +989,7 @@ function buildRoutes(app) {
     if (!readyLangs(db).includes(lang)) throw notFound('Language not available');
     if (lang === 'en') return { lang, dict: {} };
     if (lang === 'cs') return { lang, dict: CS };
+    if (LOCALES[lang]) return { lang, dict: LOCALES[lang] };
     if (!uiCache.has(lang)) uiCache.set(lang, uiDict(lang).finally(() => setTimeout(() => uiCache.delete(lang), 1000)));
     return { lang, dict: await uiCache.get(lang) };
   }, { public: true });

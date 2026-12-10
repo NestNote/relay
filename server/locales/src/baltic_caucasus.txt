@@ -1,0 +1,1476 @@
+@@ et
+0|Avaleht
+1|Avasta
+2|Koostööd
+3|Kasv
+4|Õpi
+5|Tagasi
+6|Salvesta
+7|Tühista
+8|Valmis
+9|Saada
+10|Lisa
+11|Avalda
+12|Hiljem
+13|Vaata kõiki
+14|Kõik
+15|Filtrid
+16|Aktiivsed koostööd
+17|Ootab sind
+18|Uued tugevad vasted
+19|Kliente veel vaja
+20|esimest klienti
+21|Soovitatud samm
+22|Alusta sirvimist
+23|Parimad vasted
+24|Aktiivsed koostööd
+25|Järgmine missioon
+26|Viimased tegevused
+27|Aktiivseid koostöid veel pole.
+28|Leia koostööpartnereid
+29|Kinnita nende töö
+30|Pole õige
+31|Kinnita
+32|Sinu stardikomplektid
+33|Inimesed
+34|Võimalused
+35|Saan aidata
+36|Palu liituda
+37|Sinu avatud pakkumine
+38|Oled kõiki näinud
+39|Alusta uuesti
+40|Roll
+41|Saadavus
+42|Kõik
+43|Asutajad
+44|Sisuloojad
+45|Turundajad
+46|Kogukonnad
+47|Ükskõik milline
+48|Veebis
+49|Kohapeal
+50|Praegu pole avatud võimalusi.
+51|Pakub
+52|Otsib
+53|Saada ettepanek
+54|Kutsu meeskonda
+55|Vaata tõendatud tööd
+56|Uued vasted
+57|Aktiivsed
+58|Ettepanekud
+59|Minu pakkumised
+60|Tööta mitme inimesega
+61|Leia meeskond
+62|Alusta nullist
+63|Siin pole veel midagi.
+64|Sulge pakkumine
+65|Avatud pakkumisi pole.
+66|Loo pakkumine
+67|Ettepanek sulle
+68|Ootab vastust
+69|Kinnita kokkulepe
+70|Käimas
+71|Lõpetatud
+72|Tagasi lükatud
+73|Sa lahkusid
+74|Vestlus
+75|Ülesanded
+76|Meeskond
+77|Kokkulepe
+78|Failid
+79|Sõnum
+80|Lisa ülesanne
+81|Ükskõik kes
+82|Ükskõik millal
+83|Faile veel pole.
+84|Ülesandeid veel pole.
+85|Jaga faili
+86|näidis
+87|Teatepulk on sinu käes
+88|Sina
+89|Minu osa on valmis
+90|Kinnita lõpetamine
+91|Sinu järgmine ülesanne ootab meeskonda
+92|Tulemused ja tõendid
+93|Lisa üks
+94|Lisa portfooliosse
+95|Sinu portfoolios
+96|Näita faile avalikel lehtedel
+97|Hinda oma meeskonda
+98|Keeldu
+99|Muuda
+100|Nõustu
+101|Võta tagasi
+102|Võta ettepanek tagasi
+103|Võta projekt tagasi
+104|Eelvaade: nad nõustuvad
+105|Nõustun nende tingimustega
+106|Vaata meeskonna all
+107|Korraldaja
+108|Sees
+109|Kutsutud
+110|Soovib muudatusi
+111|Palus liituda
+112|Lahkus
+113|Kinnitatud
+114|Kinnitamata
+115|Osa valmis
+116|Töötab
+117|Eemalda
+118|Lase sisse
+119|Nõustu muudatustega
+120|Vabad kohad
+121|Kutsu
+122|Alusta olemasolevatega
+123|Lahku projektist
+124|Lahku
+125|Jää
+126|Tähtaeg
+127|Sina annad
+128|Sina saad
+129|Sa saad
+130|Tulemid
+131|Sisu omandiõigus
+132|Tühistamine
+133|Vaba koht
+134|Kuidas see algab ja lõpeb
+135|Kui keegi loobub
+136|Tõlgitud
+137|Näita originaali
+138|Näita tõlget
+139|Uus meeskonnaprojekt
+140|Pealkiri
+141|Kuidas meeskond töötab
+142|Otsime veel (valikuline)
+143|Mitte keegi teine
+144|Vali keegi
+145|Mitte keegi
+146|Nemad annavad
+147|Nemad saavad
+148|Vahetuse tüüp
+149|Pane meeskond kokku
+150|Vahetusringid
+151|Alusta seda ringi
+152|Inimesed iga sinu vajaduse jaoks
+153|Alusta rühma nende inimestega
+154|Alusta meeskonda nullist
+155|Veel mitte keegi
+156|Lisa klient
+157|Kust kliendid tulid
+158|Kasvumissioonid
+159|Viimased kliendid
+160|Lisatud koos allikaga
+161|Tulu, CZK
+162|Nimi või initsiaalid
+163|Kust nad tulid
+164|Summa, CZK
+165|Lisa oma esimene klient
+166|Profiil
+167|Tõendatud töö
+168|kinnitatud
+169|aidatud klienti
+170|õigel ajal
+171|Lisa väljaspool RELAYd tehtud töö
+172|Vaata oma avalikku lehte
+173|Demokontodel pole avalikku lehte.
+174|Peida
+175|Näita
+176|✓ Kinnitatud RELAYs
+177|✓ Partneri kinnitatud
+178|Ise teatatud
+179|Sinust
+180|Nimi
+181|Asukoht
+182|Oskused ja kogemus
+183|Lühitutvustus
+184|Koostöö
+185|Rollid
+186|Ettevõte
+187|Ettevõtte nimi
+188|Toode või teenus
+189|Ideaalne klient
+190|Mida saan pakkuda
+191|Mida otsin
+192|Tee tutvustus uuesti
+193|Algaja režiim
+194|Sees
+195|Väljas
+196|Lähtesta näidisandmed
+197|Logi välja
+198|Keel
+199|Tõlgi vestlused automaatselt
+200|Uurid privaatset demot
+201|Projekt
+202|Mida sa tegid
+203|Tulemus
+204|Link
+205|Näidatavad failid
+206|Vestluse sõnumid tõlgitakse automaatselt sinu keelde. Vajuta sõnumi all „Näita originaali“, et näha, mida kirjutati.
+207|Vestluste tõlge lülitub sisse, kui serveris on tõlge seadistatud.
+208|See on see, kes ehitab toodet
+209|See on see, kes teeb sisu
+210|See on see, kes levitab sõna
+211|See on see, kes toob rahva
+212|Amet
+213|Nimesildi tekst
+214|Linn või ajavöönd
+215|RELAY koostööd toimuvad veebis, nii et see aitab ainult kõnesid planeerida.
+216|Otsi
+217|Vajab serveris tõlget
+218|See keel vajab serveris seadistatud tõlget.
+219|Anna teatepulk edasi.
+220|Kasvage koos.
+221|Vaheta veebis oskusi, tooteid ja publikut, et võita oma esimesed 100 klienti. Reklaamieelarvet pole vaja.
+222|Tere tulemast tagasi
+223|Logi sisse, et näha oma vasteid ja koostöid.
+224|või
+225|Uus RELAYs?
+226|Loo konto
+227|Demo on privaatne näidis ainult sulle. See kustutatakse 24 tunni pärast.
+228|Tere tulemast RELAYsse
+229|Lisa foto
+230|Muuda fotot
+231|Eemalda foto
+232|Foto salvestatud
+233|Foto eemaldatud
+234|Laadin üles…
+235|Vali JPEG-, PNG- või WebP-foto.
+236|Täisnimi
+237|E-post
+238|Parool
+239|Loo konto
+240|Logi sisse
+241|Kas sul on juba konto?
+242|Avasta demot ilma kontota
+243|Vähemalt 8 märki.
+244|Nõustun kogukonna reeglite ja privaatsuspoliitikaga
+@@ lv
+0|Sākums
+1|Atklāt
+2|Sadarbības
+3|Izaugsme
+4|Mācīties
+5|Atpakaļ
+6|Saglabāt
+7|Atcelt
+8|Gatavs
+9|Sūtīt
+10|Pievienot
+11|Publicēt
+12|Vēlāk
+13|Skatīt visu
+14|Visi
+15|Filtri
+16|Aktīvās sadarbības
+17|Gaida tevi
+18|Jaunas spēcīgas atbilstības
+19|Atlikušie klienti
+20|pirmie klienti
+21|Ieteicamā darbība
+22|Sākt pārlūkot
+23|Labākās atbilstības
+24|Aktīvās sadarbības
+25|Nākamā misija
+26|Nesenā aktivitāte
+27|Vēl nav aktīvu sadarbību.
+28|Atrast sadarbības partnerus
+29|Apstiprini viņu darbu
+30|Nav precīzi
+31|Apstiprināt
+32|Tavi sākuma komplekti
+33|Cilvēki
+34|Iespējas
+35|Varu palīdzēt
+36|Lūgt pievienoties
+37|Tavs atvērtais piedāvājums
+38|Tu esi redzējis visus
+39|Sākt no jauna
+40|Loma
+41|Pieejamība
+42|Visi
+43|Dibinātāji
+44|Satura veidotāji
+45|Mārketinga speciālisti
+46|Kopienas
+47|Jebkura
+48|Tiešsaistē
+49|Klātienē
+50|Pašlaik nav atvērtu iespēju.
+51|Piedāvā
+52|Meklē
+53|Sūtīt piedāvājumu
+54|Uzaicināt komandā
+55|Skatīt pierādīto darbu
+56|Jaunas atbilstības
+57|Aktīvās
+58|Piedāvājumi
+59|Mani piedāvājumi
+60|Strādā ar vairākiem cilvēkiem
+61|Atrast komandu
+62|Sākt no nulles
+63|Šeit vēl nekā nav.
+64|Slēgt piedāvājumu
+65|Nav atvērtu piedāvājumu.
+66|Izveidot piedāvājumu
+67|Piedāvājums tev
+68|Gaida atbildi
+69|Apstiprini vienošanos
+70|Notiek
+71|Pabeigta
+72|Noraidīta
+73|Tu izstājies
+74|Tērzēšana
+75|Uzdevumi
+76|Komanda
+77|Vienošanās
+78|Faili
+79|Ziņa
+80|Pievienot uzdevumu
+81|Jebkurš
+82|Jebkurā laikā
+83|Vēl nav failu.
+84|Vēl nav uzdevumu.
+85|Kopīgot failu
+86|paraugs
+87|Stafete ir pie tevis
+88|Tu
+89|Mana daļa ir gatava
+90|Apstiprināt pabeigšanu
+91|Tavs nākamais uzdevums gaida komandu
+92|Rezultāti un pierādījumi
+93|Ierakstīt vienu
+94|Pievienot portfolio
+95|Tavā portfolio
+96|Rādīt failus publiskajās lapās
+97|Novērtē savu komandu
+98|Noraidīt
+99|Mainīt
+100|Pieņemt
+101|Atsaukt
+102|Atsaukt piedāvājumu
+103|Atsaukt projektu
+104|Priekšskatījums: viņi piekrīt
+105|Es piekrītu šiem noteikumiem
+106|Pārskatīt sadaļā Komanda
+107|Organizators
+108|Iekšā
+109|Uzaicināts
+110|Vēlas izmaiņas
+111|Lūdza pievienoties
+112|Izstājās
+113|Apstiprināts
+114|Nav apstiprināts
+115|Daļa gatava
+116|Strādā
+117|Noņemt
+118|Ielaist
+119|Pieņemt izmaiņas
+120|Brīvās vietas
+121|Uzaicināt
+122|Sākt ar esošajiem
+123|Pamest projektu
+124|Pamest
+125|Palikt
+126|Termiņš
+127|Tu dod
+128|Tu saņem
+129|Tu iegūsti
+130|Nododamie darbi
+131|Satura īpašumtiesības
+132|Atcelšana
+133|Brīva vieta
+134|Kā tas sākas un beidzas
+135|Ja kāds izstājas
+136|Tulkots
+137|Rādīt oriģinālu
+138|Rādīt tulkojumu
+139|Jauns komandas projekts
+140|Nosaukums
+141|Kā strādā komanda
+142|Vēl meklējam (neobligāti)
+143|Neviens cits
+144|Izvēlies kādu
+145|Neviens
+146|Viņi dod
+147|Viņi iegūst
+148|Apmaiņas veids
+149|Izveidot komandu
+150|Apmaiņas loki
+151|Sākt šo loku
+152|Cilvēki katrai tavai vajadzībai
+153|Izveidot grupu ar šiem cilvēkiem
+154|Izveidot komandu no nulles
+155|Vēl neviena
+156|Ierakstīt klientu
+157|No kurienes nāca klienti
+158|Izaugsmes misijas
+159|Jaunākie klienti
+160|Ierakstīts ar avotu
+161|Ieņēmumi, CZK
+162|Vārds vai iniciāļi
+163|No kurienes nāca
+164|Summa, CZK
+165|Ieraksti savu pirmo klientu
+166|Profils
+167|Pierādīts darbs
+168|pārbaudīti
+169|palīdzēti klienti
+170|laikā
+171|Pievienot darbu ārpus RELAY
+172|Skatīt savu publisko lapu
+173|Demo kontiem nav publiskas lapas.
+174|Paslēpt
+175|Rādīt
+176|✓ Pārbaudīts RELAY
+177|✓ Partnera apstiprināts
+178|Paša norādīts
+179|Par tevi
+180|Vārds
+181|Atrašanās vieta
+182|Prasmes un pieredze
+183|Īss ievads
+184|Sadarbība
+185|Lomas
+186|Bizness
+187|Uzņēmuma nosaukums
+188|Produkts vai pakalpojums
+189|Ideālais klients
+190|Ko varu piedāvāt
+191|Ko meklēju
+192|Atkārtot ievadu
+193|Iesācēja režīms
+194|Ieslēgts
+195|Izslēgts
+196|Atiestatīt parauga datus
+197|Izrakstīties
+198|Valoda
+199|Tulkot tērzēšanu automātiski
+200|Tu pēti privāto demo
+201|Projekts
+202|Ko tu izdarīji
+203|Rezultāts
+204|Saite
+205|Rādāmie faili
+206|Tērzēšanas ziņas tiek automātiski tulkotas tavā valodā. Nospied “Rādīt oriģinālu” zem ziņas, lai redzētu, kas tika uzrakstīts.
+207|Tērzēšanas tulkošana ieslēdzas, kad serverī ir iestatīta tulkošana.
+208|Šis ir tas, kurš būvē produktu
+209|Šis ir tas, kurš veido saturu
+210|Šis ir tas, kurš izplata vārdu
+211|Šis ir tas, kurš piesaista ļaudis
+212|Nodarbošanās
+213|Nozīmītes teksts
+214|Pilsēta vai laika josla
+215|RELAY sadarbības notiek tiešsaistē, tāpēc tas tikai palīdz plānot zvanus.
+216|Meklēt
+217|Nepieciešams tulkojums serverī
+218|Šai valodai serverī jāiestata tulkošana.
+219|Nodod stafeti.
+220|Augiet kopā.
+221|Apmainies tiešsaistē ar prasmēm, produktiem un auditoriju, lai iegūtu pirmos 100 klientus. Bez reklāmas budžeta.
+222|Laipni lūdzam atpakaļ
+223|Piesakies, lai redzētu atbilstības un sadarbības.
+224|vai
+225|Jauns RELAY?
+226|Izveidot kontu
+227|Demo ir privāts paraugs tikai tev. Tas tiek dzēsts pēc 24 stundām.
+228|Laipni lūdzam RELAY
+229|Pievienot foto
+230|Mainīt foto
+231|Noņemt foto
+232|Foto saglabāts
+233|Foto noņemts
+234|Augšupielādē…
+235|Izvēlies JPEG, PNG vai WebP foto.
+236|Pilns vārds
+237|E-pasts
+238|Parole
+239|Izveidot kontu
+240|Pieteikties
+241|Jau ir konts?
+242|Izpētīt demo bez konta
+243|Vismaz 8 rakstzīmes.
+244|Es piekrītu kopienas noteikumiem un privātuma politikai
+@@ lt
+0|Pradžia
+1|Atrask
+2|Bendradarbiavimai
+3|Augimas
+4|Mokykis
+5|Atgal
+6|Išsaugoti
+7|Atšaukti
+8|Atlikta
+9|Siųsti
+10|Pridėti
+11|Skelbti
+12|Vėliau
+13|Žiūrėti visus
+14|Visi
+15|Filtrai
+16|Aktyvūs bendradarbiavimai
+17|Laukia tavęs
+18|Nauji stiprūs atitikmenys
+19|Liko klientų
+20|pirmųjų klientų
+21|Siūlomas veiksmas
+22|Pradėti naršyti
+23|Geriausi atitikmenys
+24|Aktyvūs bendradarbiavimai
+25|Kita misija
+26|Naujausia veikla
+27|Kol kas nėra aktyvių bendradarbiavimų.
+28|Rask partnerių
+29|Patvirtink jų darbą
+30|Netikslu
+31|Patvirtinti
+32|Tavo pradžios rinkiniai
+33|Žmonės
+34|Galimybės
+35|Galiu padėti
+36|Prašyti prisijungti
+37|Tavo atviras pasiūlymas
+38|Matei visus
+39|Pradėti iš naujo
+40|Vaidmuo
+41|Pasiekiamumas
+42|Visi
+43|Įkūrėjai
+44|Kūrėjai
+45|Rinkodaros specialistai
+46|Bendruomenės
+47|Bet kuris
+48|Internetu
+49|Gyvai
+50|Šiuo metu nėra atvirų galimybių.
+51|Siūlo
+52|Ieško
+53|Siųsti pasiūlymą
+54|Pakviesti į komandą
+55|Žiūrėti įrodytą darbą
+56|Nauji atitikmenys
+57|Aktyvūs
+58|Pasiūlymai
+59|Mano pasiūlymai
+60|Dirbk su keliais žmonėmis
+61|Rask komandą
+62|Pradėk nuo nulio
+63|Čia kol kas nieko nėra.
+64|Uždaryti pasiūlymą
+65|Nėra atvirų pasiūlymų.
+66|Sukurti pasiūlymą
+67|Pasiūlymas tau
+68|Laukia atsakymo
+69|Patvirtink susitarimą
+70|Vyksta
+71|Baigta
+72|Atmesta
+73|Tu pasitraukei
+74|Pokalbis
+75|Užduotys
+76|Komanda
+77|Susitarimas
+78|Failai
+79|Žinutė
+80|Pridėti užduotį
+81|Bet kas
+82|Bet kada
+83|Kol kas nėra failų.
+84|Kol kas nėra užduočių.
+85|Bendrinti failą
+86|pavyzdys
+87|Estafetė pas tave
+88|Tu
+89|Mano dalis atlikta
+90|Patvirtinti užbaigimą
+91|Tavo kita užduotis laukia komandos
+92|Rezultatai ir įrodymai
+93|Įrašyti vieną
+94|Pridėti į portfelį
+95|Tavo portfelyje
+96|Rodyti failus viešuose puslapiuose
+97|Įvertink komandą
+98|Atmesti
+99|Keisti
+100|Priimti
+101|Atšaukti
+102|Atšaukti pasiūlymą
+103|Atšaukti projektą
+104|Peržiūra: jie sutinka
+105|Sutinku su šiomis sąlygomis
+106|Peržiūrėti skiltyje Komanda
+107|Organizatorius
+108|Viduje
+109|Pakviestas
+110|Nori pakeitimų
+111|Paprašė prisijungti
+112|Pasitraukė
+113|Patvirtinta
+114|Nepatvirtinta
+115|Dalis atlikta
+116|Dirba
+117|Pašalinti
+118|Įleisti
+119|Priimti pakeitimus
+120|Laisvos vietos
+121|Pakviesti
+122|Pradėti su esamais
+123|Palikti projektą
+124|Palikti
+125|Likti
+126|Terminas
+127|Tu duodi
+128|Tu gauni
+129|Gauni
+130|Rezultatai
+131|Turinio nuosavybė
+132|Atšaukimas
+133|Laisva vieta
+134|Kaip prasideda ir baigiasi
+135|Jei kas nors pasitrauks
+136|Išversta
+137|Rodyti originalą
+138|Rodyti vertimą
+139|Naujas komandos projektas
+140|Pavadinimas
+141|Kaip dirba komanda
+142|Dar ieškome (nebūtina)
+143|Niekas kitas
+144|Pasirink ką nors
+145|Niekas
+146|Jie duoda
+147|Jie gauna
+148|Mainų tipas
+149|Sudaryti komandą
+150|Mainų ratai
+151|Pradėti šį ratą
+152|Žmonės kiekvienam tavo poreikiui
+153|Sudaryti grupę su šiais žmonėmis
+154|Sudaryti komandą nuo nulio
+155|Dar nieko
+156|Įrašyti klientą
+157|Iš kur atėjo klientai
+158|Augimo misijos
+159|Naujausi klientai
+160|Įrašyta su šaltiniu
+161|Pajamos, CZK
+162|Vardas arba inicialai
+163|Iš kur atėjo
+164|Suma, CZK
+165|Įrašyk pirmą klientą
+166|Profilis
+167|Įrodytas darbas
+168|patvirtinta
+169|padėta klientų
+170|laiku
+171|Pridėti darbą už RELAY ribų
+172|Žiūrėti savo viešą puslapį
+173|Demo paskyros neturi viešo puslapio.
+174|Slėpti
+175|Rodyti
+176|✓ Patvirtinta RELAY
+177|✓ Patvirtino partneris
+178|Nurodyta paties
+179|Apie tave
+180|Vardas
+181|Vieta
+182|Įgūdžiai ir patirtis
+183|Trumpas prisistatymas
+184|Bendradarbiavimas
+185|Vaidmenys
+186|Verslas
+187|Verslo pavadinimas
+188|Produktas ar paslauga
+189|Idealus klientas
+190|Ką galiu pasiūlyti
+191|Ko ieškau
+192|Pakartoti įvadą
+193|Pradedančiojo režimas
+194|Įj.
+195|Išj.
+196|Atkurti pavyzdinius duomenis
+197|Atsijungti
+198|Kalba
+199|Automatiškai versti pokalbius
+200|Naršai privačią demo versiją
+201|Projektas
+202|Ką padarei
+203|Rezultatas
+204|Nuoroda
+205|Rodomi failai
+206|Pokalbio žinutės automatiškai verčiamos į tavo kalbą. Paspausk „Rodyti originalą“ po žinute, kad pamatytum, kas buvo parašyta.
+207|Pokalbių vertimas įsijungia, kai serveryje nustatytas vertimas.
+208|Tai tas, kuris kuria produktą
+209|Tai tas, kuris kuria turinį
+210|Tai tas, kuris skleidžia žinią
+211|Tai tas, kuris pritraukia žmones
+212|Užsiėmimas
+213|Ženklelio tekstas
+214|Miestas arba laiko juosta
+215|RELAY bendradarbiavimai vyksta internetu, todėl tai tik padeda planuoti skambučius.
+216|Ieškoti
+217|Reikia vertimo serveryje
+218|Šiai kalbai serveryje reikia nustatyti vertimą.
+219|Perduok estafetę.
+220|Augkite kartu.
+221|Mainykitės internetu įgūdžiais, produktais ir auditorija, kad laimėtumėte pirmus 100 klientų. Be reklamos biudžeto.
+222|Sveiki sugrįžę
+223|Prisijunk, kad pamatytum atitikmenis ir bendradarbiavimus.
+224|arba
+225|Naujas RELAY?
+226|Sukurti paskyrą
+227|Demo yra privatus pavyzdys tik tau. Jis ištrinamas po 24 valandų.
+228|Sveiki atvykę į RELAY
+229|Pridėti nuotrauką
+230|Keisti nuotrauką
+231|Pašalinti nuotrauką
+232|Nuotrauka išsaugota
+233|Nuotrauka pašalinta
+234|Įkeliama…
+235|Pasirink JPEG, PNG arba WebP nuotrauką.
+236|Vardas ir pavardė
+237|El. paštas
+238|Slaptažodis
+239|Sukurti paskyrą
+240|Prisijungti
+241|Jau turi paskyrą?
+242|Naršyti demo be paskyros
+243|Bent 8 simboliai.
+244|Sutinku su bendruomenės taisyklėmis ir privatumo politika
+@@ ka
+0|მთავარი
+1|აღმოჩენა
+2|თანამშრომლობები
+3|ზრდა
+4|სწავლა
+5|უკან
+6|შენახვა
+7|გაუქმება
+8|მზადაა
+9|გაგზავნა
+10|დამატება
+11|გამოქვეყნება
+12|მოგვიანებით
+13|ყველას ნახვა
+14|ყველა
+15|ფილტრები
+16|აქტიური თანამშრომლობები
+17|გელოდება
+18|ახალი ძლიერი დამთხვევები
+19|დარჩენილი კლიენტები
+20|პირველი კლიენტები
+21|შემოთავაზებული ნაბიჯი
+22|დაიწყე გადაფურცვლა
+23|საუკეთესო დამთხვევები
+24|აქტიური თანამშრომლობები
+25|შემდეგი მისია
+26|ბოლო აქტივობა
+27|ჯერ არ გაქვს აქტიური თანამშრომლობა.
+28|იპოვე პარტნიორები
+29|დაადასტურე მათი სამუშაო
+30|არაზუსტია
+31|დადასტურება
+32|შენი საწყისი ნაკრებები
+33|ადამიანები
+34|შესაძლებლობები
+35|შემიძლია დახმარება
+36|შეერთების თხოვნა
+37|შენი ღია შეთავაზება
+38|ყველა ნახე
+39|თავიდან დაწყება
+40|როლი
+41|ხელმისაწვდომობა
+42|ყველა
+43|დამფუძნებლები
+44|კრეატორები
+45|მარკეტოლოგები
+46|თემები
+47|ნებისმიერი
+48|ონლაინ
+49|პირისპირ
+50|ახლა ღია შესაძლებლობები არ არის.
+51|სთავაზობს
+52|ეძებს
+53|შეთავაზების გაგზავნა
+54|გუნდში მოწვევა
+55|დადასტურებული სამუშაოს ნახვა
+56|ახალი დამთხვევები
+57|აქტიური
+58|შეთავაზებები
+59|ჩემი შეთავაზებები
+60|იმუშავე რამდენიმე ადამიანთან
+61|იპოვე გუნდი
+62|დაიწყე ნულიდან
+63|აქ ჯერ არაფერია.
+64|შეთავაზების დახურვა
+65|ღია შეთავაზებები არ არის.
+66|შეთავაზების შექმნა
+67|შეთავაზება შენთვის
+68|პასუხს ელოდება
+69|დაადასტურე შეთანხმება
+70|მიმდინარეობს
+71|დასრულდა
+72|უარყოფილია
+73|შენ გახვედი
+74|ჩატი
+75|დავალებები
+76|გუნდი
+77|შეთანხმება
+78|ფაილები
+79|შეტყობინება
+80|დავალების დამატება
+81|ნებისმიერი
+82|ნებისმიერ დროს
+83|ფაილები ჯერ არ არის.
+84|დავალებები ჯერ არ არის.
+85|ფაილის გაზიარება
+86|ნიმუში
+87|ესტაფეტა შენთანაა
+88|შენ
+89|ჩემი ნაწილი მზადაა
+90|დასრულების დადასტურება
+91|შენი შემდეგი დავალება გუნდს ელოდება
+92|შედეგები და მტკიცებულებები
+93|ერთის ჩაწერა
+94|პორტფოლიოში დამატება
+95|შენს პორტფოლიოში
+96|ფაილების ჩვენება საჯარო გვერდებზე
+97|შეაფასე შენი გუნდი
+98|უარყოფა
+99|შეცვლა
+100|მიღება
+101|გაწვევა
+102|შეთავაზების გაწვევა
+103|პროექტის გაწვევა
+104|გადახედვა: ისინი თანხმდებიან
+105|ვეთანხმები ამ პირობებს
+106|ნახე „გუნდში“
+107|ორგანიზატორი
+108|შიგნითაა
+109|მოწვეულია
+110|ცვლილებებს ითხოვს
+111|შეერთება ითხოვა
+112|გავიდა
+113|დადასტურებულია
+114|დაუდასტურებელია
+115|ნაწილი მზადაა
+116|მუშაობს
+117|წაშლა
+118|შემოშვება
+119|ცვლილებების მიღება
+120|თავისუფალი ადგილები
+121|მოწვევა
+122|დაიწყე მათთან, ვინც არის
+123|პროექტის დატოვება
+124|დატოვება
+125|დარჩენა
+126|ვადა
+127|შენ გასცემ
+128|შენ იღებ
+129|შენ მიიღებ
+130|შედეგები
+131|კონტენტის საკუთრება
+132|გაუქმება
+133|თავისუფალი ადგილი
+134|როგორ იწყება და მთავრდება
+135|თუ ვინმე გავა
+136|ნათარგმნია
+137|ორიგინალის ჩვენება
+138|თარგმანის ჩვენება
+139|ახალი გუნდური პროექტი
+140|სათაური
+141|როგორ მუშაობს გუნდი
+142|კიდევ ვეძებთ (არასავალდებულო)
+143|სხვა არავინ
+144|აირჩიე ვინმე
+145|არავინ
+146|ისინი გასცემენ
+147|ისინი იღებენ
+148|გაცვლის ტიპი
+149|გუნდის შეკრება
+150|გაცვლის წრეები
+151|ამ წრის დაწყება
+152|ადამიანები შენი ყოველი საჭიროებისთვის
+153|გუნდის შექმნა ამ ადამიანებით
+154|გუნდის შექმნა ნულიდან
+155|ჯერ არავინ
+156|კლიენტის ჩაწერა
+157|საიდან მოვიდნენ კლიენტები
+158|ზრდის მისიები
+159|ბოლო კლიენტები
+160|ჩაწერილია წყაროსთან ერთად
+161|შემოსავალი, CZK
+162|სახელი ან ინიციალები
+163|საიდან მოვიდა
+164|თანხა, CZK
+165|ჩაწერე პირველი კლიენტი
+166|პროფილი
+167|დადასტურებული სამუშაო
+168|დადასტურებული
+169|დახმარებული კლიენტი
+170|დროულად
+171|RELAY-ს გარეთ შესრულებული სამუშაოს დამატება
+172|შენი საჯარო გვერდის ნახვა
+173|დემო ანგარიშებს საჯარო გვერდი არ აქვთ.
+174|დამალვა
+175|ჩვენება
+176|✓ დადასტურებულია RELAY-ზე
+177|✓ დაადასტურა პარტნიორმა
+178|ავტორის მიერ მითითებული
+179|შენ შესახებ
+180|სახელი
+181|მდებარეობა
+182|უნარები და გამოცდილება
+183|მოკლე გაცნობა
+184|თანამშრომლობა
+185|როლები
+186|ბიზნესი
+187|ბიზნესის სახელი
+188|პროდუქტი ან სერვისი
+189|იდეალური კლიენტი
+190|რისი შეთავაზება შემიძლია
+191|რას ვეძებ
+192|გაცნობის თავიდან გავლა
+193|დამწყების რეჟიმი
+194|ჩართ.
+195|გამორთ.
+196|სანიმუშო მონაცემების აღდგენა
+197|გასვლა
+198|ენა
+199|ჩატების ავტომატური თარგმნა
+200|პირად დემოს ათვალიერებ
+201|პროექტი
+202|რა გააკეთე
+203|შედეგი
+204|ბმული
+205|საჩვენებელი ფაილები
+206|ჩატის შეტყობინებები ავტომატურად ითარგმნება შენს ენაზე. დააჭირე „ორიგინალის ჩვენებას“ შეტყობინების ქვეშ, რომ ნახო, რა დაიწერა.
+207|ჩატების თარგმნა ჩაირთვება, როცა სერვერზე თარგმნა იქნება დაყენებული.
+208|ეს ისაა, ვინც პროდუქტს ქმნის
+209|ეს ისაა, ვინც კონტენტს აკეთებს
+210|ეს ისაა, ვინც ამბავს ავრცელებს
+211|ეს ისაა, ვინც ხალხს იზიდავს
+212|საქმიანობა
+213|ბეჯის წარწერა
+214|ქალაქი ან სასაათო სარტყელი
+215|RELAY-ზე თანამშრომლობა ონლაინ მიმდინარეობს, ასე რომ ეს მხოლოდ ზარების დაგეგმვაში გეხმარება.
+216|ძიება
+217|სერვერზე თარგმანია საჭირო
+218|ამ ენისთვის სერვერზე თარგმნის დაყენებაა საჭირო.
+219|გადაეცი ესტაფეტა.
+220|გაიზარდეთ ერთად.
+221|გაცვალეთ ონლაინ უნარები, პროდუქტები და აუდიტორია, რომ მოიპოვოთ პირველი 100 კლიენტი. სარეკლამო ბიუჯეტის გარეშე.
+222|კეთილი იყოს შენი დაბრუნება
+223|შედი, რომ ნახო დამთხვევები და თანამშრომლობები.
+224|ან
+225|ახალი ხარ RELAY-ზე?
+226|ანგარიშის შექმნა
+227|დემო მხოლოდ შენთვის განკუთვნილი პირადი ნიმუშია. ის 24 საათის შემდეგ წაიშლება.
+228|კეთილი იყოს შენი მობრძანება RELAY-ში
+229|ფოტოს დამატება
+230|ფოტოს შეცვლა
+231|ფოტოს წაშლა
+232|ფოტო შენახულია
+233|ფოტო წაშლილია
+234|იტვირთება…
+235|აირჩიე JPEG, PNG ან WebP ფოტო.
+236|სრული სახელი
+237|ელფოსტა
+238|პაროლი
+239|ანგარიშის შექმნა
+240|შესვლა
+241|უკვე გაქვს ანგარიში?
+242|დემოს ნახვა ანგარიშის გარეშე
+243|მინიმუმ 8 სიმბოლო.
+244|ვეთანხმები საზოგადოების წესებს და კონფიდენციალურობის პოლიტიკას
+@@ hy
+0|Գլխավոր
+1|Բացահայտել
+2|Համագործակցություններ
+3|Աճ
+4|Սովորել
+5|Հետ
+6|Պահել
+7|Չեղարկել
+8|Պատրաստ է
+9|Ուղարկել
+10|Ավելացնել
+11|Հրապարակել
+12|Ավելի ուշ
+13|Տեսնել բոլորը
+14|Բոլորը
+15|Զտիչներ
+16|Ակտիվ համագործակցություններ
+17|Սպասում է քեզ
+18|Նոր ուժեղ համընկնումներ
+19|Մնացած հաճախորդներ
+20|առաջին հաճախորդներ
+21|Առաջարկվող քայլ
+22|Սկսել թերթել
+23|Լավագույն համընկնումներ
+24|Ակտիվ համագործակցություններ
+25|Հաջորդ առաքելությունը
+26|Վերջին գործողություններ
+27|Դեռ ակտիվ համագործակցություններ չկան։
+28|Գտնել գործընկերներ
+29|Հաստատիր նրանց աշխատանքը
+30|Ճիշտ չէ
+31|Հաստատել
+32|Քո մեկնարկային հավաքածուները
+33|Մարդիկ
+34|Հնարավորություններ
+35|Կարող եմ օգնել
+36|Խնդրել միանալ
+37|Քո բաց առաջարկը
+38|Դու բոլորին տեսել ես
+39|Սկսել նորից
+40|Դեր
+41|Հասանելիություն
+42|Բոլորը
+43|Հիմնադիրներ
+44|Ստեղծողներ
+45|Մարքեթոլոգներ
+46|Համայնքներ
+47|Ցանկացած
+48|Առցանց
+49|Անձամբ
+50|Հիմա բաց հնարավորություններ չկան։
+51|Առաջարկում է
+52|Փնտրում է
+53|Ուղարկել առաջարկ
+54|Հրավիրել թիմ
+55|Տեսնել ապացուցված աշխատանքը
+56|Նոր համընկնումներ
+57|Ակտիվ
+58|Առաջարկներ
+59|Իմ առաջարկները
+60|Աշխատիր մի քանի մարդու հետ
+61|Գտնել թիմ
+62|Սկսել զրոյից
+63|Այստեղ դեռ ոչինչ չկա։
+64|Փակել առաջարկը
+65|Բաց առաջարկներ չկան։
+66|Ստեղծել առաջարկ
+67|Առաջարկ քեզ համար
+68|Սպասում է պատասխանի
+69|Հաստատիր համաձայնությունը
+70|Ընթացքում
+71|Ավարտված
+72|Մերժված
+73|Դու դուրս ես եկել
+74|Զրույց
+75|Առաջադրանքներ
+76|Թիմ
+77|Համաձայնություն
+78|Ֆայլեր
+79|Հաղորդագրություն
+80|Ավելացնել առաջադրանք
+81|Ցանկացած մեկը
+82|Ցանկացած ժամի
+83|Ֆայլեր դեռ չկան։
+84|Առաջադրանքներ դեռ չկան։
+85|Կիսվել ֆայլով
+86|նմուշ
+87|Էստաֆետը քեզ մոտ է
+88|Դու
+89|Իմ մասը պատրաստ է
+90|Հաստատել ավարտը
+91|Քո հաջորդ առաջադրանքը սպասում է թիմին
+92|Արդյունքներ և ապացույցներ
+93|Գրանցել մեկը
+94|Ավելացնել պորտֆոլիոյին
+95|Քո պորտֆոլիոյում
+96|Ցույց տալ ֆայլերը հանրային էջերում
+97|Գնահատիր թիմդ
+98|Մերժել
+99|Փոխել
+100|Ընդունել
+101|Հետ կանչել
+102|Հետ կանչել առաջարկը
+103|Հետ կանչել նախագիծը
+104|Նախադիտում՝ նրանք համաձայն են
+105|Համաձայն եմ այս պայմաններին
+106|Դիտել «Թիմ» բաժնում
+107|Կազմակերպիչ
+108|Ներսում
+109|Հրավիրված
+110|Փոփոխություններ է ուզում
+111|Խնդրել է միանալ
+112|Դուրս է եկել
+113|Հաստատված
+114|Չհաստատված
+115|Մասը պատրաստ է
+116|Աշխատում է
+117|Հեռացնել
+118|Ներս թողնել
+119|Ընդունել փոփոխությունները
+120|Ազատ տեղեր
+121|Հրավիրել
+122|Սկսել եղածներով
+123|Լքել նախագիծը
+124|Լքել
+125|Մնալ
+126|Վերջնաժամկետ
+127|Դու տալիս ես
+128|Դու ստանում ես
+129|Դու կստանաս
+130|Արդյունքներ
+131|Բովանդակության սեփականություն
+132|Չեղարկում
+133|Ազատ տեղ
+134|Ինչպես է սկսվում և ավարտվում
+135|Եթե ինչ-որ մեկը դուրս գա
+136|Թարգմանված
+137|Ցույց տալ բնօրինակը
+138|Ցույց տալ թարգմանությունը
+139|Նոր թիմային նախագիծ
+140|Վերնագիր
+141|Ինչպես է աշխատում թիմը
+142|Դեռ փնտրում ենք (ըստ ցանկության)
+143|Ուրիշ ոչ ոք
+144|Ընտրիր ինչ-որ մեկին
+145|Ոչ ոք
+146|Նրանք տալիս են
+147|Նրանք ստանում են
+148|Փոխանակման տեսակ
+149|Կազմել թիմ
+150|Փոխանակման շրջանակներ
+151|Սկսել այս շրջանակը
+152|Մարդիկ քո յուրաքանչյուր կարիքի համար
+153|Կազմել թիմ այս մարդկանցով
+154|Կազմել թիմ զրոյից
+155|Դեռ ոչ ոք
+156|Գրանցել հաճախորդ
+157|Որտեղից են եկել հաճախորդները
+158|Աճի առաքելություններ
+159|Վերջին հաճախորդները
+160|Գրանցված է աղբյուրով
+161|Եկամուտ, CZK
+162|Անուն կամ սկզբնատառեր
+163|Որտեղից է եկել
+164|Գումար, CZK
+165|Գրանցիր առաջին հաճախորդիդ
+166|Պրոֆիլ
+167|Ապացուցված աշխատանք
+168|հաստատված
+169|օգնված հաճախորդներ
+170|ժամանակին
+171|Ավելացնել RELAY-ից դուրս կատարված աշխատանք
+172|Տեսնել քո հանրային էջը
+173|Դեմո հաշիվները հանրային էջ չունեն։
+174|Թաքցնել
+175|Ցույց տալ
+176|✓ Հաստատված է RELAY-ում
+177|✓ Հաստատված է գործընկերոջ կողմից
+178|Ըստ հեղինակի
+179|Քո մասին
+180|Անուն
+181|Տեղակայություն
+182|Հմտություններ և փորձ
+183|Կարճ ներկայացում
+184|Համագործակցություն
+185|Դերեր
+186|Բիզնես
+187|Բիզնեսի անվանումը
+188|Ապրանք կամ ծառայություն
+189|Իդեալական հաճախորդ
+190|Ինչ կարող եմ առաջարկել
+191|Ինչ եմ փնտրում
+192|Կրկին անցնել ծանոթացումը
+193|Սկսնակի ռեժիմ
+194|Միաց.
+195|Անջատ.
+196|Վերակայել նմուշային տվյալները
+197|Դուրս գալ
+198|Լեզու
+199|Ավտոմատ թարգմանել զրույցները
+200|Դու դիտում ես անձնական դեմոն
+201|Նախագիծ
+202|Ինչ ես արել
+203|Արդյունք
+204|Հղում
+205|Ցուցադրվող ֆայլեր
+206|Զրույցի հաղորդագրությունները ավտոմատ թարգմանվում են քո լեզվով։ Սեղմիր «Ցույց տալ բնօրինակը» հաղորդագրության տակ՝ տեսնելու, թե ինչ է գրվել։
+207|Զրույցների թարգմանությունը կմիանա, երբ սերվերում թարգմանություն կարգավորվի։
+208|Սա նա է, ով ստեղծում է ապրանքը
+209|Սա նա է, ով ստեղծում է բովանդակությունը
+210|Սա նա է, ով տարածում է լուրը
+211|Սա նա է, ով բերում է մարդկանց
+212|Զբաղմունք
+213|Կրծքանշանի տող
+214|Քաղաք կամ ժամային գոտի
+215|RELAY-ում համագործակցությունը առցանց է, ուստի սա միայն օգնում է պլանավորել զանգերը։
+216|Որոնել
+217|Սերվերում թարգմանություն է պետք
+218|Այս լեզվի համար սերվերում պետք է կարգավորել թարգմանություն։
+219|Փոխանցիր էստաֆետը։
+220|Աճեք միասին։
+221|Փոխանակեք հմտություններ, ապրանքներ և լսարան առցանց՝ առաջին 100 հաճախորդին գտնելու համար։ Առանց գովազդային բյուջեի։
+222|Բարի վերադարձ
+223|Մուտք գործիր՝ տեսնելու համընկնումներն ու համագործակցությունները։
+224|կամ
+225|Նո՞ր ես RELAY-ում
+226|Ստեղծել հաշիվ
+227|Դեմոն անձնական նմուշ է միայն քեզ համար։ Այն ջնջվում է 24 ժամ անց։
+228|Բարի գալուստ RELAY
+229|Ավելացնել լուսանկար
+230|Փոխել լուսանկարը
+231|Հեռացնել լուսանկարը
+232|Լուսանկարը պահված է
+233|Լուսանկարը հեռացված է
+234|Վերբեռնվում է…
+235|Ընտրիր JPEG, PNG կամ WebP լուսանկար։
+236|Լրիվ անուն
+237|Էլ. փոստ
+238|Գաղտնաբառ
+239|Ստեղծել հաշիվ
+240|Մուտք գործել
+241|Արդեն հաշիվ ունե՞ս
+242|Դիտել դեմոն առանց հաշվի
+243|Առնվազն 8 նիշ։
+244|Համաձայն եմ համայնքի կանոններին և գաղտնիության քաղաքականությանը
+@@ kk
+0|Басты бет
+1|Іздеу
+2|Ынтымақтастық
+3|Өсу
+4|Оқу
+5|Артқа
+6|Сақтау
+7|Бас тарту
+8|Дайын
+9|Жіберу
+10|Қосу
+11|Жариялау
+12|Кейінірек
+13|Барлығын көру
+14|Барлығы
+15|Сүзгілер
+16|Белсенді жобалар
+17|Сізді күтуде
+18|Жаңа күшті сәйкестіктер
+19|Қалған клиенттер
+20|алғашқы клиенттер
+21|Ұсынылған әрекет
+22|Парақтауды бастау
+23|Үздік сәйкестіктер
+24|Белсенді бірлескен жобалар
+25|Келесі миссия
+26|Соңғы әрекеттер
+27|Әзірге белсенді бірлескен жобалар жоқ.
+28|Серіктестер табу
+29|Олардың жұмысын растаңыз
+30|Дұрыс емес
+31|Растау
+32|Бастапқы жинақтарыңыз
+33|Адамдар
+34|Мүмкіндіктер
+35|Көмектесе аламын
+36|Қосылуды сұрау
+37|Ашық ұсынысыңыз
+38|Барлығын көрдіңіз
+39|Қайта бастау
+40|Рөл
+41|Қолжетімділік
+42|Барлығы
+43|Негізін қалаушылар
+44|Авторлар
+45|Маркетологтар
+46|Қауымдастықтар
+47|Кез келген
+48|Онлайн
+49|Бетпе-бет
+50|Қазір ашық мүмкіндіктер жоқ.
+51|Ұсынады
+52|Іздейді
+53|Ұсыныс жіберу
+54|Командаға шақыру
+55|Расталған жұмыстарын көру
+56|Жаңа сәйкестіктер
+57|Белсенді
+58|Ұсыныстар
+59|Менің ұсыныстарым
+60|Бірнеше адаммен жұмыс істеу
+61|Команда табу
+62|Нөлден бастау
+63|Мұнда әлі ештеңе жоқ.
+64|Ұсынысты жабу
+65|Ашық ұсыныстар жоқ.
+66|Ұсыныс жасау
+67|Сізге ұсыныс
+68|Жауап күтуде
+69|Келісімді растаңыз
+70|Орындалуда
+71|Аяқталды
+72|Қабылданбады
+73|Сіз шықтыңыз
+74|Чат
+75|Тапсырмалар
+76|Команда
+77|Келісім
+78|Файлдар
+79|Хабарлама
+80|Тапсырма қосу
+81|Кез келген адам
+82|Кез келген уақытта
+83|Әзірге файлдар жоқ.
+84|Әзірге тапсырмалар жоқ.
+85|Файлмен бөлісу
+86|үлгі
+87|Эстафета сізде
+88|Сіз
+89|Менің бөлігім дайын
+90|Аяқталуын растау
+91|Келесі тапсырмаңыз команданы күтуде
+92|Нәтижелер мен дәлелдер
+93|Біреуін жазу
+94|Портфолиоға қосу
+95|Портфолиоңызда
+96|Файлдарды ашық беттерде көрсету
+97|Командаңызды бағалаңыз
+98|Бас тарту
+99|Өзгерту
+100|Қабылдау
+101|Кері қайтару
+102|Ұсынысты кері қайтару
+103|Жобаны кері қайтару
+104|Алдын ала қарау: олар келісті
+105|Мен осы шарттармен келісемін
+106|«Команда» бөлімінде қарау
+107|Ұйымдастырушы
+108|Командада
+109|Шақырылған
+110|Өзгерістер қалайды
+111|Қосылуды сұрады
+112|Шықты
+113|Расталды
+114|Расталмаған
+115|Бөлігі дайын
+116|Жұмыс істеуде
+117|Жою
+118|Кіргізу
+119|Өзгерістерді қабылдау
+120|Бос орындар
+121|Шақыру
+122|Барлармен бастау
+123|Жобадан шығу
+124|Шығу
+125|Қалу
+126|Мерзім
+127|Сіз бересіз
+128|Сіз аласыз
+129|Сіз аласыз
+130|Нәтижелер
+131|Контентке құқық
+132|Келісімнен бас тарту
+133|Бос орын
+134|Қалай басталып, аяқталады
+135|Егер біреу шығып кетсе
+136|Аударылды
+137|Түпнұсқаны көрсету
+138|Аударманы көрсету
+139|Жаңа командалық жоба
+140|Атауы
+141|Команда қалай жұмыс істейді
+142|Әлі іздеп жүрміз (міндетті емес)
+143|Басқа ешкім
+144|Біреуді таңдаңыз
+145|Ешкім
+146|Олар береді
+147|Олар алады
+148|Алмасу түрі
+149|Команда құру
+150|Алмасу шеңберлері
+151|Осы шеңберді бастау
+152|Әр қажеттілігіңізге адамдар
+153|Осы адамдармен команда құру
+154|Нөлден команда құру
+155|Әзірге ешкім
+156|Клиентті жазу
+157|Клиенттер қайдан келді
+158|Өсу миссиялары
+159|Соңғы клиенттер
+160|Дереккөзімен жазылды
+161|Түсім, CZK
+162|Аты немесе бас әріптері
+163|Қайдан келді
+164|Сома, CZK
+165|Алғашқы клиентіңізді жазыңыз
+166|Профиль
+167|Расталған жұмыстар
+168|расталған
+169|клиентке көмектесті
+170|уақытында
+171|RELAY-ден тыс жұмысты қосу
+172|Ашық бетіңізді көру
+173|Демо аккаунттардың ашық беті жоқ.
+174|Жасыру
+175|Көрсету
+176|✓ RELAY-де расталған
+177|✓ Серіктес растаған
+178|Автордың өз сөзі
+179|Сіз туралы
+180|Аты
+181|Орналасқан жері
+182|Дағдылар мен тәжірибе
+183|Қысқаша таныстыру
+184|Ынтымақтастық
+185|Рөлдер
+186|Бизнес
+187|Бизнес атауы
+188|Өнім немесе қызмет
+189|Мінсіз клиент
+190|Не ұсына аламын
+191|Не іздеймін
+192|Танысуды қайта өту
+193|Жаңадан бастаушы режимі
+194|Қосулы
+195|Өшірулі
+196|Үлгі деректерді қалпына келтіру
+197|Шығу
+198|Тіл
+199|Чаттарды автоматты аудару
+200|Сіз жеке демоны қарап жүрсіз
+201|Жоба
+202|Не істедіңіз
+203|Нәтиже
+204|Сілтеме
+205|Көрсетілетін файлдар
+206|Чат хабарламалары сіздің тіліңізге автоматты түрде аударылады. Не жазылғанын көру үшін хабарлама астындағы «Түпнұсқаны көрсету» түймесін басыңыз.
+207|Чаттарды аудару серверде аударма бапталғанда қосылады.
+208|Бұл — өнімді жасайтын адам
+209|Бұл — контент жасайтын адам
+210|Бұл — хабарды тарататын адам
+211|Бұл — халықты жинайтын адам
+212|Кәсібі
+213|Бейдждегі жазу
+214|Қала немесе уақыт белдеуі
+215|RELAY-дегі ынтымақтастық онлайн өтеді, бұл тек қоңырауларды жоспарлауға көмектеседі.
+216|Іздеу
+217|Серверде аударма қажет
+218|Бұл тіл үшін серверде аударманы баптау қажет.
+219|Эстафетаны тапсыр.
+220|Бірге өсіңіздер.
+221|Алғашқы 100 клиентті табу үшін онлайн дағдылар, өнімдер және аудиториямен алмасыңыз. Жарнама бюджетінсіз.
+222|Қайта қош келдіңіз
+223|Сәйкестіктер мен бірлескен жобаларды көру үшін кіріңіз.
+224|немесе
+225|RELAY-де жаңасыз ба?
+226|Аккаунт ашу
+227|Демо — тек сізге арналған жеке үлгі. Ол 24 сағаттан кейін жойылады.
+228|RELAY-ге қош келдіңіз
+229|Фото қосу
+230|Фотоны өзгерту
+231|Фотоны жою
+232|Фото сақталды
+233|Фото жойылды
+234|Жүктелуде…
+235|JPEG, PNG немесе WebP фотосын таңдаңыз.
+236|Толық аты-жөні
+237|Эл. пошта
+238|Құпиясөз
+239|Аккаунт ашу
+240|Кіру
+241|Аккаунтыңыз бар ма?
+242|Демоны аккаунтсыз көру
+243|Кемінде 8 таңба.
+244|Қауымдастық ережелері мен құпиялық саясатын қабылдаймын
