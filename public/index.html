@@ -42,8 +42,8 @@ button{cursor:pointer;background:none;border:0;padding:0}
 /* On a real phone the page runs under the status bar: full-screen layers keep their content below it,
    and the sign-in hero stretches its dark top under the bar instead. */
 #push,#cover{padding-top:env(safe-area-inset-top,0px)}
-#cover:has(.auth-hero){padding-top:0}
-.auth-hero{padding-top:calc(26px + env(safe-area-inset-top,0px))!important}
+/* Sign-in: a solid dark strip sits under the status bar and the page scrolls below it, so nothing shows through blurred. */
+#cover:has(.auth-hero){background:#14161a}#cover:has(.auth-hero) .pbody{background:var(--bg)}
 @media not ((min-width:620px) and (min-height:680px)){body{background:var(--bg)}#phone{height:100dvh}}
 #content{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
 .pad{padding:8px 16px 28px}
@@ -278,7 +278,7 @@ fieldset.mrow{border:1px solid var(--line);border-radius:14px;padding:10px 12px;
 .pbadge{width:236px;margin:2px auto 14px;display:flex;flex-direction:column;align-items:center;animation:swing 1s var(--ease) both;transform-origin:50% 0}
 .pbadge .bph{flex:none;width:68%}.pbadge .bh{font-size:22px}.pbadge .bf b{font-size:20px;white-space:normal;line-height:1.05}
 @keyframes swing{0%{transform:rotate(-4deg)}55%{transform:rotate(1.5deg)}100%{transform:none}}
-.langbtn{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:16px;z-index:2;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 12px;min-height:40px;font-size:14px;font-weight:600}
+.langbtn{position:absolute;top:14px;right:16px;z-index:2;display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 12px;min-height:40px;font-size:14px;font-weight:600}
 .langbtn svg{width:18px;height:18px}
 [dir=rtl] .chev,[dir=rtl] .back svg{transform:scaleX(-1)}
 [hidden]{display:none!important}
